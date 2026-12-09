@@ -8,8 +8,8 @@
     "banner": "#0f2b38",
     "header": "#0f2b38"
   },
-  "updated": "2026-11-18T12:00:42.640Z",
-  "compatibleDataVersion": 499,
+  "updated": "2026-12-09T12:05:07.968Z",
+  "compatibleDataVersion": 507,
   "warscrolls": [
     {
       "id": "6c4a2e2e-278d-5915-921e-813bf0998745",
@@ -26,7 +26,11 @@
         "Saurus",
         "Cavalry"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Cavalry, Champion, Musician (1/3), Standard Bearer (1/3), Order, Seraphon, Saurus",
       "stats": {
         "move": "10\"",
@@ -37,7 +41,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 200,
+      "points": 190,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -45,21 +49,21 @@
       "weapons": {
         "melee": [
           {
-            "name": "Celestite Spear and Club",
+            "name": "Celestite Cavalry Weapon",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "2",
             "hit": "3+",
             "wound": "3+",
             "rend": "1",
             "damage": "1",
-            "abilities": ["Charge (+1 Damage)", "Anti-MONSTER (+1 Rend)"]
+            "abilities": ["Charge (+1 Damage)", "Anti-INFANTRY (+1 Rend)"]
           },
           {
-            "name": "Aggradon’s Rending Bites and Striking Talons",
+            "name": "Aggradon’s Jaws and Talons",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "2",
             "hit": "4+",
             "wound": "3+",
             "rend": "2",
@@ -70,16 +74,28 @@
       },
       "abilities": [
         {
-          "name": "Primal Rage",
-          "phase": "endOfTurn",
-          "phaseDetails": "End of Any Turn",
-          "icon": "offensive",
+          "name": "Invigorated by Slaughter",
+          "phase": "defensive",
+          "phaseDetails": "Passive",
+          "icon": "defensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This unit must use this ability each turn.\n\nIf this unit used any **FIGHT** abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any **FIGHT** abilities this turn, remove all **rage tokens** it has.\n\nAdd 1 to the Attacks characteristic of this unit’s **Companion** weapons for each **rage token** it has until the end of the next turn."
+          "effect": "Each time this unit uses a **FIGHT** ability, after that ability has been resolved, **Heal (D3)** this unit."
+        },
+        {
+          "name": "Shredding Charge",
+          "phase": "chargePhase",
+          "phaseDetails": "Once Per Turn (Army), Any Charge Phase",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.",
+          "effect": "Roll a dice for each model in this unit that is within 3\" of the target. Add 1 to each roll if the target is **INFANTRY**. For each 4+, inflict 1 mortal damage on the target."
         }
       ],
       "summonedBy": null,
@@ -107,7 +123,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 230,
+      "points": 220,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -115,7 +131,7 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Handlers’ Meteoric Javelins",
+            "name": "Handlers' Javelins",
             "type": "ranged",
             "range": "12\"",
             "attacks": "6",
@@ -139,10 +155,10 @@
             "abilities": ["Crit (Mortal)", "Companion"]
           },
           {
-            "name": "Bludgeoning Tail",
+            "name": "Javelins and Bludgeoning Tail",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "4",
             "hit": "3+",
             "wound": "3+",
             "rend": "1",
@@ -153,16 +169,16 @@
       },
       "abilities": [
         {
-          "name": "Ark of Sotek",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
-          "icon": "offensive",
+          "name": "Gauntlet of Serpents",
+          "phase": "chargePhase",
+          "phaseDetails": "Once Per Turn (Army), Reaction: Opponent declared a **CHARGE** ability for a visible enemy unit within 12\" of this unit",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick up to 3 different enemy units within 9\" of this unit to be the targets.",
-          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+          "isReaction": true,
+          "declare": null,
+          "effect": "Your opponent must pick 1 of the following effects:\n\n***Avoid the Swarm***: That **CHARGE** ability has no effect.\n\n***Brave the Serpents***: Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target.",
           "keywords": ["Rampage"]
         }
       ],
@@ -201,16 +217,16 @@
           {
             "name": "Solar Engine",
             "type": "ranged",
-            "range": "18\"",
+            "range": "24\"",
             "attacks": "3",
             "hit": "3+",
             "wound": "3+",
             "rend": "2",
-            "damage": "3",
+            "damage": "2",
             "abilities": ["Crit (2 Hits)"]
           },
           {
-            "name": "Handlers’ Meteoric Javelins",
+            "name": "Handlers’ Javelins",
             "type": "ranged",
             "range": "12\"",
             "attacks": "6",
@@ -223,10 +239,10 @@
         ],
         "melee": [
           {
-            "name": "Bludgeoning Tail",
+            "name": "Javelins and Bludgeoning Tail",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "4",
             "hit": "3+",
             "wound": "3+",
             "rend": "1",
@@ -237,22 +253,140 @@
       },
       "abilities": [
         {
-          "name": "Tail Swipe",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "name": "Concentrated Beam",
+          "phase": "shootingPhase",
+          "phaseDetails": "Once Per Turn (Army), Reaction: You declared the 'Shoot' ability for this unit and all of the attacks made by this unit's Solar Engine target the same enemy unit",
           "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick an enemy unit in combat with this unit to be the target.",
-          "effect": "Roll a dice for each model in the target unit, to a maximum of 8. For each 5+, inflict 1 mortal damage on the target.",
-          "keywords": ["Rampage"]
+          "isReaction": true,
+          "declare": null,
+          "effect": "Remove all **solar focus** points from all enemy units that are not a target of that **SHOOT** ability. Then, give 1 **solar focus point** to the target of all the attacks made by this unit’s **Solar Engine**. Then, add **X** to the Damage characteristic of this unit’s **Solar Engine** for the rest of the phase, where **X** is equal to the number of **solar focus points** the target of those attacks has."
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "120 x 92mm",
+      "notes": null
+    },
+    {
+      "id": "ef3a036e-8a5d-5b8d-bab8-4c2d2a36f7c7",
+      "name": "Blessed Tetaxi, Prophet of Tepok",
+      "subname": null,
+      "cardType": "Warscroll",
+      "source": "aos-4e",
+      "faction_id": "SERAPHON",
+      "factions": ["Seraphon"],
+      "keywords": [
+        "Priest (2)",
+        "Unique",
+        "Ward (6+)",
+        "Skink",
+        "Fly",
+        "Cavalry",
+        "Hero"
+      ],
+      "factionKeywords": [
+        "Seraphon",
+        "Grand Alliance Order",
+        "Envoys of Tepok"
+      ],
+      "referenceKeywords": "Unique, Hero, Priest (2), Cavalry, Fly, Ward (6+), Order, Seraphon, Skink",
+      "stats": {
+        "move": "14\"",
+        "save": "5+",
+        "control": "2",
+        "health": "10",
+        "ward": "6+",
+        "wizard": null,
+        "priest": "2"
+      },
+      "points": 220,
+      "modelCount": 1,
+      "cannotBeReinforced": true,
+      "isSpearhead": false,
+      "isLegends": false,
+      "weapons": {
+        "melee": [
+          {
+            "name": "Seerstave of Tepok",
+            "type": "melee",
+            "range": null,
+            "attacks": "3",
+            "hit": "4+",
+            "wound": "4+",
+            "rend": "1",
+            "damage": "D3",
+            "abilities": []
+          },
+          {
+            "name": "Ma'toq's Beak and Claws",
+            "type": "melee",
+            "range": null,
+            "attacks": "5",
+            "hit": "4+",
+            "wound": "3+",
+            "rend": "1",
+            "damage": "2",
+            "abilities": ["Companion"]
+          }
+        ]
+      },
+      "abilities": [
+        {
+          "name": "Guardian of the Skies",
+          "phase": "defensive",
+          "phaseDetails": "Passive",
+          "icon": "defensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target friendly **SERAPHON** units while they are wholly within 12\" of this unit."
+        },
+        {
+          "name": "The Stone of Tehemundi",
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "offensive",
+          "castingValue": 4,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a chanting roll of D6.",
+          "effect": "Roll a dice. If the target is a **dark omen** or the chanting roll was 8+, roll 2D6 instead. If the roll exceeds the target’s Health characteristic, 1 model in the target unit is slain.",
+          "keywords": ["Prayer"]
+        },
+        {
+          "name": "Dark Omens",
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "special",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
+          "effect": "The target is a **dark omen** for the rest of the turn."
+        },
+        {
+          "name": "Tepok's Will",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Battle, End of Your Turn",
+          "icon": "special",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "If an enemy **dark omen** was destroyed this turn, pick 1 of the following **asterisms** to witness: ‘Coils of Sotek’, ‘Rays of Chotec’, ‘Jaws of Itzl’ or ‘Eye of Tepok’."
+        }
+      ],
+      "summonedBy": null,
+      "loadout": null,
+      "baseSize": "90mm",
       "notes": null
     },
     {
@@ -275,7 +409,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 150,
+      "points": 200,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -283,7 +417,7 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Handlers’ Meteoric Javelins",
+            "name": "Skink Handlers' Javelins",
             "type": "ranged",
             "range": "12\"",
             "attacks": "6",
@@ -296,7 +430,7 @@
         ],
         "melee": [
           {
-            "name": "Stegadon’s Horns and Jaws",
+            "name": "Stegadon’s Horns and Feet",
             "type": "melee",
             "range": null,
             "attacks": "6",
@@ -319,32 +453,32 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon's Horns and Jaws** is 4."
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon's Horns and Feet** is 4."
         },
         {
-          "name": "Crest of Horns",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
-          "icon": "special",
+          "name": "Starlight Summons",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
+          "icon": "rallying",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.",
-          "effect": "Roll a D3. On a 2+:\n\n• Inflict an amount of mortal damage on the target equal to the roll.\n• Add 1 to save rolls for attacks made by that enemy unit that target this unit for the rest of the turn.",
+          "declare": "Pick up to 3 visible friendly **SERAPHON PRIESTS** wholly within 12\" of this unit to be the targets.",
+          "effect": "Remove any number of ritual points from the targets and give them to this unit. This unit can have a maximum of 6 ritual points.\n\nThen, pick a friendly **SERAPHON** unit wholly within 12\" of this unit and return a number of slain models to it with a combined Health characteristic of up to the number of ritual points this unit has. Then, remove a number of ritual points from this unit equal to the combined Health characteristic of the models returned by this ability.",
           "keywords": ["Rampage"]
         },
         {
           "name": "Cosmic Engine",
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
           "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick if this unit will harness or reserve the power of its cosmic engine.",
-          "effect": "If it will reserve the power, place a **cosmic power token** next to this unit.\n\nIf it will harness the power, roll a dice and add the number of **cosmic power tokens** this unit has to the roll. Then, remove all **cosmic power tokens** this unit has and pick 1 of the following effects (if possible).\n\n***Healing Light:*** On a 3+, you can **Heal (D3)** all friendly **SERAPHON** units wholly within 12\" of this unit.\n\n***Starlight Summons:*** On a 5+, you can pick up to 3 friendly **SERAPHON** units wholly within 12\" of this unit. Return 1 slain model to each unit.\n\n***Time Slows:*** On a 6+, you can pick up to 3 friendly **SERAPHON** units wholly within 12\" of this unit. Those units have **STRIKE-FIRST** for the rest of the turn."
+          "declare": null,
+          "effect": "For each of the following **asterisms** you have witnessed, apply the corresponding effect to friendly **SERAPHON** units while they are wholly within 12\" of this unit:\n\n***Coils of Sotek***: Add 3 to the control scores of those units.\n\n***Rays of Chotec***: Add 1 to run rolls for those units.\n\n***Jaws of Itzl***: Add 1 to wound rolls for combat attacks made by those units while they have not charged in the same turn.\n\n***Eye of Tepok***: Add 1 to unbinding rolls for those units."
         }
       ],
       "summonedBy": null,
@@ -353,112 +487,19 @@
       "notes": null
     },
     {
-      "id": "1b3784ba-de95-53a7-b8d4-36f5e90a203c",
-      "name": "Hunters of Huanchi with Dartpipes",
+      "id": "11f724bb-16c2-5258-860f-b800a9439737",
+      "name": "Hunters of Huanchi",
       "subname": null,
       "cardType": "Warscroll",
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Champion", "Ward (5+)", "Musician", "Infantry", "Skink"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Infantry, Champion (1/5), Musician (1/5), Ward (5+), Order, Seraphon, Skink",
-      "stats": {
-        "move": "8\"",
-        "save": "6+",
-        "control": "1",
-        "health": "1",
-        "ward": "5+",
-        "wizard": null,
-        "priest": null
-      },
-      "points": 80,
-      "modelCount": 5,
-      "cannotBeReinforced": false,
-      "isSpearhead": false,
-      "isLegends": false,
-      "weapons": {
-        "ranged": [
-          {
-            "name": "Dartpipe",
-            "type": "ranged",
-            "range": "10\"",
-            "attacks": "2",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "-",
-            "damage": "1",
-            "abilities": ["Crit (Auto-wound)"]
-          }
-        ],
-        "melee": [
-          {
-            "name": "Feeble Claws",
-            "type": "melee",
-            "range": null,
-            "attacks": "1",
-            "hit": "4+",
-            "wound": "5+",
-            "rend": "-",
-            "damage": "1",
-            "abilities": []
-          }
-        ]
-      },
-      "abilities": [
-        {
-          "name": "Chameleon Ambush",
-          "phase": "movementPhase",
-          "phaseDetails": "Your Movement Phase",
-          "icon": "movement",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick this unit if it is **in ambush**.",
-          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
-        },
-        {
-          "name": "Star-venom",
-          "phase": "shootingPhase",
-          "phaseDetails": "Any Shooting Phase",
-          "icon": "shooting",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by attacks made with this unit’s **Dartpipe** to be the target.",
-          "effect": "Roll a dice. On a 2+, subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn."
-        },
-        {
-          "name": "Hidden Hunters",
-          "phase": "startOfTurn",
-          "phaseDetails": "Deployment Phase",
-          "icon": "special",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick this unit if it has not been deployed.",
-          "effect": "Set up this unit in reserve **in ambush**. It has now been deployed.",
-          "keywords": ["Deploy"]
-        }
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
       ],
-      "summonedBy": null,
-      "loadout": null,
-      "baseSize": "28.5mm [1], 25mm [4]",
-      "notes": null
-    },
-    {
-      "id": "d02fba8c-2f12-59d7-bf27-cedca71ec25d",
-      "name": "Hunters of Huanchi with Starstone Bolas",
-      "subname": null,
-      "cardType": "Warscroll",
-      "source": "aos-4e",
-      "faction_id": "SERAPHON",
-      "factions": ["Seraphon"],
-      "keywords": ["Champion", "Ward (5+)", "Musician", "Infantry", "Skink"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
       "referenceKeywords": "Infantry, Champion (1/5), Musician (1/5), Ward (5+), Order, Seraphon, Skink",
       "stats": {
         "move": "8\"",
@@ -477,26 +518,15 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Starstone Bolas",
+            "name": "Bolas or Dartpipe",
             "type": "ranged",
-            "range": "10\"",
+            "range": "12\"",
             "attacks": "1",
             "hit": "3+",
             "wound": "4+",
             "rend": "-",
             "damage": "1",
-            "abilities": []
-          },
-          {
-            "name": "Hunter Javelin",
-            "type": "ranged",
-            "range": "10\"",
-            "attacks": "1",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "1",
-            "damage": "2",
-            "abilities": []
+            "abilities": ["Crit (Auto-wound)"]
           }
         ],
         "melee": [
@@ -510,32 +540,21 @@
             "rend": "-",
             "damage": "1",
             "abilities": []
-          },
-          {
-            "name": "Hunter Javelin",
-            "type": "melee",
-            "range": null,
-            "attacks": "3",
-            "hit": "3+",
-            "wound": "4+",
-            "rend": "1",
-            "damage": "2",
-            "abilities": []
           }
         ]
       },
       "abilities": [
         {
-          "name": "Starstone Bolas",
+          "name": "Envenomed and Entangled",
           "phase": "shootingPhase",
-          "phaseDetails": "Any Shooting Phase",
+          "phaseDetails": "Once Per Turn (Army), Any Shooting Phase",
           "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy unit that was targeted by this unit’s **Starstone Bolas** this turn to be the target.",
-          "effect": "Roll a dice. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
+          "declare": "Pick an enemy unit that was targeted by this unit’s **Bolas or Dartpipes** this turn to be the target.",
+          "effect": "Roll a dice. On a 3+, until the start of your next turn, subtract from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
         },
         {
           "name": "Chameleon Ambush",
@@ -564,8 +583,8 @@
         }
       ],
       "summonedBy": null,
-      "loadout": "Each model in this unit is armed with Starstone Bolas and a Moonstone Club.\n\n• 1/5 models can replace their weapons with a Hunter Javelin.\n• The champion cannot replace their weapons.",
-      "baseSize": "28.5mm [2], 25mm [3]",
+      "loadout": null,
+      "baseSize": "28.5mm [1], 25mm [4] or 28.5mm [2], 25mm [3]",
       "notes": null
     },
     {
@@ -577,10 +596,15 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Kroxigor", "Infantry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Infantry, Order, Seraphon, Kroxigor",
       "stats": {
-        "move": "5\"",
+        "move": "6\"",
         "save": "4+",
         "control": "2",
         "health": "6",
@@ -599,42 +623,54 @@
             "name": "Drakebite Maul",
             "type": "melee",
             "range": null,
-            "attacks": "4",
+            "attacks": "3",
             "hit": "4+",
             "wound": "2+",
             "rend": "1",
             "damage": "2",
-            "abilities": ["Anti-INFANTRY (+1 Rend)"]
+            "abilities": ["Anti-charge (+1 Rend)"]
           },
           {
             "name": "Moonstone Hammer",
             "type": "melee",
             "range": null,
-            "attacks": "4",
-            "hit": "3+",
+            "attacks": "3",
+            "hit": "4+",
             "wound": "2+",
             "rend": "1",
             "damage": "3",
-            "abilities": ["Anti-INFANTRY (+1 Rend)"]
+            "abilities": ["Anti-charge (+1 Rend)"]
           }
         ]
       },
       "abilities": [
         {
-          "name": "Brutal Blows",
-          "phase": "combatPhase",
+          "name": "Thick Scales",
+          "phase": "defensive",
           "phaseDetails": "Passive",
+          "icon": "defensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "Subtract 1 from the Rend characteristic of ranged weapons used for shooting attacks that target this unit."
+        },
+        {
+          "name": "Charge Breakers",
+          "phase": "chargePhase",
+          "phaseDetails": "Once Per Turn (Army), Any Charge Phase",
           "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons for attacks that target an enemy unit that has 10 or more models."
+          "effect": "If this unit has not charged this turn and is in combat with an enemy unit that charged this turn, this unit can move up to 3\" but must end that move in combat with an enemy unit that charged this turn. If it does so, add 1 to the Damage characteristic of this unit’s melee weapons for the rest of the turn."
         }
       ],
       "summonedBy": null,
-      "loadout": "Each model in this unit is armed with a Drakebite Maul.\n\n• 1/3 models can replace their Drakebite Maul with a Moonstone Hammer.",
+      "loadout": "Each model in this unit is armed with a Drakebite Maul. 1/3 models can replace their Drakebite Maul with a Moonstone Hammer.",
       "baseSize": "50mm",
       "notes": null
     },
@@ -647,10 +683,15 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Kroxigor", "Infantry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Infantry, Order, Seraphon, Kroxigor",
       "stats": {
-        "move": "5\"",
+        "move": "6\"",
         "save": "4+",
         "control": "2",
         "health": "6",
@@ -658,7 +699,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 200,
+      "points": 220,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -666,32 +707,32 @@
       "weapons": {
         "melee": [
           {
-            "name": "Drakefang Warpick",
+            "name": "Drakefang War-pick",
             "type": "melee",
             "range": null,
-            "attacks": "4",
+            "attacks": "3",
             "hit": "4+",
             "wound": "2+",
             "rend": "1",
-            "damage": "2",
+            "damage": "3",
             "abilities": ["Anti-MONSTER (+1 Rend)"]
           },
           {
-            "name": "Starfang Warpick",
+            "name": "Starfang War-pick",
             "type": "melee",
             "range": null,
-            "attacks": "4",
-            "hit": "3+",
+            "attacks": "3",
+            "hit": "4+",
             "wound": "2+",
             "rend": "1",
-            "damage": "3",
+            "damage": "4",
             "abilities": ["Anti-MONSTER (+1 Rend)"]
           }
         ]
       },
       "abilities": [
         {
-          "name": "Heavy-scaled Skin",
+          "name": "Thick Scales",
           "phase": "defensive",
           "phaseDetails": "Passive",
           "icon": "defensive",
@@ -703,20 +744,20 @@
           "effect": "Subtract 1 from the Rend characteristic of ranged weapons used for shooting attacks that target this unit."
         },
         {
-          "name": "Spawn of Sotek",
+          "name": "Warspawned",
           "phase": "combatPhase",
-          "phaseDetails": "Passive",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
           "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons while this unit is wholly within 12\" of any friendly **SKINK INFANTRY** or **SKINK CAVALRY** units in combat."
+          "effect": "If this unit charged this turn or this unit is contesting an objective you control, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn."
         }
       ],
       "summonedBy": null,
-      "loadout": "Each model in this unit is armed with a Drakefang Warpick.\n\n• 1/3 models can replace their Drakefang Warpick with a Starfang Warpick.",
+      "loadout": "Each model in this unit is armed with a Drakefang War-pick. 1/3 models can replace their Drakefang War-pick with a Starfang War-pick.",
       "baseSize": "50mm",
       "notes": null
     },
@@ -729,26 +770,27 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": [
+        "Ward (5+)",
         "Wizard (3)",
         "Unique",
         "Slann",
+        "Infantry",
         "Fly",
         "Warmaster",
-        "Ward (4+)",
         "Hero"
       ],
       "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Warmaster, Unique, Hero, Wizard (3), Fly, Ward (4+), Order, Seraphon, Slann",
+      "referenceKeywords": "Warmaster, Unique, Hero, Wizard (3), Infantry, Fly, Ward (5+), Order, Seraphon, Slann",
       "stats": {
-        "move": "5\"",
+        "move": "6\"",
         "save": "4+",
         "control": "5",
-        "health": "18",
-        "ward": "4+",
+        "health": "12",
+        "ward": "5+",
         "wizard": "3",
         "priest": null
       },
-      "points": 410,
+      "points": 330,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -783,7 +825,7 @@
       },
       "abilities": [
         {
-          "name": "Celestial Deliverance",
+          "name": "Might of The Old Ones",
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "offensive",
@@ -791,21 +833,9 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "This unit can cast this spell more than once per phase. Pick up to 3 different visible enemy units within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
-          "effect": "Inflict D3 mortal damage on each target.",
+          "declare": "Pick a visible friendly **SERAPHON** unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "For each **asterism** you have witnessed, pick 1 of the following effects to apply until the start of your next turn.\n\n***Terrifying Presence***: Your opponent must spend an additional command point for enemy units to use a command while they are in combat with the target.\n\n***Supreme Fortitude***: The target has **WARD (5+)**.\n\n***Relentless Pursuit***: Add 1 to charge rolls for the target.\n\n***Unwavering Vigilance***: While the target is wholly within 6\" of a visible friendly **SLANN**, add 3\" to the distance the target can move when making pile-in moves.",
           "keywords": ["Spell"]
-        },
-        {
-          "name": "Arcane Vassal",
-          "phase": "heroPhase",
-          "phaseDetails": "Once Per Turn, Any Hero Phase",
-          "icon": "special",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick a friendly **SKINK WIZARD** wholly within 18\" of this unit to be the target.",
-          "effect": "Measure the range and visibility of the next **SPELL** ability used by this unit this phase from the target instead of from this unit.\n\nThe target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’."
         },
         {
           "name": "Supreme Master of Order",
@@ -817,19 +847,31 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 2 to casting rolls, and add 1 to unbinding rolls and banishment rolls for this unit. In addition, this unit can use an **UNBIND** ability if an enemy **WIZARD** anywhere on the battlefield uses a **SPELL** ability instead of an enemy **WIZARD** within 30\" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30\" of it."
+          "effect": "Add 2 to casting rolls for this unit. In addition, add 1 to casting rolls for other visible friendly **SERAPHON WIZARDS** while they are wholly within 12\" of this unit."
         },
         {
           "name": "Dead for Innumerable Ages",
-          "phase": "endOfTurn",
-          "phaseDetails": "End of Any Turn",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
           "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This unit must use this ability each turn while it is damaged. Roll 3D6 and add the number of damage points this unit has to the roll. On a 20+, this unit is destroyed. Otherwise, **Heal (18)** this unit."
+          "effect": "The first time this unit would be destroyed, it is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (12)** this unit. For the rest of the battle:\n\n• This unit cannot use abilities other than **SPELL**, **UNBIND** and **BANISH** abilities.\n\n• Enemy units can ignore this unit’s combat range for the purposes of movement and charging.\n\n• Enemy units can ignore this unit for the purposes of setting up on the battlefield but cannot be set up on this unit.\n\n**Designer’s Note**: *The effects of this unit’s passive abilities would still apply. If this unit cannot be healed, this unit is destroyed instead.*"
+        },
+        {
+          "name": "Astral Meditations",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
+          "icon": "special",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "While this unit is on the battlefield, you count as having witnessed 1 additional **asterism** for the purposes of friendly abilities."
         }
       ],
       "summonedBy": null,
@@ -852,18 +894,22 @@
         "Skink",
         "Cavalry"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Cavalry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Skink",
       "stats": {
         "move": "12\"",
         "save": "5+",
         "control": "1",
-        "health": "3",
+        "health": "2",
         "ward": null,
         "wizard": null,
         "priest": null
       },
-      "points": 140,
+      "points": 120,
       "modelCount": 5,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -871,41 +917,41 @@
       "weapons": {
         "melee": [
           {
-            "name": "Tepok Lance",
-            "type": "melee",
-            "range": null,
-            "attacks": "3",
-            "hit": "4+",
-            "wound": "4+",
-            "rend": "1",
-            "damage": "1",
-            "abilities": ["Charge (+1 Damage)"]
-          },
-          {
             "name": "Raptadon’s Serrated Fangs",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "2",
             "hit": "4+",
             "wound": "3+",
             "rend": "1",
             "damage": "1",
             "abilities": ["Companion"]
+          },
+          {
+            "name": "Tepok Lance",
+            "type": "melee",
+            "range": null,
+            "attacks": "3",
+            "hit": "4+",
+            "wound": "5+",
+            "rend": "1",
+            "damage": "1",
+            "abilities": ["Charge (+1 Damage)"]
           }
         ]
       },
       "abilities": [
         {
-          "name": "Cold-blooded Unity",
+          "name": "Residual Shocks",
           "phase": "combatPhase",
-          "phaseDetails": "Passive",
-          "icon": "offensive",
+          "phaseDetails": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit",
+          "icon": "defensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to hit rolls for this unit’s combat attacks if they target an enemy unit that was targeted by shooting attacks made by a friendly **Raptadon** **Hunters** unit in the same turn."
+          "effect": "After that **FIGHT** ability has been resolved, pick an enemy unit that had any damage inflicted on it by that ability to be the target. Subtract 1 from hit rolls for the target’s combat attacks for the rest of the turn."
         }
       ],
       "summonedBy": null,
@@ -928,18 +974,22 @@
         "Skink",
         "Cavalry"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Cavalry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Skink",
       "stats": {
         "move": "12\"",
         "save": "5+",
         "control": "1",
-        "health": "3",
+        "health": "2",
         "ward": null,
         "wizard": null,
         "priest": null
       },
-      "points": 120,
+      "points": 130,
       "modelCount": 5,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -950,15 +1000,26 @@
             "name": "Starstone Atlatl",
             "type": "ranged",
             "range": "12\"",
-            "attacks": "2",
-            "hit": "4+",
+            "attacks": "3",
+            "hit": "3+",
             "wound": "4+",
-            "rend": "2",
+            "rend": "1",
             "damage": "1",
-            "abilities": []
+            "abilities": ["Crit (2 Hits)"]
           }
         ],
         "melee": [
+          {
+            "name": "Raptadon’s Serrated Fangs",
+            "type": "melee",
+            "range": null,
+            "attacks": "2",
+            "hit": "4+",
+            "wound": "3+",
+            "rend": "1",
+            "damage": "1",
+            "abilities": ["Companion"]
+          },
           {
             "name": "Weighted Moonstone Club",
             "type": "melee",
@@ -969,32 +1030,21 @@
             "rend": "-",
             "damage": "1",
             "abilities": []
-          },
-          {
-            "name": "Raptadon’s Serrated Fangs",
-            "type": "melee",
-            "range": null,
-            "attacks": "3",
-            "hit": "4+",
-            "wound": "3+",
-            "rend": "1",
-            "damage": "1",
-            "abilities": ["Companion"]
           }
         ]
       },
       "abilities": [
         {
           "name": "Deadly Cohesion",
-          "phase": "chargePhase",
-          "phaseDetails": "Any Charge Phase",
-          "icon": "shooting",
+          "phase": "shootingPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Shooting Phase",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "If this unit is not in combat, pick a friendly **Raptadon Chargers** unit that charged this turn and is within 12\" of this unit to be the target.",
-          "effect": "This unit can use a **SHOOT** ability as if it were your shooting phase. It must target a visible enemy unit in combat with the target."
+          "declare": "Pick an enemy unit that was targeted by all of this unit’s shooting attacks this phase. Then, pick a friendly **Raptadon Chargers** unit in combat with that enemy unit to be the target of this ability.",
+          "effect": "The target can immediately use the ‘Retreat’ ability as if it were your movement phase and no mortal damage is inflicted on it when it does so. In addition, the target can still use **CHARGE** abilities this turn even though it used a **RETREAT** ability."
         }
       ],
       "summonedBy": null,
@@ -1011,7 +1061,12 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Faction Terrain"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Faction Terrain, Order, Seraphon",
       "stats": {
         "move": "-",
@@ -1022,7 +1077,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": null,
+      "points": 20,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1030,7 +1085,7 @@
       "weapons": {},
       "abilities": [
         {
-          "name": "Power Unleashed",
+          "name": "Focused Realmshaping",
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "offensive",
@@ -1038,24 +1093,24 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "If there are any friendly **SERAPHON WIZARDS** within 3\" of this terrain feature, pick another terrain feature within 24\" of this terrain feature, then pick up to 3 enemy units within 3\" of that terrain feature to be the targets.",
-          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If that terrain feature has a Health characteristic, inflict D3 mortal damage on it."
+          "declare": "If there are any friendly **SERAPHON WIZARDS** within 3\" of this terrain feature, pick another terrain feature within 24\" of this terrain feature to be the target.",
+          "effect": "Roll a dice. On a 3+, the target has the ‘Obscuring’ universal terrain ability for the rest of the battle."
         },
         {
-          "name": "Fierce Guardians",
+          "name": "Sacred Edifice",
           "phase": "combatPhase",
-          "phaseDetails": "Passive",
+          "phaseDetails": "Any Combat Phase",
           "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "Add 1 to hit rolls for combat attacks made by friendly **SAURUS** or **KROXIGOR** units that target an enemy unit while that enemy unit is within 9\" of this terrain feature."
+          "declare": "Pick each enemy unit within 9\" of this terrain feature to be the targets.",
+          "effect": "For the rest of the turn, add 1 to hit rolls for combat attacks made by friendly **SERAPHON** units that target those enemy units."
         }
       ],
       "summonedBy": null,
-      "loadout": "The following universal terrain abilities apply to this terrain feature (Terrain, 1.2):\n\nCover, Unstable",
+      "loadout": "The following universal terrain abilities apply to this terrain feature (Terrain, 1.2):\n\nCover, Impassable",
       "baseSize": "Use model",
       "notes": null
     },
@@ -1067,8 +1122,12 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": ["Skink", "Fly", "Cavalry", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "keywords": ["Favoured Spawning", "Skink", "Fly", "Cavalry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Hero, Cavalry, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "14\"",
@@ -1079,7 +1138,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 110,
+      "points": 120,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1087,7 +1146,7 @@
       "weapons": {
         "melee": [
           {
-            "name": "Ripperdactyl’s Tearing Jaws",
+            "name": "Ripperdactyl’s Jaws and Talons",
             "type": "melee",
             "range": null,
             "attacks": "3",
@@ -1095,7 +1154,7 @@
             "wound": "3+",
             "rend": "1",
             "damage": "1",
-            "abilities": ["Charge (+1 Damage)", "Companion"]
+            "abilities": ["Companion", "Anti-CAVALRY (+1 Rend)"]
           },
           {
             "name": "Skyblade",
@@ -1112,18 +1171,6 @@
       },
       "abilities": [
         {
-          "name": "Ripperdactyl Assault",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Battle, Any Combat Phase",
-          "icon": "offensive",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "Add 1 to the Attacks characteristic of **Moonstone Warspears** used by friendly **Ripperdactyl Riders** units wholly within 12\" of this unit for the rest of the turn."
-        },
-        {
           "name": "Toad Rage",
           "phase": "combatPhase",
           "phaseDetails": "Passive",
@@ -1133,25 +1180,25 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
+          "effect": "Add 1 to the Rend and Attacks characteristics of this unit’s **Ripperdactyl’s Jaws and Talons** that target enemy units that have a **Blot Toad**."
         },
         {
-          "name": "Blot Toad",
-          "phase": "startOfTurn",
-          "phaseDetails": "Once Per Battle (Army), Deployment Phase",
+          "name": "Scent of Blot Toad",
+          "phase": "shootingPhase",
+          "phaseDetails": "Once Per Battle (Army), Your Shooting Phase",
           "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.",
-          "effect": "Place a **Blot Toad** next to each target."
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
+          "effect": "Give the target a **Blot Toad** token"
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "50mm",
-      "notes": null
+      "notes": "This HERO can join an eligible regiment as a Favoured Spawning."
     },
     {
       "id": "b4d4aff3-8a21-5821-bfa0-2e75b20c7e9d",
@@ -1162,7 +1209,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Champion", "Skink", "Fly", "Cavalry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Cavalry, Champion, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "14\"",
@@ -1173,7 +1224,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 100,
+      "points": 110,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -1189,10 +1240,10 @@
             "wound": "4+",
             "rend": "-",
             "damage": "1",
-            "abilities": ["Anti-CAVALRY (+1 Rend)"]
+            "abilities": ["Charge (+1 Damage)"]
           },
           {
-            "name": "Ripperdactyl's Tearing Jaws",
+            "name": "Ripperdactyl's Jaws and Talons",
             "type": "melee",
             "range": null,
             "attacks": "3",
@@ -1200,7 +1251,7 @@
             "wound": "3+",
             "rend": "1",
             "damage": "1",
-            "abilities": ["Charge (+1 Damage)", "Companion"]
+            "abilities": ["Companion", "Anti-CAVALRY (+1 Rend)"]
           }
         ]
       },
@@ -1215,7 +1266,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
+          "effect": "Add 1 to the Rend and Attacks characteristics of this unit’s **Ripperdactyl’s Jaws and Talons** that target enemy units that have a **Blot Toad**."
         },
         {
           "name": "Blot Toad",
@@ -1226,8 +1277,8 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.",
-          "effect": "Place a **Blot Toad** next to each target."
+          "declare": "Pick an enemy unit to be the target.",
+          "effect": "Give the target a **Blot Toad** token."
         },
         {
           "name": "Dispersed Formation",
@@ -1256,7 +1307,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Champion", "Skink", "Fly", "Cavalry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Cavalry, Champion, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "14\"",
@@ -1283,10 +1338,10 @@
             "wound": "4+",
             "rend": "-",
             "damage": "1",
-            "abilities": ["Anti-CAVALRY (+1 Rend)"]
+            "abilities": ["Charge (+1 Damage)"]
           },
           {
-            "name": "Ripperdactyl's Tearing Jaws",
+            "name": "Ripperdactyl's Jaws and Talons",
             "type": "melee",
             "range": null,
             "attacks": "3",
@@ -1294,7 +1349,7 @@
             "wound": "3+",
             "rend": "1",
             "damage": "1",
-            "abilities": ["Charge (+1 Damage)", "Companion"]
+            "abilities": ["Anti-CAVALRY (+1 Rend)", "Companion"]
           }
         ]
       },
@@ -1309,7 +1364,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
+          "effect": "Add 1 to the Rend and Attacks characteristics of this unit’s **Ripperdactyl’s Jaws and Talons** that target enemy units that have a **Blot Toad**."
         },
         {
           "name": "Blot Toad",
@@ -1320,8 +1375,8 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.",
-          "effect": "Place a **Blot Toad** next to each target."
+          "declare": "Pick an enemy unit to be the target.",
+          "effect": "Give the target a **Blot Toad** token."
         },
         {
           "name": "Dispersed Formation",
@@ -1349,14 +1404,12 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": [
-        "Skink Starpriest, Skink Starseer or Favoured Spawning",
-        "Favoured Spawning",
-        "Saurus",
-        "Infantry",
-        "Hero"
+      "keywords": ["Favoured Spawning", "Saurus", "Infantry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
       "referenceKeywords": "Hero, Infantry, Order, Seraphon, Saurus",
       "stats": {
         "move": "5\"",
@@ -1367,7 +1420,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 100,
+      "points": 120,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1378,7 +1431,7 @@
             "name": "Celestite Warclub",
             "type": "melee",
             "range": null,
-            "attacks": "4",
+            "attacks": "5",
             "hit": "3+",
             "wound": "3+",
             "rend": "1",
@@ -1389,28 +1442,28 @@
       },
       "abilities": [
         {
-          "name": "Celestial Conduit",
-          "phase": "heroPhase",
-          "phaseDetails": "Reaction: You declared a SPELL ability for a friendly SERAPHON WIZARD wholly within 12\" of this unit",
-          "icon": "control",
+          "name": "Cupped Hands of The Old Ones",
+          "phase": "defensive",
+          "phaseDetails": "Once Per Turn (Army), Reaction: A visible friendly **SERAPHON** unit wholly within 12\" of this unit was picked as the target of a non-**CORE** ability",
+          "icon": "defensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": true,
           "declare": null,
-          "effect": "If that spell is successfully cast, for the rest of the turn, add 3 to the control scores of friendly **SERAPHON** units while they are wholly within 12\" of this unit."
+          "effect": "Roll a dice. Add 1 to the roll for each **asterism** you have witnessed. On a 6+, that ability has no effect on that friendly unit."
         },
         {
           "name": "Revivifying Energies",
-          "phase": "defensive",
+          "phase": "heroPhase",
           "phaseDetails": "Passive",
-          "icon": "defensive",
+          "icon": "rallying",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Friendly **SERAPHON INFANTRY** units have **WARD (6+)** while they are wholly within 12\" of this unit. If a unit already has **WARD (6+)**, it has **WARD (5+)** instead."
+          "effect": "Each time a friendly **SERAPHON** unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
         }
       ],
       "summonedBy": null,
@@ -1433,7 +1486,11 @@
         "Saurus",
         "Infantry"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Infantry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Saurus",
       "stats": {
         "move": "5\"",
@@ -1444,7 +1501,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 110,
+      "points": 120,
       "modelCount": 5,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -1475,78 +1532,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While any friendly **SLANN** units are within this unit’s combat range, both this unit and those **SLANN** units have **WARD (5+)**."
-        }
-      ],
-      "summonedBy": null,
-      "loadout": null,
-      "baseSize": "32mm",
-      "notes": null
-    },
-    {
-      "id": "ff1de02f-3bf9-52ea-8cd0-1347f7434bf8",
-      "name": "Saurus Oldblood",
-      "subname": null,
-      "cardType": "Warscroll",
-      "source": "aos-4e",
-      "faction_id": "SERAPHON",
-      "factions": ["Seraphon"],
-      "keywords": ["Saurus", "Infantry", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Hero, Infantry, Order, Seraphon, Saurus",
-      "stats": {
-        "move": "5\"",
-        "save": "4+",
-        "control": "2",
-        "health": "7",
-        "ward": null,
-        "wizard": null,
-        "priest": null
-      },
-      "points": 80,
-      "modelCount": 1,
-      "cannotBeReinforced": true,
-      "isSpearhead": false,
-      "isLegends": false,
-      "weapons": {
-        "melee": [
-          {
-            "name": "Relic Celestite Weapon",
-            "type": "melee",
-            "range": null,
-            "attacks": "5",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "1",
-            "damage": "2",
-            "abilities": []
-          }
-        ]
-      },
-      "abilities": [
-        {
-          "name": "Wrath of the Seraphon",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Battle, Any Combat Phase",
-          "icon": "offensive",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "For the rest of the turn, add 1 to wound rolls for combat attacks made by friendly **SAURUS INFANTRY** units while they are wholly within 12\" of this unit."
-        },
-        {
-          "name": "Predatory Exemplar",
-          "phase": "combatPhase",
-          "phaseDetails": "Reaction: You declared a FIGHT ability for this unit",
-          "icon": "offensive",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": true,
-          "declare": null,
-          "effect": "Pick a friendly non-**HERO SAURUS INFANTRY** unit that has not used a **FIGHT** ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved."
+          "effect": "While any friendly **SERAPHON INFANTRY HEROES** are within this unit’s combat range, both this unit and those **SERAPHON INFANTRY HEROES** have **WARD (5+)**."
         }
       ],
       "summonedBy": null,
@@ -1563,59 +1549,28 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Monster", "Saurus", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Hero, Monster, Order, Seraphon, Saurus",
       "stats": {
         "move": "10\"",
         "save": "4+",
         "control": "5",
-        "health": "14",
+        "health": "15",
         "ward": null,
         "wizard": null,
         "priest": null
       },
-      "points": 210,
+      "points": 300,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
       "isLegends": false,
       "weapons": {
-        "ranged": [
-          {
-            "name": "Sunbolt Gauntlet",
-            "type": "ranged",
-            "range": "12\"",
-            "attacks": "D6",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "1",
-            "damage": "1",
-            "abilities": ["Shoot in Combat"]
-          }
-        ],
         "melee": [
-          {
-            "name": "Carnosaur’s Massive Jaws",
-            "type": "melee",
-            "range": null,
-            "attacks": "3",
-            "hit": "4+",
-            "wound": "2+",
-            "rend": "2",
-            "damage": "3",
-            "abilities": ["Companion"]
-          },
-          {
-            "name": "Carnosaur’s Clawed Forelimbs",
-            "type": "melee",
-            "range": null,
-            "attacks": "4",
-            "hit": "4+",
-            "wound": "2+",
-            "rend": "1",
-            "damage": "3",
-            "abilities": ["Companion"]
-          },
           {
             "name": "Sunstone Spear",
             "type": "melee",
@@ -1623,9 +1578,20 @@
             "attacks": "5",
             "hit": "3+",
             "wound": "3+",
-            "rend": "1",
+            "rend": "2",
             "damage": "2",
             "abilities": ["Charge (+1 Damage)"]
+          },
+          {
+            "name": "Carnosaur’s Jaws and Claws",
+            "type": "melee",
+            "range": null,
+            "attacks": "6",
+            "hit": "4+",
+            "wound": "2+",
+            "rend": "2",
+            "damage": "3",
+            "abilities": ["Companion"]
           }
         ]
       },
@@ -1640,10 +1606,10 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Jaws** **and Claws** is 4."
         },
         {
-          "name": "Terror",
+          "name": "Bloodroar",
           "phase": "endOfTurn",
           "phaseDetails": "Passive",
           "icon": "control",
@@ -1652,22 +1618,23 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
+          "effect": "If this unit charged this turn, subtract 5 from the control scores of enemy non-**MONSTER** units while they are in combat with this unit."
         },
         {
-          "name": "Spearhead of the Charge",
-          "phase": "chargePhase",
-          "phaseDetails": "Passive",
-          "icon": "movement",
+          "name": "Inspire Carnage",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Reaction: You delcared the 'Fight' ability for this unit",
+          "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
-          "isReaction": false,
+          "isReaction": true,
           "declare": null,
-          "effect": "If this unit charged this turn, add 1 to charge rolls for friendly **SAURUS** units while they are wholly within 18\" of this unit for the rest of the turn."
+          "effect": "After that ability has been resolved, pick up to 3 other visible friendly **SERAPHON** units that are in combat and wholly within 12\" of this unit to be the targets.\n\nFor each target:\n\n• You can make a pile-in move.\n\n• Then, pick an enemy unit in combat with that target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.",
+          "keywords": ["Rampage"]
         },
         {
-          "name": "Blood Frenzy",
+          "name": "Crimson Frenzy",
           "phase": "combatPhase",
           "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
           "icon": "offensive",
@@ -1676,14 +1643,88 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "If this unit is in combat with any damaged enemy **MONSTERS**, roll a dice. On a 3+, this unit has **STRIKE-FIRST** for the rest of the turn.",
-          "keywords": ["Rampage"]
+          "effect": "For the rest of the turn, add 1 to hit rolls for attacks made with this unit’s **Companion** weapons while any enemy units have been destroyed this turn."
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "120 x 92mm",
       "notes": null
+    },
+    {
+      "id": "2998adde-439f-5f2d-8c18-63fdbb14b856",
+      "name": "Saurus Scar-Veteran",
+      "subname": null,
+      "cardType": "Warscroll",
+      "source": "aos-4e",
+      "faction_id": "SERAPHON",
+      "factions": ["Seraphon"],
+      "keywords": ["Saurus", "Infantry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
+      "referenceKeywords": "Hero, Infantry, Order, Seraphon, Saurus",
+      "stats": {
+        "move": "5\"",
+        "save": "4+",
+        "control": "2",
+        "health": "6",
+        "ward": null,
+        "wizard": null,
+        "priest": null
+      },
+      "points": 110,
+      "modelCount": 1,
+      "cannotBeReinforced": true,
+      "isSpearhead": false,
+      "isLegends": false,
+      "weapons": {
+        "melee": [
+          {
+            "name": "Relic Celestite Weapon",
+            "type": "melee",
+            "range": null,
+            "attacks": "5",
+            "hit": "3+",
+            "wound": "3+",
+            "rend": "1",
+            "damage": "2",
+            "abilities": ["Anti-MONSTER (+1 Rend)"]
+          }
+        ]
+      },
+      "abilities": [
+        {
+          "name": "Wrath of the Seraphon",
+          "phase": "defensive",
+          "phaseDetails": "Passive",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "Each time you make an unmodified save roll of 6 for a combat attack that targets a friendly **KROXIGOR** or non-**HERO SAURUS INFANTRY** unit that is wholly within 12\" of and visible to this unit, inflict 1 mortal damage on the attacking unit after the **FIGHT** ability has been resolved."
+        },
+        {
+          "name": "Enforcer of The Great Plan",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "For the rest of the turn:\n\n• This unit’s **Relic Celestite Weapon** has **Crit (2 Hits)**.\n• Add **X** to the Attacks characteristic of this unit’s **Relic Celestite Weapon**, where **X** is equal to the number of **asterisms** you have witnessed."
+        }
+      ],
+      "summonedBy": null,
+      "loadout": null,
+      "baseSize": "32mm",
+      "notes": "This HERO can join an eligible regiment as a Favoured Spawning."
     },
     {
       "id": "760c107d-82dd-5fac-9283-904a4342a89f",
@@ -1693,8 +1734,12 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": ["Saurus", "Cavalry", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "keywords": ["Favoured Spawning", "Saurus", "Cavalry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Hero, Cavalry, Order, Seraphon, Saurus",
       "stats": {
         "move": "10\"",
@@ -1705,7 +1750,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 140,
+      "points": 130,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1713,107 +1758,14 @@
       "weapons": {
         "melee": [
           {
-            "name": "Aggradon’s Rending Bites and Striking Talons",
+            "name": "Aggradon’s Jaws and Talons",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "2",
             "hit": "4+",
             "wound": "3+",
             "rend": "2",
             "damage": "2",
-            "abilities": ["Companion"]
-          },
-          {
-            "name": "Celestite Spear or Club",
-            "type": "melee",
-            "range": null,
-            "attacks": "4",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "2",
-            "damage": "2",
-            "abilities": ["Charge (+1 Damage)"]
-          }
-        ]
-      },
-      "abilities": [
-        {
-          "name": "Alpha Roar",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Battle (Army), Any Combat Phase",
-          "icon": "offensive",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick this unit and each friendly **Aggradon Lancers** unit wholly within 12\" of it to be the targets.",
-          "effect": "Add 1 to the Attacks characteristic of the targets’ **Companion** weapons for the rest of the turn. In addition, place a **rage token** next to each target, to a maximum of 3 per unit."
-        },
-        {
-          "name": "Primal Rage",
-          "phase": "endOfTurn",
-          "phaseDetails": "End of Any Turn",
-          "icon": "offensive",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "This unit must use this ability each turn.\n\nIf this unit used any **FIGHT** abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any **FIGHT** abilities this turn, remove all **rage tokens** it has.\n\nAdd 1 to the Attacks characteristic of this unit’s **Companion** weapons for each **rage token** it has until the end of the next turn."
-        }
-      ],
-      "summonedBy": null,
-      "loadout": null,
-      "baseSize": "90 x 52mm",
-      "notes": null
-    },
-    {
-      "id": "964a66d5-b020-5590-bd06-acb2f1e6728c",
-      "name": "Saurus Scar-Veteran on Carnosaur",
-      "subname": null,
-      "cardType": "Warscroll",
-      "source": "aos-4e",
-      "faction_id": "SERAPHON",
-      "factions": ["Seraphon"],
-      "keywords": ["Monster", "Saurus", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Hero, Monster, Order, Seraphon, Saurus",
-      "stats": {
-        "move": "10\"",
-        "save": "4+",
-        "control": "5",
-        "health": "14",
-        "ward": null,
-        "wizard": null,
-        "priest": null
-      },
-      "points": 190,
-      "modelCount": 1,
-      "cannotBeReinforced": true,
-      "isSpearhead": false,
-      "isLegends": false,
-      "weapons": {
-        "melee": [
-          {
-            "name": "Carnosaur’s Massive Jaws",
-            "type": "melee",
-            "range": null,
-            "attacks": "3",
-            "hit": "4+",
-            "wound": "2+",
-            "rend": "2",
-            "damage": "3",
-            "abilities": ["Companion"]
-          },
-          {
-            "name": "Carnosaur’s Clawed Forelimbs",
-            "type": "melee",
-            "range": null,
-            "attacks": "4",
-            "hit": "4+",
-            "wound": "2+",
-            "rend": "1",
-            "damage": "3",
             "abilities": ["Companion"]
           },
           {
@@ -1825,7 +1777,93 @@
             "wound": "3+",
             "rend": "1",
             "damage": "2",
-            "abilities": []
+            "abilities": ["Anti-MONSTER (+1 Rend)"]
+          }
+        ]
+      },
+      "abilities": [
+        {
+          "name": "Leaping Horror",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "movement",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "If this unit charged this turn, pick a visible enemy **HERO** within 12\" of it to be the target.",
+          "effect": "Roll 2D6. This unit can move a distance up to the value of the roll. During that move, it can pass through models in enemy **INFANTRY** units but must end that move in combat with the target."
+        },
+        {
+          "name": "Fury of the Pack",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": 1,
+          "isReaction": false,
+          "declare": "Pick a visible friendly **Aggradon Lancers** unit wholly within 12\" of this unit to be the target.",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of the target’s **Companion** weapons for each model in the target unit that is slain. In addition, the target cannot use commands for the rest of the phase.\n\n**Designer’s Note**: *Models that have been slain and returned to the target unit do not count as being slain for the purposes of this ability.*"
+        }
+      ],
+      "summonedBy": null,
+      "loadout": null,
+      "baseSize": "90 x 52mm",
+      "notes": "This HERO can join an eligible regiment as a Favoured Spawning."
+    },
+    {
+      "id": "964a66d5-b020-5590-bd06-acb2f1e6728c",
+      "name": "Saurus Scar-Veteran on Carnosaur",
+      "subname": null,
+      "cardType": "Warscroll",
+      "source": "aos-4e",
+      "faction_id": "SERAPHON",
+      "factions": ["Seraphon"],
+      "keywords": ["Monster", "Saurus", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
+      "referenceKeywords": "Hero, Monster, Order, Seraphon, Saurus",
+      "stats": {
+        "move": "10\"",
+        "save": "4+",
+        "control": "5",
+        "health": "15",
+        "ward": null,
+        "wizard": null,
+        "priest": null
+      },
+      "points": 260,
+      "modelCount": 1,
+      "cannotBeReinforced": true,
+      "isSpearhead": false,
+      "isLegends": false,
+      "weapons": {
+        "melee": [
+          {
+            "name": "Relic Celestite Weapon",
+            "type": "melee",
+            "range": null,
+            "attacks": "5",
+            "hit": "3+",
+            "wound": "3+",
+            "rend": "1",
+            "damage": "2",
+            "abilities": ["Anti-MONSTER (+1 Rend)"]
+          },
+          {
+            "name": "Carnosaur’s Jaws and Claws",
+            "type": "melee",
+            "range": null,
+            "attacks": "6",
+            "hit": "4+",
+            "wound": "2+",
+            "rend": "2",
+            "damage": "3",
+            "abilities": ["Companion"]
           }
         ]
       },
@@ -1840,31 +1878,31 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Jaws** **and Claws** is 4."
         },
         {
-          "name": "Terror",
-          "phase": "endOfTurn",
-          "phaseDetails": "Passive",
-          "icon": "control",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
-        },
-        {
-          "name": "Maim and Tear",
-          "phase": "endOfTurn",
-          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
+          "name": "Enforcer of The Great Plan",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
           "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy **HERO** in combat with this unit to be the target.",
-          "effect": "Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target.",
+          "declare": null,
+          "effect": "For the rest of the turn:\n\n• This unit’s **Relic Celestite Weapon** has **Crit (2 Hits)**.\n• Add **X** to the Attacks characteristic of this unit’s **Relic Celestite Weapon**, where **X** is equal to the number of **asterisms** you have witnessed."
+        },
+        {
+          "name": "Devour",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "special",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. If the target has 10 or more models, roll 3 dice instead.\n\nFor each roll that exceeds the target’s Health characteristic, 1 model in the target unit is slain.\n\nThen, **Heal (X)** this unit, where **X** is the number of models in the target unit that were slain.",
           "keywords": ["Rampage"]
         }
       ],
@@ -1888,7 +1926,11 @@
         "Saurus",
         "Infantry"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Infantry, Champion, Musician (1/10), Standard Bearer (1/10), Order, Seraphon, Saurus",
       "stats": {
         "move": "5\"",
@@ -1930,7 +1972,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Add 1 to save rolls for this unit while each model in this unit is contesting an objective you control."
+          "effect": "Add 1 to save rolls for this unit while it has not charged in the same turn."
         }
       ],
       "summonedBy": null,
@@ -1946,8 +1988,12 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": ["Saurus", "Cavalry", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "keywords": ["Favoured Spawning", "Saurus", "Cavalry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Hero, Cavalry, Order, Seraphon, Saurus",
       "stats": {
         "move": "10\"",
@@ -2050,7 +2096,11 @@
         "Warmaster",
         "Hero"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Warmaster, Hero, Wizard (3), Infantry, Fly, Ward (6+), Order, Seraphon, Slann",
       "stats": {
         "move": "5\"",
@@ -2134,7 +2184,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Monster", "Saurus", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Hero, Monster, Order, Seraphon, Saurus",
       "stats": {
         "move": "10\"",
@@ -2251,17 +2305,17 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": ["Monster", "Wizard (1)", "Hero"],
+      "keywords": ["Priest (1)", "Favoured Spawning", "Monster", "Hero"],
       "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Hero, Monster, Wizard(1), Order, Seraphon, Skink",
+      "referenceKeywords": "Hero, Monster, Priest (1), Order, Seraphon, Skink",
       "stats": {
         "move": "10\"",
         "save": "4+",
         "control": "5",
         "health": "14",
         "ward": null,
-        "wizard": "1",
-        "priest": null
+        "wizard": null,
+        "priest": "1"
       },
       "points": 200,
       "modelCount": 1,
@@ -2275,7 +2329,7 @@
             "type": "ranged",
             "range": "15\"",
             "attacks": "D6",
-            "hit": "3+",
+            "hit": "4+",
             "wound": "3+",
             "rend": "1",
             "damage": "2",
@@ -2283,17 +2337,6 @@
           }
         ],
         "melee": [
-          {
-            "name": "Troglodon’s Talons",
-            "type": "melee",
-            "range": null,
-            "attacks": "2",
-            "hit": "4+",
-            "wound": "3+",
-            "rend": "1",
-            "damage": "2",
-            "abilities": ["Companion"]
-          },
           {
             "name": "Divining Rod",
             "type": "melee",
@@ -2306,12 +2349,12 @@
             "abilities": []
           },
           {
-            "name": "Troglodon’s Jaws",
+            "name": "Troglodon’s Jaws and Claws",
             "type": "melee",
             "range": null,
-            "attacks": "3",
+            "attacks": "4",
             "hit": "4+",
-            "wound": "3+",
+            "wound": "2+",
             "rend": "1",
             "damage": "3",
             "abilities": ["Crit (Mortal)", "Companion"]
@@ -2329,32 +2372,19 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Troglodon’s Jaws** is 2."
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Troglodon’s Jaws** **and Claws** is 3."
         },
         {
-          "name": "Terror",
+          "name": "Geomantic Divination",
           "phase": "endOfTurn",
-          "phaseDetails": "Passive",
+          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
           "icon": "control",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
-        },
-        {
-          "name": "Noxious Roar",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
-          "icon": "defensive",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick up to 3 enemy units in combat with this unit to be the targets.",
-          "effect": "Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn.",
-          "keywords": ["Rampage"]
+          "effect": "Give this unit 1 ritual point if it is within 6\" of the centre of the battlefield."
         },
         {
           "name": "Troglodon Regeneration",
@@ -2367,12 +2397,25 @@
           "isReaction": false,
           "declare": null,
           "effect": "**Heal (D3)** this unit."
+        },
+        {
+          "name": "Noxious Roar",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. Add 1 to the roll if that enemy unit has 10 or more models. On a 3+, for the rest of the turn, attacks made by this unit that target that enemy unit score critical hits on unmodified hit rolls of 5+.",
+          "keywords": ["Rampage"]
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "120 x 92mm",
-      "notes": null
+      "notes": "This HERO can join an eligible regiment as a Favoured Spawning."
     },
     {
       "id": "8d8a4447-6989-5f0a-b872-855ba9a4363b",
@@ -2383,24 +2426,28 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": [
-        "Skink Starpriest, Skink Starseer or Favoured Spawning",
-        "Wizard (1)",
+        "Priest (1)",
+        "Favoured Spawning",
         "Infantry",
         "Skink",
         "Hero"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Hero, Wizard (1), Infantry, Order, Seraphon, Skink",
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
+      "referenceKeywords": "Hero, Priest (1), Infantry, Order, Seraphon, Skink",
       "stats": {
         "move": "8\"",
         "save": "6+",
         "control": "2",
         "health": "5",
         "ward": null,
-        "wizard": "1",
-        "priest": null
+        "wizard": null,
+        "priest": "1"
       },
-      "points": 90,
+      "points": 100,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2422,22 +2469,22 @@
       },
       "abilities": [
         {
-          "name": "Serpent Staff",
+          "name": "Wings of Tepok",
           "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "offensive",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick a visible friendly **SERAPHON** unit wholly within 18\" of this unit to be the target.",
-          "effect": "Roll a dice. On a 2+, the target’s melee weapons have **Crit (Auto-wound)** until the start of your next turn."
+          "declare": "Pick a visible friendly **SERAPHON** unit wholly within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 2+, until the start of your next turn, the target has **FLY**."
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "25mm",
-      "notes": "This HERO can join Lord Kroak’s or a Slann Starmaster’s regiment."
+      "notes": "This HERO can join an eligible regiment as a Favoured Spawning."
     },
     {
       "id": "ed23d8d8-9489-5e47-9899-5acf3f785dff",
@@ -2447,26 +2494,23 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": [
-        "Skink Starpriest, Skink Starseer or Favoured Spawning",
-        "Wizard (2)",
-        "Infantry",
-        "Skink",
-        "Fly",
-        "Hero"
+      "keywords": ["Priest (1)", "Infantry", "Skink", "Fly", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Hero, Wizard (2), Infantry, Fly, Order, Seraphon, Skink",
+      "referenceKeywords": "Hero, Priest (1), Infantry, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "5\"",
         "save": "4+",
         "control": "2",
         "health": "6",
         "ward": null,
-        "wizard": "2",
-        "priest": null
+        "wizard": null,
+        "priest": "1"
       },
-      "points": 140,
+      "points": 120,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2477,9 +2521,9 @@
             "name": "Astromancer’s Staff",
             "type": "melee",
             "range": null,
-            "attacks": "2",
+            "attacks": "3",
             "hit": "4+",
-            "wound": "3+",
+            "wound": "4+",
             "rend": "1",
             "damage": "D3",
             "abilities": []
@@ -2490,33 +2534,33 @@
         {
           "name": "Scry the Stars",
           "phase": "heroPhase",
-          "phaseDetails": "Once Per Battle (Army), Your Hero Phase",
+          "phaseDetails": "Once Per Battle (Army), Any Hero Phase",
           "icon": "defensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "Roll a number of dice equal to the current battle round number. For each 3+, pick a friendly **SERAPHON** unit wholly within 18\" of this unit. That unit has **WARD (5+)** until the start of your next turn."
+          "declare": "Pick up to **X** visible friendly **SERAPHON** units wholly within 12\" of this unit to be the targets, where **X** is equal to the number of **asterisms** you have witnessed.",
+          "effect": "The targets have **WARD (5+)** until the start of your next turn."
         },
         {
-          "name": "Celestial Doom",
+          "name": "Astral Revelation",
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "offensive",
-          "castingValue": 7,
+          "castingValue": 3,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick a visible enemy unit within 18\" to be the target, then make a casting roll of 2D6.",
-          "effect": "Ward rolls cannot be made for the target for the rest of the turn.",
-          "keywords": ["Spell"]
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target, then make a chanting roll of D6.",
+          "effect": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Add 1 to wound rolls for combat attacks that target those enemy units until the start of your next turn.",
+          "keywords": ["Prayer"]
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "50mm",
-      "notes": "This HERO can join Lord Kroak's or Slann Starmaster's regiment."
+      "notes": null
     },
     {
       "id": "6c7b5619-bb89-5670-a529-f580113b8916",
@@ -2527,7 +2571,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Champion", "Infantry", "Skink"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Infantry, Champion, Order, Seraphon, Skink",
       "stats": {
         "move": "8\"",
@@ -2538,7 +2586,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 70,
+      "points": 80,
       "modelCount": 10,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -2546,7 +2594,7 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Javelins and Boltspitters",
+            "name": "Javelin or Boltspitter",
             "type": "ranged",
             "range": "12\"",
             "attacks": "2",
@@ -2559,10 +2607,10 @@
         ],
         "melee": [
           {
-            "name": "Celestite Daggers and Moonstone Clubs",
+            "name": "Moonstone Dagger or Club",
             "type": "melee",
             "range": null,
-            "attacks": "1",
+            "attacks": "2",
             "hit": "4+",
             "wound": "5+",
             "rend": "-",
@@ -2573,16 +2621,16 @@
       },
       "abilities": [
         {
-          "name": "Swift and Nimble",
-          "phase": "movementPhase",
-          "phaseDetails": "Passive",
-          "icon": "movement",
+          "name": "Cunning Skirmishers",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "When this unit uses the ‘Redeploy’ command, when determining the distance this unit can move, you can roll 2 dice instead of 1 and pick either result."
+          "declare": "Pick an enemy non-**MONSTER** non-**WAR MACHINE** unit in combat with this unit to be the target.",
+          "effect": "For the rest of the turn, while that enemy unit is in combat with this unit, that enemy unit must pick this unit as the target of pile-in moves."
         }
       ],
       "summonedBy": null,
@@ -2599,26 +2647,30 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": [
+        "Ward (5+)",
         "Wizard (3)",
         "Slann",
         "Infantry",
-        "Ward (6+)",
         "Fly",
         "Warmaster",
         "Hero"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
-      "referenceKeywords": "Warmaster, Hero, Wizard (3), Infantry, Fly, Ward (6+), Order, Seraphon, Slann",
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
+      "referenceKeywords": "Warmaster, Hero, Wizard (3), Infantry, Fly, Ward (5+), Order, Seraphon, Slann",
       "stats": {
-        "move": "5\"",
+        "move": "6\"",
         "save": "5+",
         "control": "2",
         "health": "9",
-        "ward": "6+",
+        "ward": "5+",
         "wizard": "3",
         "priest": null
       },
-      "points": 260,
+      "points": 230,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2640,19 +2692,31 @@
       },
       "abilities": [
         {
-          "name": "Celestial Reinforcements",
+          "name": "Guided by the Stars",
+          "phase": "startOfTurn",
+          "phaseDetails": "Once Per Battle (Army), Start of Battle Round",
+          "icon": "movement",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "You can only use this ability if you have witnessed 4 or more **asterisms**. Pick up to 3 friendly **SERAPHON** units that are not in combat to be the targets.",
+          "effect": "Each target can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "name": "Priestly Attendants",
           "phase": "heroPhase",
-          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "phaseDetails": "Reaction: You declared a SPELL ability for this unit in your turn",
           "icon": "rallying",
           "castingValue": null,
           "chantValue": null,
-          "cpCost": 1,
-          "isReaction": false,
-          "declare": "Pick a friendly **SERAPHON** unit that started the battle with 3 or more models and that has been destroyed to be the target.",
-          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 9\" from all enemy units."
+          "cpCost": null,
+          "isReaction": true,
+          "declare": null,
+          "effect": "Pick a visible friendly **SERAPHON PRIEST** within 12\" of this unit to be the target and remove any number of ritual points from it. For each ritual point you remove, add 1 to the casting roll for that **SPELL** ability.\n\nThis reaction can be used multiple times in the same phase but cannot be used more than once per **SPELL** ability."
         },
         {
-          "name": "Celestial Equilibrium",
+          "name": "Will of the Slann",
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "special",
@@ -2661,32 +2725,8 @@
           "cpCost": null,
           "isReaction": false,
           "declare": "Make a casting roll of 2D6.",
-          "effect": "For the rest of the turn, add 1 to casting rolls made for other friendly **SERAPHON WIZARDS** while they are wholly within 12\" of this unit.",
+          "effect": "Until the start of your next turn, while this unit is contesting an objective, other visible friendly **SERAPHON** units wholly within 9\" of this unit also count as contesting that objective.",
           "keywords": ["Spell"]
-        },
-        {
-          "name": "Arcane Vassal",
-          "phase": "heroPhase",
-          "phaseDetails": "Once Per Turn, Any Hero Phase",
-          "icon": "special",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick a friendly **SKINK WIZARD** wholly within 18\" of this unit to be the target.",
-          "effect": "Measure the range and visibility of the next **SPELL** ability used by this unit this phase from the target instead of from this unit.\n\nThe target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’."
-        },
-        {
-          "name": "Masters of Order",
-          "phase": "heroPhase",
-          "phaseDetails": "Passive",
-          "icon": "special",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "Add 1 to casting rolls for this unit. In addition, this unit can use an **UNBIND** ability if an enemy **WIZARD** anywhere on the battlefield uses a **SPELL** ability instead of an enemy **WIZARD** within 30\" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30\" of it."
         }
       ],
       "summonedBy": null,
@@ -2703,7 +2743,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Beast", "Skink"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Beast, Order, Seraphon, Skink",
       "stats": {
         "move": "5\"",
@@ -2714,7 +2758,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 100,
+      "points": 130,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2722,26 +2766,15 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Glob of Flame Acid",
+            "name": "Glob of Flaming Acid",
             "type": "ranged",
-            "range": "16\"",
-            "attacks": "1",
+            "range": "18\"",
+            "attacks": "3",
             "hit": "4+",
             "wound": "2+",
             "rend": "2",
-            "damage": "D3+3",
+            "damage": "D3+2",
             "abilities": ["Companion"]
-          },
-          {
-            "name": "Stream of Fire",
-            "type": "ranged",
-            "range": "10\"",
-            "attacks": "5",
-            "hit": "2+",
-            "wound": "3+",
-            "rend": "1",
-            "damage": "1",
-            "abilities": ["Anti-INFANTRY (+1 Rend)", "Companion"]
           }
         ],
         "melee": [
@@ -2749,11 +2782,11 @@
             "name": "Fiery Maw",
             "type": "melee",
             "range": null,
-            "attacks": "3",
-            "hit": "3+",
+            "attacks": "4",
+            "hit": "4+",
             "wound": "3+",
             "rend": "2",
-            "damage": "3",
+            "damage": "D3",
             "abilities": ["Companion"]
           }
         ]
@@ -2769,19 +2802,19 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This unit has a crew of 3 **Sun Acolytes** that are tokens.\n\nAdd 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1 for the rest of the battle.\n\nEach time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the **ATTACK** ability has been resolved (the damage point is still inflicted)."
+          "effect": "This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1.\n\nEach time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the **ATTACK** ability has been resolved (the damage point is still inflicted)."
         },
         {
-          "name": "Acid-fuelled Flame",
+          "name": "Scorching Splash",
           "phase": "shootingPhase",
-          "phaseDetails": "Passive",
-          "icon": "shooting",
+          "phaseDetails": "Once Per Turn (Army), Any Shooting Phase",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "Each time this unit uses a **SHOOT** ability, you must pick either its **Glob of Flame Acid** or its **Stream of Fire** ranged weapon.\n\nIn addition, after resolving shooting attacks made with this unit’s **Glob of Flame Acid**, if any damage points were allocated to an enemy unit by those attacks, subtract 1 from save rolls for that enemy unit for the rest of the turn."
+          "declare": "Pick an enemy unit that was targeted by all of this unit’s shooting attacks this phase to be the target.",
+          "effect": "Roll a dice. Add 1 to the roll if the target has 5 or more models. On a 4+, the target has the **SCORCHED** keyword for the rest of the battle. Ignore positive modifiers to hit rolls and wound rolls for attacks made by **SCORCHED** enemy units, even if this unit has been destroyed."
         }
       ],
       "summonedBy": null,
@@ -2817,29 +2850,18 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Sunfire Throwers",
-            "type": "ranged",
-            "range": "10\"",
-            "attacks": "2D6",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "-",
-            "damage": "1",
-            "abilities": ["Anti-INFANTRY (+1 Rend)", "Crit (2 Hits)"]
-          },
-          {
-            "name": "Skystreak Bow",
+            "name": "Howdah Heavy Weaponry",
             "type": "ranged",
             "range": "18\"",
             "attacks": "3",
             "hit": "3+",
             "wound": "3+",
-            "rend": "1",
-            "damage": "2",
-            "abilities": ["Anti-MONSTER (+1 Rend)"]
+            "rend": "2",
+            "damage": "3",
+            "abilities": []
           },
           {
-            "name": "Handlers’ Meteoric Javelins",
+            "name": "Skink Handlers' Javelins",
             "type": "ranged",
             "range": "12\"",
             "attacks": "6",
@@ -2852,7 +2874,7 @@
         ],
         "melee": [
           {
-            "name": "Stegadon’s Horns and Jaws",
+            "name": "Stegadon’s Horns and Feet",
             "type": "melee",
             "range": null,
             "attacks": "6",
@@ -2875,24 +2897,36 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Feet** is 4."
         },
         {
-          "name": "Unstoppable Stampede",
+          "name": "Stegadon Charge",
           "phase": "chargePhase",
-          "phaseDetails": "Once Per Turn (Army), Any Charge Phase",
-          "icon": "special",
+          "phaseDetails": "Once Per Turn (Army), Your Charge Phase",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "If this unit charged this phase, pick an enemy **INFANTRY** unit in combat with it to be the target.",
-          "effect": "Inflict D3 mortal damage on the target. Then, this unit can move 2D6\". This unit can pass through models in the target unit but must end that move in combat.",
+          "declare": null,
+          "effect": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for this unit, to a maximum of 3."
+        },
+        {
+          "name": "Lead the Stampede",
+          "phase": "chargePhase",
+          "phaseDetails": "Once Per Turn (Army), Any Charge Phase",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.",
+          "effect": "Roll a D3 for each friendly unit within 1\" of the target that charged this turn. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
           "keywords": ["Rampage"]
         }
       ],
       "summonedBy": null,
-      "loadout": "This unit is armed with Handlers’ Meteoric Javelins and Stegadon’s Horns and Jaws, and 1 of the following options:\n\n• Skystreak Bow\n• Sunfire Throwers",
+      "loadout": null,
       "baseSize": "120 x 92mm",
       "notes": null
     },
@@ -2916,7 +2950,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 160,
+      "points": 230,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2924,29 +2958,18 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Sunfire Throwers",
-            "type": "ranged",
-            "range": "10\"",
-            "attacks": "2D6",
-            "hit": "3+",
-            "wound": "3+",
-            "rend": "-",
-            "damage": "1",
-            "abilities": ["Anti-INFANTRY (+1 Rend)", "Crit (2 Hits)"]
-          },
-          {
-            "name": "Skystreak Bow",
+            "name": "Howdah Heavy Weaponry",
             "type": "ranged",
             "range": "18\"",
             "attacks": "3",
             "hit": "3+",
             "wound": "3+",
-            "rend": "1",
-            "damage": "2",
-            "abilities": ["Anti-MONSTER (+1 Rend)"]
+            "rend": "2",
+            "damage": "3",
+            "abilities": []
           },
           {
-            "name": "Handlers’ Meteoric Javelins",
+            "name": "Skink Handlers' Javelins",
             "type": "ranged",
             "range": "12\"",
             "attacks": "6",
@@ -2959,18 +2982,18 @@
         ],
         "melee": [
           {
-            "name": "Meteoric Warspear",
+            "name": "Chief's Warspear",
             "type": "melee",
             "range": null,
-            "attacks": "3",
-            "hit": "3+",
-            "wound": "3+",
+            "attacks": "5",
+            "hit": "4+",
+            "wound": "4+",
             "rend": "1",
-            "damage": "1",
-            "abilities": []
+            "damage": "2",
+            "abilities": ["Crit (Auto-wound)"]
           },
           {
-            "name": "Stegadon’s Horns and Jaws",
+            "name": "Stegadon's Horns and Feet",
             "type": "melee",
             "range": null,
             "attacks": "6",
@@ -2993,22 +3016,10 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Feet** is 4."
         },
         {
-          "name": "Skink Coordination",
-          "phase": "movementPhase",
-          "phaseDetails": "Passive",
-          "icon": "movement",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "If a friendly non-**MONSTER SKINK** unit uses the ‘Redeploy’ command while it is wholly within 18\" of this unit, no command points are spent."
-        },
-        {
-          "name": "Crushing Stomps",
+          "name": "Thunderous Charge",
           "phase": "combatPhase",
           "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
           "icon": "offensive",
@@ -3016,13 +3027,25 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy unit in combat with this unit to be the target.",
-          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 2 to the amount of mortal damage inflicted, if any, if this unit charged this turn.",
+          "declare": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.",
+          "effect": "Roll a D3. On a 2+:\n\n• Inflict an amount of mortal damage on the target equal to the roll.\n• If the target is a **MONSTER**, the target has **STRIKE-LAST** for the rest of the turn.",
           "keywords": ["Rampage"]
+        },
+        {
+          "name": "Call of Itzl",
+          "phase": "combatPhase",
+          "phaseDetails": "Once Per Battle (Army), Any Combat Phase",
+          "icon": "offensive",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "For the rest of the phase, add 1 to hit rolls for attacks made with **Companion** weapons by friendly **SKINK MONSTERS** that target that enemy unit."
         }
       ],
       "summonedBy": null,
-      "loadout": "This unit is armed with a Meteoric Warspear, Handlers’ Meteoric Javelins, Stegadon’s Horns and Jaws, and 1 of the following options:\n\n• Skystreak Bow\n• Sunfire Throwers",
+      "loadout": null,
       "baseSize": "120 x 92mm",
       "notes": null
     },
@@ -3034,14 +3057,12 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": [
-        "Skink Starpriest, Skink Starseer or Favoured Spawning",
-        "Favoured Spawning",
-        "Saurus",
-        "Infantry",
-        "Hero"
+      "keywords": ["Favoured Spawning", "Saurus", "Infantry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
       "referenceKeywords": "Hero, Infantry, Order, Seraphon, Saurus",
       "stats": {
         "move": "5\"",
@@ -3068,22 +3089,22 @@
             "wound": "3+",
             "rend": "1",
             "damage": "2",
-            "abilities": []
+            "abilities": ["Anti-MONSTER (+1 Rend)"]
           }
         ]
       },
       "abilities": [
         {
           "name": "Scaled Protectors",
-          "phase": "defensive",
-          "phaseDetails": "Passive",
+          "phase": "heroPhase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
           "icon": "defensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Ignore negative and positive modifiers to save rolls for this unit."
+          "effect": "Ignore modifiers to save rolls (positive and negative) for this unit until the start of your next turn."
         },
         {
           "name": "Starspawned",
@@ -3098,20 +3119,20 @@
           "effect": "Ignore the first damage point that would be allocated to friendly **SAURUS** and **KROXIGOR** units each phase while they are wholly within 12\" of this unit."
         },
         {
-          "name": "Venomite Swarm",
-          "phase": "combatPhase",
-          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
-          "icon": "offensive",
+          "name": "Venomites",
+          "phase": "defensive",
+          "phaseDetails": "Passive",
+          "icon": "defensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy unit in combat with this unit to be the target.",
-          "effect": "If this unit’s **Venomites** token is on the battlefield, roll a D3. On a 1, remove this unit’s **Venomites** token from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+          "declare": null,
+          "effect": "This unit’s **Venomites** are a token.&#x20;\n\nSubtract 1 from hit rolls for combat attacks that target this unit while it has a **Venomites** token. If you make an unmodified save roll of 1 for this unit, remove this unit’s **Venomites** from the battlefield after the **ATTACK** ability has been resolved (the damage point is still inflicted)."
         }
       ],
       "summonedBy": null,
-      "loadout": "The models in this unit are 1 Sunblood and 2 Saurus Bodyguard. Each model is armed with Celestite Weapons. This unit’s Venomites are a token.",
+      "loadout": null,
       "baseSize": "40mm [1], 32mm [2], 25mm [1]",
       "notes": "This HERO can join an eligible regiment as a Favoured Spawning. This unit cannot be reinforced."
     },
@@ -3123,8 +3144,12 @@
       "source": "aos-4e",
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
-      "keywords": ["Skink", "Fly", "Cavalry", "Hero"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "keywords": ["Favoured Spawning", "Skink", "Fly", "Cavalry", "Hero"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Hero, Cavalry, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "14\"",
@@ -3135,7 +3160,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 100,
+      "points": 110,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -3143,7 +3168,7 @@
       "weapons": {
         "melee": [
           {
-            "name": "Terradon’s Razor-sharp Jaws",
+            "name": "Terradon’s Beak",
             "type": "melee",
             "range": null,
             "attacks": "3",
@@ -3168,34 +3193,34 @@
       },
       "abilities": [
         {
-          "name": "Attack from on High",
-          "phase": "defensive",
-          "phaseDetails": "Passive",
-          "icon": "defensive",
+          "name": "Commander of the Skies",
+          "phase": "movementPhase",
+          "phaseDetails": "Once Per Battle (Army), Your Movement Phase",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+          "declare": "Pick a friendly **Terradon Riders** or **Ripperdactyl Riders** unit on the battlefield to be the target.",
+          "effect": "Remove the target from the battlefield and set it up wholly within 6\" of this unit and more than 9\" from all enemy units."
         },
         {
           "name": "Chief's Deadly Cargo",
-          "phase": "movementPhase",
-          "phaseDetails": "Your Movement Phase",
-          "icon": "special",
+          "phase": "startOfTurn",
+          "phaseDetails": "Once Per Phase (Army), Reaction: You declared a **MOVE** ability for this unit",
+          "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick an enemy unit that this unit passed across this phase to be the target.",
-          "effect": "Roll a dice and add 2 to the roll if this unit is within the combat ranges of any friendly **Terradon Riders** units. On a 5+:\n\n• Inflict D3 mortal damage on the target.\n• If any damage points are allocated by this ability and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn."
+          "isReaction": true,
+          "declare": null,
+          "effect": "After that ability has been resolved, pick an enemy unit this unit passed across as part of that ability to be the target.\n\nRoll a dice. Add 2 to the roll if this unit is within the combat range of any friendly **Terradon Riders** units. On a 5+:\n• Inflict D3 mortal damage on the target.\n•  If any damage points are allocated by this ability this turn and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn."
         }
       ],
       "summonedBy": null,
       "loadout": null,
       "baseSize": "50mm",
-      "notes": null
+      "notes": "This HERO can join an eligible regiment as a Favoured Spawning."
     },
     {
       "id": "78c04120-2061-59ba-aa2f-e2718b0f326f",
@@ -3206,7 +3231,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Champion", "Skink", "Fly", "Cavalry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Cavalry, Champion, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "14\"",
@@ -3217,7 +3246,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 90,
+      "points": 110,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -3225,7 +3254,7 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Javelins and Bolas",
+            "name": "Javelins and Sunleech Bolas",
             "type": "ranged",
             "range": "10\"",
             "attacks": "3",
@@ -3238,7 +3267,7 @@
         ],
         "melee": [
           {
-            "name": "Terradon’s Razor-sharp Jaws",
+            "name": "Terradon's Beak",
             "type": "melee",
             "range": null,
             "attacks": "3",
@@ -3252,28 +3281,28 @@
       },
       "abilities": [
         {
-          "name": "Attack From on High",
-          "phase": "defensive",
-          "phaseDetails": "Passive",
-          "icon": "defensive",
+          "name": "Swooping Assault",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+          "declare": "Pick this unit and up to 1 friendly **Terradon Chief** to be the targets.",
+          "effect": "Each target can use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it. After the targets have moved, they must be within 3\" of each other."
         },
         {
           "name": "Deadly Cargo",
-          "phase": "movementPhase",
-          "phaseDetails": "Your Movement Phase",
-          "icon": "special",
+          "phase": "startOfTurn",
+          "phaseDetails": "Once Per Phase (Army), Reaction: You declared a **MOVE** ability for this unit",
+          "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick an enemy unit that this unit passed across this phase to be the target.",
-          "effect": "Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+:\n\n• Inflict 1 mortal damage on the target.\n• If any damage points are allocated by this ability and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn."
+          "isReaction": true,
+          "declare": null,
+          "effect": "After that ability has been resolved, pick an enemy unit this unit passed across as part of that ability to be the target.&#x20;\n\nRoll 2 dice for each model in this unit. For each 5+, inflict 1 mortal damage on the target."
         },
         {
           "name": "Dispersed Formation",
@@ -3302,7 +3331,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Champion", "Skink", "Fly", "Cavalry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Cavalry, Champion, Fly, Order, Seraphon, Skink",
       "stats": {
         "move": "14\"",
@@ -3321,7 +3354,7 @@
       "weapons": {
         "ranged": [
           {
-            "name": "Javelins and Bolas",
+            "name": "Javelins or Sunleech Bolas",
             "type": "ranged",
             "range": "10\"",
             "attacks": "3",
@@ -3334,7 +3367,7 @@
         ],
         "melee": [
           {
-            "name": "Terradon’s Razor-sharp Jaws",
+            "name": "Terradon’s Beak",
             "type": "melee",
             "range": null,
             "attacks": "3",
@@ -3348,28 +3381,28 @@
       },
       "abilities": [
         {
-          "name": "Attack From on High",
-          "phase": "defensive",
-          "phaseDetails": "Passive",
-          "icon": "defensive",
+          "name": "Swooping Assault",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+          "declare": "Pick this unit and up to 1 friendly **Terradon Chief** to be the targets.",
+          "effect": "Each target can use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it. After the targets have moved, they must be within 3\" of each other."
         },
         {
           "name": "Deadly Cargo",
-          "phase": "movementPhase",
-          "phaseDetails": "Your Movement Phase",
-          "icon": "special",
+          "phase": "startOfTurn",
+          "phaseDetails": "Once Per Phase (Army), Reaction: You declared a Move ability for this unit",
+          "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
-          "isReaction": false,
-          "declare": "Pick an enemy unit that this unit passed across this phase to be the target.",
-          "effect": "Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+:\n\n• Inflict 1 mortal damage on the target.\n• If any damage points are allocated by this ability and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn."
+          "isReaction": true,
+          "declare": null,
+          "effect": "After that ability has been resolved, pick an enemy unit this unit passed across as part of that ability to be the target.\n\nRoll 2 dice for each model in this unit. For each 5+, inflict 1 mortal damage on the target."
         },
         {
           "name": "Dispersed Formation",
@@ -3402,14 +3435,14 @@
       "referenceKeywords": "Beast, Fly, Order, Seraphon",
       "stats": {
         "move": "12\"",
-        "save": "5+",
+        "save": "6+",
         "control": "1",
         "health": "2",
         "ward": null,
         "wizard": null,
         "priest": null
       },
-      "points": 70,
+      "points": 80,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -3443,16 +3476,16 @@
           "effect": "This unit has a maximum control score of 1."
         },
         {
-          "name": "Nerve-shredding Screeches",
-          "phase": "shootingPhase",
-          "phaseDetails": "Your Shooting Phase",
+          "name": "Circling Terrawings",
+          "phase": "defensive",
+          "phaseDetails": "Passive",
           "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy unit within 10\" of this unit to be the target.",
-          "effect": "Roll a D3. If the roll exceeds the target’s Control characteristic, the target cannot use commands for the rest of the turn."
+          "declare": null,
+          "effect": "While this unit is wholly within the combat range of a friendly **SERAPHON MONSTER**, that **MONSTER** has **WARD (5+)**. However, each time you make a successful ward roll for that **MONSTER** while any friendly **Terrawing** units are wholly within its combat range, allocate 1 damage point to 1 of those **Terrawing** units after the damage sequence for the **MONSTER** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
       "summonedBy": null,
@@ -3469,7 +3502,11 @@
       "faction_id": "SERAPHON",
       "factions": ["Seraphon"],
       "keywords": ["Saurus", "Unique", "Infantry"],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost"
+      ],
       "referenceKeywords": "Unique, Infantry, Order, Seraphon, Saurus",
       "stats": {
         "move": "5\"",
@@ -3558,7 +3595,12 @@
         "Infantry",
         "Skink"
       ],
-      "factionKeywords": ["Grand Alliance Order", "Seraphon"],
+      "factionKeywords": [
+        "Grand Alliance Order",
+        "Seraphon",
+        "Starborne Warhost",
+        "Envoys of Tepok"
+      ],
       "referenceKeywords": "Unique, Infantry, Champion, Order, Seraphon, Skink, Saurus",
       "stats": {
         "move": "8\"",
@@ -3646,8 +3688,8 @@
   ],
   "battleFormations": [
     {
-      "id": "5bb90cdb-da3d-5519-9c03-6ec1316b6c32",
-      "name": "Thunderquake Starhost",
+      "id": "3a14d9e0-6062-53c7-baef-8e35f9cf95bc",
+      "name": "Swiftfeather Warhost",
       "cardType": "BattleFormation",
       "source": "aos-4e",
       "faction_id": "SERAPHON",
@@ -3656,20 +3698,42 @@
       "points": null,
       "rules": [
         {
-          "name": "Scaly Monstrosities",
+          "name": "Agile Skirmishers",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Turn (Army), End of Your Turn",
+          "icon": "movement",
+          "declare": "Pick up to 3 friendly **SERAPHON** units that are not in combat to be the targets.",
+          "effect": "Each target can move D6\". It cannot move into combat during any part of that move and cannot end that move in combat.",
+          "cpCost": null,
+          "isReaction": false
+        }
+      ]
+    },
+    {
+      "id": "d41d5404-4391-5d9b-858d-97a9cd4fe7a2",
+      "name": "Thunderquake Warhost",
+      "cardType": "BattleFormation",
+      "source": "aos-4e",
+      "faction_id": "SERAPHON",
+      "factionTerrainLimit": 1,
+      "isLegends": false,
+      "points": null,
+      "rules": [
+        {
+          "name": "Living Bastions",
           "phase": "defensive",
           "phaseDetails": "Passive",
           "icon": "defensive",
           "declare": null,
-          "effect": "Add 2 to the Health characteristic of friendly **SERAPHON MONSTER** units.",
+          "effect": "Friendly **SERAPHON** units have **WARD (6+)** while they are wholly within 12\" of a friendly **SERAPHON MONSTER**.",
           "cpCost": null,
           "isReaction": false
         }
       ]
     },
     {
-      "id": "4b19b325-6136-5b3f-9b49-498ca1219d1e",
-      "name": "Shadowstrike Starhost",
+      "id": "98645a25-ceb8-5bb1-8fd8-e7bd20637227",
+      "name": "Shadowstrike Warhost",
       "cardType": "BattleFormation",
       "source": "aos-4e",
       "faction_id": "SERAPHON",
@@ -3678,20 +3742,20 @@
       "points": null,
       "rules": [
         {
-          "name": "Nimble and Quick",
-          "phase": "shootingPhase",
-          "phaseDetails": "Once Per Turn (Army), Your Shooting Phase",
-          "icon": "movement",
-          "declare": "Pick up to 3 friendly **SKINK INFANTRY** or **SKINK CAVALRY** units that are not in combat to be the targets.",
-          "effect": "Each target can move D6\". Each target cannot move into combat during any part of that move.",
+          "name": "Stealthy Stalkers",
+          "phase": "heroPhase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "icon": "defensive",
+          "declare": "Pick a terrain feature to be the target.",
+          "effect": "Until the start of your next turn, while every model in a friendly non-**MONSTER SERAPHON** unit is within 1\" of the target, that unit is only visible to enemy units within its combat range.",
           "cpCost": null,
           "isReaction": false
         }
       ]
     },
     {
-      "id": "b1b08ad9-5fb4-5144-b284-f51c1e690c1c",
-      "name": "Eternal Starhost",
+      "id": "881a1010-bbfa-5f57-b3e7-7c0119a40059",
+      "name": "Brightfang Warhost",
       "cardType": "BattleFormation",
       "source": "aos-4e",
       "faction_id": "SERAPHON",
@@ -3700,91 +3764,376 @@
       "points": null,
       "rules": [
         {
-          "name": "Celestial Translocation",
-          "phase": "movementPhase",
-          "phaseDetails": "Once Per Turn (Army), Your Movement Phase",
-          "icon": "movement",
-          "declare": "Pick a friendly **SERAPHON** unit wholly within 12\" of a friendly **SERAPHON WIZARD** to use this ability.",
-          "effect": "Remove that unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
-          "cpCost": null,
-          "isReaction": false
-        }
-      ]
-    },
-    {
-      "id": "9cafe48f-a586-5f03-9172-861c829333ee",
-      "name": "Sunclaw Starhost",
-      "cardType": "BattleFormation",
-      "source": "aos-4e",
-      "faction_id": "SERAPHON",
-      "factionTerrainLimit": 1,
-      "isLegends": false,
-      "points": null,
-      "rules": [
-        {
-          "name": "Vengeance of Azyr",
-          "phase": "endOfTurn",
-          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
-          "icon": "offensive",
-          "declare": "Pick up to 3 friendly **SAURUS** or **KROXIGOR** units that are in combat to be the targets.",
-          "effect": "For each target:\n\n• Make a pile-in move.\n\n• Then, pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.",
+          "name": "Expert Beasthandlers",
+          "phase": "heroPhase",
+          "phaseDetails": "Passive",
+          "icon": "special",
+          "declare": null,
+          "effect": "**Companion** weapons used by friendly **SERAPHON** units can be affected by **SPELL** and **PRAYER** abilities used by friendly **SERAPHON** units.",
           "cpCost": null,
           "isReaction": false
         }
       ]
     }
   ],
-  "armiesOfRenown": [],
-  "lores": [
+  "armiesOfRenown": [
     {
-      "id": "22e4ef3a-3836-5507-96e8-3a761d58dac9",
-      "name": "Lore of Primal Jungles",
-      "cardType": "Lore",
+      "id": "7fe0dfcd-d5f9-5720-aa1a-f4debde20c5b",
+      "name": "Envoys of Tepok",
+      "cardType": "ArmyOfRenown",
       "source": "aos-4e",
       "faction_id": "SERAPHON",
-      "restrictionText": null,
-      "spells": [
+      "parentFaction": "Seraphon",
+      "isLegends": false,
+      "lore": "The visionaries of the Seraphon venerate Tepok, master of the air and all things magical. Tepok is often depicted in the form of the winged Coatl, the ruler of the skies and the unveiler of secrets. Skink Starpriests clad themselves in feathered raiments in honour of Tepok, offering him tribute in the hope he will grant them visions pertaining to the fulfilment of the Great Plan.\n\nWhen you pick the Seraphon faction for your army, you can choose for it to be an Envoys of Tepok Army of Renown. If you do so, use the faction rules on these pages instead of the Seraphon faction rules. Every unit in your army must be drawn from the units listed as described in Army of Renown: Envoys of Tepok. All units in your army gain the **ENVOYS OF TEPOK** keyword.",
+      "rules": [
         {
-          "id": "b32c5124-fd62-5685-9c8d-52c0c28c9587",
-          "name": "Light of Chotec",
-          "castingValue": 6,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "defensive",
-          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SERAPHON** unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-          "effect": "Roll a number of dice equal to the number of damage points the target has. For each 4+, **Heal (1)** the target.",
-          "keywords": ["Spell", "Unlimited"],
-          "linkedWarscroll": null
+          "name": "A Doom Foretold",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
+          "icon": "special",
+          "declare": null,
+          "effect": "The friendly **Blessed Tetaxi** is **prophesying doom**."
         },
         {
-          "id": "8553fae0-a6f9-5a33-9a28-2e5d427cd75c",
-          "name": "Empowered Celestite",
-          "castingValue": 7,
-          "chantValue": null,
+          "name": "Tepok's Wrath",
           "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "offensive",
-          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SAURUS** unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-          "effect": "Add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn.",
-          "keywords": ["Spell"],
-          "linkedWarscroll": null
+          "phaseDetails": "Passive",
+          "icon": "movement",
+          "declare": null,
+          "effect": "Each time you make an unmodified chanting roll of 1 for a friendly **ENVOYS OF TEPOK PRIEST**, after the ability has been resolved, each other friendly **ENVOYS OF TEPOK SKINK** unit that is wholly within 12\" of that **PRIEST** and not in combat can immediately move up to D6\". They cannot end that move in combat and must end that move further away from that **PRIEST**."
         },
         {
-          "id": "3a7eb989-3b48-5e23-b6aa-be5ecaf8eb9f",
-          "name": "The Earth Trembles",
-          "castingValue": 8,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "offensive",
-          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a point on the battlefield within 18\" of them to be the target point, then make a casting roll of 2D6.",
-          "effect": "Draw a straight line between the target point and the closest part on the caster’s base. Roll a D3 for each unit (friendly and enemy) that has models passed across by this line. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
-          "keywords": ["Spell"],
-          "linkedWarscroll": null
+          "name": "Prevent the Coming Darkness",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
+          "icon": "special",
+          "declare": null,
+          "effect": "While a friendly unit is **prophesying doom**:\n\n• Add 1 to chanting rolls for that unit.\n\n• Add 1 to run rolls for that unit.\n\n• That unit’s melee weapons have **Crit (Auto- wound)**, including **Companion** weapons."
+        },
+        {
+          "name": "Growing Hysteria",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
+          "icon": "special",
+          "declare": "For each friendly unit that is **prophesying doom**, pick another friendly **ENVOYS OF TEPOK SKINK** unit within 3\" of them to be a target.",
+          "effect": "For each target, make a nervous muttering roll of D6. On a 4+, the target is **prophesying doom** for the rest of the battle."
         }
-      ]
+      ],
+      "enhancements": {
+        "artefacts": [
+          {
+            "id": "d9088e48-6d5c-5137-be89-d8d806de8d47",
+            "name": "Starfoil Helm",
+            "cardType": "Enhancement",
+            "enhancementType": "artefactsOfPower",
+            "source": "aos-4e",
+            "points": null,
+            "phase": "endOfTurn",
+            "phaseDetails": "Passive",
+            "icon": "special",
+            "declare": null,
+            "effect": "Add 1 to nervous muttering rolls made for targets of the ‘Growing Hysteria’ ability if that target is wholly within 12\" of and visible to this unit.",
+            "cpCost": null
+          }
+        ],
+        "heroicTraits": [
+          {
+            "id": "b24c4e02-6c04-5d03-8c41-e42209f0bbd3",
+            "name": "Favoured by Tepok",
+            "cardType": "Enhancement",
+            "enhancementType": "heroicTraits",
+            "source": "aos-4e",
+            "points": null,
+            "phase": "heroPhase",
+            "phaseDetails": "Once Per Turn, Reaction: You declared a **PRAYER** ability for a friendly **ENVOYS OF TEPOK PRIEST** within 3\" of this unit&#x20;",
+            "icon": "special",
+            "declare": null,
+            "effect": "You can re-roll the chanting roll.",
+            "cpCost": null
+          }
+        ],
+        "other": []
+      },
+      "lores": [
+        {
+          "id": "d0e7d3f1-096b-5efb-8632-2ccd43dae763",
+          "name": "Envoys of Tepok Prayer Lore",
+          "cardType": "Lore",
+          "source": "aos-4e",
+          "faction_id": "SERAPHON",
+          "restrictionText": null,
+          "spells": [
+            {
+              "id": "a3029721-d107-5c9b-996c-0f0c8fbae257",
+              "name": "Obsessive Excoriation",
+              "castingValue": 5,
+              "chantValue": null,
+              "phase": "heroPhase",
+              "phaseDetails": "Your Hero Phase",
+              "icon": "defensive",
+              "declare": "Pick a friendly **ENVOYS OF TEPOK PRIEST** to chant this prayer, then pick a visible enemy unit within 18\" of them to be the target. If a friendly **PRIEST** has already used this ability this turn, you must pick the same enemy unit to be the target. Then, make a chanting roll of D6.",
+              "effect": "Pick 1 of the following effects to apply until the start of your next turn:\n\n• Subtract 1 from hit rolls for the target’s attacks.\n\n• Subtract 1 from wound rolls for the target’s attacks.\n\n• Subtract 1 from the Rend characteristic of the target’s weapons.\n\nIf the chanting roll was 10+, you can pick all effects instead. The target can be affected by this **PRAYER** ability multiple times but cannot be affected by the same effect more than once at the same time.",
+              "keywords": ["Prayer", "Unlimited"],
+              "linkedWarscroll": null
+            },
+            {
+              "id": "3dc365bb-9612-5c9b-93a8-bbb9030fe86f",
+              "name": "Let Tepok Be Our Guide",
+              "castingValue": 4,
+              "chantValue": null,
+              "phase": "heroPhase",
+              "phaseDetails": "Your Hero Phase",
+              "icon": "movement",
+              "declare": "Pick a friendly **ENVOYS OF TEPOK PRIEST** to chant this prayer, pick a visible friendly **ENVOYS OF TEPOK** unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+              "effect": "Add 2\" to the Move characteristic of the target for the rest of the turn. In addition, if the chanting roll was a 8+, the target can still use **SHOOT** and/ or **CHARGE** abilities even if it used a **RUN** ability this turn.",
+              "keywords": ["Prayer"],
+              "linkedWarscroll": null
+            },
+            {
+              "id": "fbbcfa96-07d3-55d2-9901-557ca0a765b5",
+              "name": "Slay the Harbingers",
+              "castingValue": 4,
+              "chantValue": null,
+              "phase": "heroPhase",
+              "phaseDetails": "Your Hero Phase",
+              "icon": "offensive",
+              "declare": "Pick a friendly **ENVOYS OF TEPOK PRIEST** to chant this prayer, pick a visible enemy unit within 12\" of them to be the target, then make a chanting roll of D6.",
+              "effect": "If there are no enemy **omens of doom** on the battlefield, the target is an **omen of doom** for the rest of the battle.\n\nUntil the start of your next turn, add 1 to hit rolls for combat attacks made by friendly **ENVOYS OF TEPOK** units that target an **omen of doom**. In addition, if the chanting roll was 8+, until the start of your next turn, add 1 to wound rolls for combat attacks made by friendly **ENVOYS OF TEPOK** units that target an **omen of doom**.",
+              "keywords": ["Prayer"],
+              "linkedWarscroll": null
+            }
+          ]
+        }
+      ],
+      "manifestationLores": [],
+      "rosterRestrictions": {
+        "unitPool": [
+          "Terradon Riders",
+          "Hunters of Huanchi",
+          "Ripperdactyl Riders (2 models)",
+          "Ripperdactyl Chief",
+          "Raptadon Chargers",
+          "Skinks",
+          "Ripperdactyl Riders",
+          "Terradon Riders (2 models)",
+          "Blessed Tetaxi, Prophet of Tepok",
+          "Terradon Chief",
+          "Spawn of Chotec",
+          "Skink Starseer",
+          "Raptadon Hunters",
+          "Skink Starpriest",
+          "Realmshaper Engine",
+          "The Starblood Stalkers",
+          "Kroxigor Warspawned",
+          "Kroxigor"
+        ],
+        "requiredWarscrolls": ["Blessed Tetaxi, Prophet of Tepok"],
+        "requiredGeneralWarscrolls": ["Blessed Tetaxi, Prophet of Tepok"],
+        "restrictionGroups": [],
+        "rosterOptions": [
+          {
+            "limitingInstances": null,
+            "limitedInstances": 1,
+            "limiting": {
+              "warscrolls": [],
+              "keywords": [],
+              "factionKeywords": []
+            },
+            "limited": {
+              "warscrolls": [],
+              "keywords": ["Kroxigor"]
+            }
+          }
+        ],
+        "regimentRestrictions": []
+      }
     },
+    {
+      "id": "3a4d779b-da58-5812-a28c-59f8b4c1e69b",
+      "name": "Starborne Warhost",
+      "cardType": "ArmyOfRenown",
+      "source": "aos-4e",
+      "faction_id": "SERAPHON",
+      "parentFaction": "Seraphon",
+      "isLegends": false,
+      "lore": "Starborne hosts are known to go to war armed with many esoteric artefacts, including those that can fold space or alter time to erase foes from existence. When the Seraphon first arrived in the Mortal Realms, their ranks consisted entirely of Starborne. Yet as the centuries passed and the Age of Chaos wrought untold damage upon the progress of the Great Plan, Seraphon temple-ships were increasingly forced to make landfall to seize and secure sites of geomantic power.\n\nWhen you pick the Seraphon faction for your army, you can choose for it to be a Starborne Warhost Army of Renown. If you do so, use the faction rules on these pages instead of the Seraphon faction rules. Every unit in your army must be drawn from the units listed in the roster options in Army of Renown: Starborne Warhost. All units in your army gain the **STARBORNE** keyword.",
+      "rules": [
+        {
+          "name": "Stellar Conjunction",
+          "phase": "startOfTurn",
+          "phaseDetails": "Once Per Turn (Army), Deployment Phase",
+          "icon": "special",
+          "declare": null,
+          "effect": "Pick 1 of the following star maps to shine on the battlefield for the rest of the battle. The long and short edges of the star map align with the long and short edges of the battlefield. You can choose the orientation of the star map. Set up a flat 40mm **celestial node** in each of the locations depicted on the star map you picked."
+        },
+        {
+          "name": "Quetzl's Defiance",
+          "phase": "heroPhase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "icon": "defensive",
+          "declare": "You can use this ability if you have not used any other **ASTERISM** abilities this turn. Pick 2 friendly **celestial nodes**. Draw a straight line between the closest points of those **celestial nodes** and pick up to 3 friendly **STARBORNE** units the line passes across to be targets.",
+          "effect": "Subtract 1 from the Rend characteristic of weapons used for attacks that target those units until the start of your next turn."
+        },
+        {
+          "name": "Sotek's Hunger",
+          "phase": "heroPhase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "icon": "offensive",
+          "declare": "You can use this ability if you have not used any other **ASTERISM** abilities this turn. Pick 2 friendly **celestial nodes**. Draw a straight line between the closest points of those **celestial nodes** and pick up to 3 friendly **STARBORNE** units the line passes across to be targets.",
+          "effect": "Add 1 to wound rolls for the targets’ combat attacks until the start of your next turn."
+        },
+        {
+          "name": "Xholankha's Wanderings",
+          "phase": "heroPhase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "icon": "movement",
+          "declare": "You can use this ability if you have not used any other **ASTERISM** abilities this turn. Pick a friendly **STARBORNE** unit wholly within 9\" of a friendly **celestial node** to be the target.",
+          "effect": "Remove the target from the battlefield and set it up again wholly within 6\" of a different **celestial node** and more than 9\" from all enemy units."
+        }
+      ],
+      "enhancements": {
+        "artefacts": [
+          {
+            "id": "52715244-caf4-5581-82a4-02c073a9d26a",
+            "name": "Nexus Bore",
+            "cardType": "Enhancement",
+            "enhancementType": "artefactsOfPower",
+            "source": "aos-4e",
+            "points": null,
+            "phase": "combatPhase",
+            "phaseDetails": "Any Combat Phase",
+            "icon": "offensive",
+            "declare": "Pick a friendly **celestial node** within 3\" of this unit to be the source. Then, pick up to 3 friendly **STARBORNE** units wholly within 12\" of the source to be the targets.",
+            "effect": "Remove the source from the battlefield. For the rest of the turn, the targets’ melee weapons have **Crit (2 Hits)**, including **Companion** weapons.",
+            "cpCost": null
+          }
+        ],
+        "heroicTraits": [
+          {
+            "id": "fd833717-0308-5012-9251-a66849d31b9c",
+            "name": "Avatar of Cosmic Order",
+            "cardType": "Enhancement",
+            "enhancementType": "heroicTraits",
+            "source": "aos-4e",
+            "points": null,
+            "phase": "heroPhase",
+            "phaseDetails": "Passive",
+            "icon": "special",
+            "declare": null,
+            "effect": "If this unit is not a **WIZARD**, it can use the ‘Unbind’ and ‘Banish Manifestation’ abilities as if it had **WIZARD (1)**. Otherwise, add 1 to casting rolls for this unit.",
+            "cpCost": null
+          }
+        ],
+        "other": []
+      },
+      "lores": [
+        {
+          "id": "5972944c-9ba1-5ae6-b33b-2908d0d7729e",
+          "name": "Starborne Warhost Spell Lore",
+          "cardType": "Lore",
+          "source": "aos-4e",
+          "faction_id": "SERAPHON",
+          "restrictionText": null,
+          "spells": [
+            {
+              "id": "771a04a4-2c84-5a63-a840-de8634a7d6a7",
+              "name": "Bastion of The Old Ones",
+              "castingValue": 6,
+              "chantValue": null,
+              "phase": "heroPhase",
+              "phaseDetails": "Your Hero Phase",
+              "icon": "defensive",
+              "declare": "Pick a friendly **STARBORNE WIZARD** to cast this spell, pick a friendly **celestial node** within 18\" of them to be the target, then make a casting roll of 2D6.",
+              "effect": "Until the start of your next turn:\n\n• Friendly **STARBORNE** units have **WARD (6+)** while they are wholly within 6\" of the target.\n\n• While there is a friendly **Saurus Astrolith Bearer** within 3\" of the target, friendly **STARBORNE** units have **WARD (5+)** while they are wholly within 6\" of the target.",
+              "keywords": ["Spell"],
+              "linkedWarscroll": null
+            },
+            {
+              "id": "fc076447-a63e-555c-9bdc-390e38bce1a5",
+              "name": "Geomantic Flare",
+              "castingValue": 6,
+              "chantValue": null,
+              "phase": "heroPhase",
+              "phaseDetails": "Your Hero Phase",
+              "icon": "offensive",
+              "declare": "Pick a friendly **STARBORNE WIZARD** to cast this spell, pick a friendly **celestial node** within 3\" of them to be the emitter, then make a casting roll of 2D6.",
+              "effect": "Pick either another friendly **celestial node** or a point on the battlefield within 12\" of the emitter to be the target. Then, draw a straight line between the target and the emitter. Inflict D3 mortal damage on each enemy unit the line passes across.",
+              "keywords": ["Spell"],
+              "linkedWarscroll": null
+            },
+            {
+              "id": "40def719-1536-5f61-a425-8603d80efa93",
+              "name": "Celestial Epiphany",
+              "castingValue": 5,
+              "chantValue": null,
+              "phase": "heroPhase",
+              "phaseDetails": "Your Hero Phase",
+              "icon": "special",
+              "declare": "Pick a friendly **STARBORNE WIZARD** to cast this spell, then make a casting roll of 2D6.",
+              "effect": "For the rest of the turn, you count as having witnessed 1 additional **asterism** for the purposes of friendly abilities. This effect is cumulative.",
+              "keywords": ["Spell", "Unlimited"],
+              "linkedWarscroll": null
+            }
+          ]
+        }
+      ],
+      "manifestationLores": [],
+      "rosterRestrictions": {
+        "unitPool": [
+          "Sunblood Pack",
+          "Saurus Scar-Veteran on Aggradon",
+          "Saurus Scar-Veteran on Carnosaur",
+          "Saurus Oldblood on Carnosaur",
+          "Scourge of Aqshy: Saurus Scar-Veteran on Aggradon",
+          "Realmshaper Engine",
+          "The Starblood Stalkers",
+          "Kroxigor Warspawned",
+          "Saurus Scar-Veteran",
+          "Scourge of Aqshy: Slann Starmaster",
+          "Aggradon Lancers",
+          "Scourge of Ghyran Saurus Oldblood on Carnosaur",
+          "The Jaws of Itzl",
+          "Saurus Guard",
+          "Saurus Warriors",
+          "Slann Starmaster",
+          "Kroxigor",
+          "Saurus Astrolith Bearer"
+        ],
+        "requiredWarscrolls": [
+          "Scourge of Aqshy: Slann Starmaster",
+          "Slann Starmaster"
+        ],
+        "requiredGeneralWarscrolls": [],
+        "restrictionGroups": [
+          {
+            "limit": 1,
+            "warscrolls": [
+              "Scourge of Aqshy: Slann Starmaster",
+              "Slann Starmaster"
+            ]
+          },
+          {
+            "limit": 1,
+            "warscrolls": [
+              "Saurus Scar-Veteran on Aggradon",
+              "Scourge of Aqshy: Saurus Scar-Veteran on Aggradon"
+            ]
+          },
+          {
+            "limit": 1,
+            "warscrolls": [
+              "Saurus Oldblood on Carnosaur",
+              "Scourge of Ghyran Saurus Oldblood on Carnosaur"
+            ]
+          }
+        ],
+        "rosterOptions": [],
+        "regimentRestrictions": []
+      }
+    }
+  ],
+  "lores": [
     {
       "id": "414e437f-0549-5c96-bf25-af62865bf561",
       "name": "Lore of Celestial Manipulation",
@@ -3794,42 +4143,91 @@
       "restrictionText": null,
       "spells": [
         {
-          "id": "2ec5adf5-65b3-58b1-ab48-18d38f223c45",
-          "name": "Mystical Unforging",
+          "id": "a32f7208-2226-540a-bf17-8f42f614174d",
+          "name": "Comet's Call",
           "castingValue": 6,
           "chantValue": null,
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
-          "icon": "defensive",
-          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
-          "effect": "Subtract 1 from the Rend characteristic of the target’s weapons until the start of your next turn.",
-          "keywords": ["Spell", "Unlimited"],
-          "linkedWarscroll": null
-        },
-        {
-          "id": "b614fd1c-11e7-52af-839a-fff7a7e78f64",
-          "name": "Speed of Huanchi",
-          "castingValue": 6,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "movement",
-          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SERAPHON** unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-          "effect": "Until the start of your next turn, the target can use a **RUN** ability and still use **SHOOT** and/or **CHARGE** abilities later in the turn.",
+          "icon": "offensive",
+          "declare": "Pick a friendly **SERAPHON WIZARD** to use this spell, pick a point on the battlefield within 18\" of them, then pick all enemy units within 3\" of that point to be a target. Then, make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on each target.",
           "keywords": ["Spell"],
           "linkedWarscroll": null
         },
         {
-          "id": "a32f7208-2226-540a-bf17-8f42f614174d",
-          "name": "Comet's Call",
+          "id": "e35c4434-f556-55e2-a4b9-6e26842171b9",
+          "name": "Empower Celestite",
           "castingValue": 7,
           "chantValue": null,
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "offensive",
-          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-          "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
+          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SAURUS** or **KROXIGOR** unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn.",
+          "keywords": ["Spell", "Unlimited"],
+          "linkedWarscroll": null
+        },
+        {
+          "id": "e26c3ccb-7e5c-5a00-a984-049d4c408bcc",
+          "name": "Celestial Reinforcements",
+          "castingValue": 7,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "rallying",
+          "declare": "Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a friendly non-**HERO** non-**MONSTER SERAPHON** unit that has been destroyed to be the target, then make a casting roll of 2D6. Subtract 1 from the casting roll if it is the enemy turn.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of the caster and more than 9\" from all enemy units.",
           "keywords": ["Spell"],
+          "linkedWarscroll": null
+        }
+      ]
+    },
+    {
+      "id": "e9dc7577-d0da-5597-9b1c-2440b9af04bf",
+      "name": "Prayers to The Old Ones",
+      "cardType": "Lore",
+      "source": "aos-4e",
+      "faction_id": "SERAPHON",
+      "restrictionText": null,
+      "spells": [
+        {
+          "id": "5ca1f439-c9be-5cf3-b5b0-ba95f2a491ee",
+          "name": "Teachings of Tepok",
+          "castingValue": 3,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "defensive",
+          "declare": "Pick a friendly **SERAPHON PRIEST** to chant this prayer, pick a visible friendly **SERAPHON** unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+          "effect": "Until the start of the next turn, while the target is contesting an objective you control, ignore the effect of **Charge (+1 Damage)** for attacks that target that friendly unit. If the chanting roll was 7+, other than **Companion**, ignore the effect of weapon abilities for attacks that target that friendly unit instead.",
+          "keywords": ["Prayer"],
+          "linkedWarscroll": null
+        },
+        {
+          "id": "b614fd1c-11e7-52af-839a-fff7a7e78f64",
+          "name": "Speed of Huanchi",
+          "castingValue": 4,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "movement",
+          "declare": "Pick a friendly **SERAPHON PRIEST** to chant this prayer, pick a visible friendly **SKINK** unit wholly within 12\" of them that was not set up this turn and is not in combat to be the target, then make a chanting roll of D6.",
+          "effect": "The target can move 5\". If the chanting roll was 7+, the target can move 8\" instead. It cannot move into combat during any part of that move. In addition, that unit counts as having used a **RUN** ability this turn.",
+          "keywords": ["Prayer"],
+          "linkedWarscroll": null
+        },
+        {
+          "id": "2f9b1b7b-0585-584d-a93b-c3cff6eec71c",
+          "name": "Bite of Chotec",
+          "castingValue": 4,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "offensive",
+          "declare": "Pick a friendly **SERAPHON PRIEST** to chant this prayer, pick a visible friendly **SERAPHON** unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+          "effect": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. Until the start of your next hero phase, the targets’ melee weapons have **Crit (2 Hits)**.",
+          "keywords": ["Prayer", "Unlimited"],
           "linkedWarscroll": null
         }
       ]
@@ -3839,45 +4237,45 @@
   "enhancements": {
     "artefacts": [
       {
-        "id": "91cef2e1-7ab1-5a1a-a88b-85af611e1e5a",
-        "name": "Incandescent Rectrices",
-        "cardType": "Enhancement",
-        "enhancementType": "artefactsOfPower",
-        "source": "aos-4e",
-        "points": null,
-        "phase": "heroPhase",
-        "phaseDetails": "Any Hero Phase",
-        "icon": "defensive",
-        "declare": null,
-        "effect": "**Heal (D3)** this unit.",
-        "cpCost": null
-      },
-      {
-        "id": "3324b234-c3e1-5c0b-83ae-751a2d3e901e",
-        "name": "Bloodrage Pendant",
-        "cardType": "Enhancement",
-        "enhancementType": "artefactsOfPower",
-        "source": "aos-4e",
-        "points": null,
-        "phase": "combatPhase",
-        "phaseDetails": "Passive",
-        "icon": "offensive",
-        "declare": null,
-        "effect": "Add 1 to the Attacks characteristic of this unit’s melee weapons. Add 2 instead if the number of damage points allocated to this unit is equal to or greater than half of this unit’s Health characteristic (rounding up).",
-        "cpCost": null
-      },
-      {
         "id": "cd686b6b-151f-5854-a301-b837e7446d4d",
         "name": "Coatl Familiar",
         "cardType": "Enhancement",
         "enhancementType": "artefactsOfPower",
         "source": "aos-4e",
-        "points": 20,
+        "points": null,
         "phase": "heroPhase",
-        "phaseDetails": "Once Per Battle, Reaction: You declared a SPELL ability for a friendly SERAPHON WIZARD within this unit’s combat range",
+        "phaseDetails": "Once Per Battle, Any Hero Phase",
         "icon": "special",
-        "declare": null,
-        "effect": "Add D6 to the casting roll for that spell.",
+        "declare": "Pick a visible friendly **SERAPHON WIZARD** or **PRIEST** wholly within 12\" of this unit to be the target.",
+        "effect": "The next time this turn that the target uses a **SPELL** or **PRAYER** ability, instead of making a casting roll or chanting roll for the target, you can use a value of 7 for the roll that cannot be modified.\n\n**Designer’s Note**: *If that value of 7 is used for a chanting roll, ritual points cannot be added to that roll and any ritual points the target has are lost after the prayer is resolved.*",
+        "cpCost": null
+      },
+      {
+        "id": "703bf238-6a0f-5650-9754-e0d96b648f13",
+        "name": "Crest of Chotec",
+        "cardType": "Enhancement",
+        "enhancementType": "artefactsOfPower",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "shootingPhase",
+        "phaseDetails": "Your Shooting Phase",
+        "icon": "shooting",
+        "declare": "Pick a point on the battlefield within 6\" of this unit to be the target. Add 2\" to the range for each **asterism** you have witnessed.",
+        "effect": "Draw a straight line between the target and the closest part on this unit’s base. Roll a D3 for each unit (friendly and enemy) that the line passes across. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
+        "cpCost": null
+      },
+      {
+        "id": "40cd35f0-f426-5ac3-bf86-fd14e59034d4",
+        "name": "Golden Almanac",
+        "cardType": "Enhancement",
+        "enhancementType": "artefactsOfPower",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "movementPhase",
+        "phaseDetails": "Once Per Battle, Your Movement Phase",
+        "icon": "movement",
+        "declare": "If this unit is not in combat, you can pick a visible friendly **SERAPHON** unit wholly within 12\" of this unit and not in combat to be the target.",
+        "effect": "Remove this unit and the target from the battlefield and set up this unit again wholly within 9\" of a battlefield edge and more than 9\" from all enemy units. Then, if you picked a target, set up the target wholly within 6\" of this unit and more than 9\" from all enemy units.",
         "cpCost": null
       }
     ],
@@ -3925,6 +4323,48 @@
         "cpCost": null
       },
       {
+        "id": "428e6cdc-4f39-5d86-a8bc-e85b16dc9dbc",
+        "name": "Chosen Hunter",
+        "cardType": "Enhancement",
+        "enhancementType": "heroicTraits",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "startOfTurn",
+        "phaseDetails": "Deployment Phase",
+        "icon": "special",
+        "declare": "Pick an enemy unit with a Health characteristic that equals or exceeds this unit’s Health characteristic to be the target.",
+        "effect": "For the rest of the battle:\n\n• While the target has not been destroyed, add 2\" to the Move characteristic of friendly **SERAPHON INFANTRY** units while they are wholly within 12\" of this unit.\n\n• If the target has been destroyed, this unit can be picked as an additional target of friendly **ASTERISM** abilities.\n\n**Designer’s Note**: *This is in addition to any other targets you can pick. For example, if you have witnessed 3 or more asterisms, this unit could be picked as a third target.*",
+        "cpCost": null
+      },
+      {
+        "id": "772f147e-2e9e-5d54-99a2-eb22eb0d9363",
+        "name": "Arcane Receptivity",
+        "cardType": "Enhancement",
+        "enhancementType": "heroicTraits",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "heroPhase",
+        "phaseDetails": "Passive",
+        "icon": "special",
+        "declare": null,
+        "effect": "Each time a friendly **SERAPHON** unit wholly within 18\" of this unit uses a **SPELL**, **UNBIND** or **BANISH** ability, you can measure the range and visibility of that ability from this unit instead of from that friendly unit. If you do, this unit is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’.",
+        "cpCost": null
+      },
+      {
+        "id": "2311349c-c73d-5fb0-b45d-8869660d0664",
+        "name": "Being of the Stars",
+        "cardType": "Enhancement",
+        "enhancementType": "heroicTraits",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "defensive",
+        "phaseDetails": "Passive",
+        "icon": "defensive",
+        "declare": null,
+        "effect": "Ignore modifiers to save rolls for this unit (positive and negative).",
+        "cpCost": null
+      },
+      {
         "id": "bee8f90b-7407-5c1b-a51e-a6596de29283",
         "name": "Arcane Determination",
         "cardType": "Enhancement",
@@ -3964,48 +4404,6 @@
         "icon": "special",
         "declare": "Pick any number of friendly **SERAPHON** units wholly within 12\" of this unit that have not used a **MOVE** ability this turn to be the targets.",
         "effect": "This unit gains a number of **stored time points** equal to the number of targets picked.&#x20;\nThen, if this unit has 5 or more **stored time points**, you can pick up to 3 visible enemy units within 18\" of it. In your opponent’s next turn, halve the Move characteristic of those enemy units. If you do so, this unit cannot use this ability again for the rest of the battle.",
-        "cpCost": null
-      },
-      {
-        "id": "2311349c-c73d-5fb0-b45d-8869660d0664",
-        "name": "Being of the Stars",
-        "cardType": "Enhancement",
-        "enhancementType": "heroicTraits",
-        "source": "aos-4e",
-        "points": null,
-        "phase": "defensive",
-        "phaseDetails": "Passive",
-        "icon": "defensive",
-        "declare": null,
-        "effect": "Ignore modifiers to save rolls for this unit (positive and negative).",
-        "cpCost": null
-      },
-      {
-        "id": "d4990613-7e79-56c3-b5df-b96dca609acf",
-        "name": "Beastmaster",
-        "cardType": "Enhancement",
-        "enhancementType": "heroicTraits",
-        "source": "aos-4e",
-        "points": null,
-        "phase": "chargePhase",
-        "phaseDetails": "Passive",
-        "icon": "movement",
-        "declare": null,
-        "effect": "Add 2\" to the Move characteristic of friendly **SERAPHON CAVALRY** and **SERAPHON MONSTER** units for the rest of the phase if they are wholly within 12\" of this unit at the start of the move.",
-        "cpCost": null
-      },
-      {
-        "id": "c9bbd9e1-0dee-5a8f-b8cf-2cdb03c5fd3f",
-        "name": "Reptilian Cunning",
-        "cardType": "Enhancement",
-        "enhancementType": "heroicTraits",
-        "source": "aos-4e",
-        "points": null,
-        "phase": "combatPhase",
-        "phaseDetails": "Passive",
-        "icon": "offensive",
-        "declare": null,
-        "effect": "If this unit charged this turn, if a friendly unit wholly within 12\" of this unit uses the ‘All-out Attack’ command in the combat phase, no command points are spent.",
         "cpCost": null
       }
     ],
@@ -4096,6 +4494,62 @@
         "declare": null,
         "effect": "While this unit has not used a **MOVE** ability in the same turn, it is not visible to enemy units more than 12\" away.",
         "cpCost": null
+      },
+      {
+        "id": "1a9da4ae-fe66-5f18-9c29-d8459cdb095b",
+        "name": "Roving Titans",
+        "cardType": "Enhancement",
+        "enhancementType": "regimentOfRenown",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "startOfTurn",
+        "phaseDetails": "Once Per Battle, Deployment Phase",
+        "icon": "movement",
+        "declare": null,
+        "effect": "Remove each unit in this Regiment of Renown from the battlefield and set them up again wholly within 9\" of a battlefield edge, more than 9\" from all enemy units and within 3\" of each other. They cannot use **MOVE** abilities in the movement phase of the first turn of the first battle round.",
+        "cpCost": null
+      },
+      {
+        "id": "011f5c2c-06e8-5b67-bd4a-9f248dbbc064",
+        "name": "Unstoppable Stampede",
+        "cardType": "Enhancement",
+        "enhancementType": "regimentOfRenown",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "endOfTurn",
+        "phaseDetails": "Once Per Turn (Army), End of Any Turn",
+        "icon": "movement",
+        "declare": "Pick a unit in this Regiment of Renown that charged this turn and did not use the ‘Power Through’ ability this turn to be the target.",
+        "effect": "The target can move D6\" and must end that move in combat. It cannot use commands for the rest of the turn.",
+        "cpCost": null
+      },
+      {
+        "id": "325c0a40-c0b1-5b1f-bc9d-6b036800bd91",
+        "name": "Starborne Attunement",
+        "cardType": "Enhancement",
+        "enhancementType": "regimentOfRenown",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "startOfTurn",
+        "phaseDetails": "Passive",
+        "icon": "special",
+        "declare": null,
+        "effect": "While the units in this Regiment of Renown are wholly within 12\" of each other, you count as having witnessed 2 **asterisms**.",
+        "cpCost": null
+      },
+      {
+        "id": "8aafa747-403b-5ae1-b8f4-5373deef6177",
+        "name": "Unstable Energies",
+        "cardType": "Enhancement",
+        "enhancementType": "regimentOfRenown",
+        "source": "aos-4e",
+        "points": null,
+        "phase": "heroPhase",
+        "phaseDetails": "Once Per Turn (Army), Any Hero Phase",
+        "icon": "defensive",
+        "declare": null,
+        "effect": "Roll a dice. Add the number of times you have used this ability this battle to the roll.\n\n• On a 1-5, for the rest of the turn, friendly units have **WARD (6+)** while they are wholly within 12\" of the **Saurus Astrolith Bearer** in this Regiment of Renown.\n\n• On a 6+, inflict D3 mortal damage on each unit (friendly or enemy) within 12\" of the **Saurus Astrolith Bearer** in this Regiment of Renown.",
+        "cpCost": null
       }
     ]
   },
@@ -4143,52 +4597,52 @@
   "rules": {
     "battleTraits": [
       {
-        "name": "Quetzl the Preserver",
-        "phase": "defensive",
-        "phaseDetails": "Passive",
-        "icon": "defensive",
-        "declare": null,
-        "effect": "Subtract 1 from the Rend characteristic of melee weapons for attacks that target friendly **SERAPHON** units that are wholly within friendly territory."
-      },
-      {
-        "name": "Sotek the Deliverer",
-        "phase": "chargePhase",
-        "phaseDetails": "Passive",
-        "icon": "movement",
-        "declare": null,
-        "effect": "Add 2 to the Move characteristic of friendly **SERAPHON** units."
-      },
-      {
-        "name": "Itzl the Tamer",
-        "phase": "combatPhase",
-        "phaseDetails": "Passive",
-        "icon": "offensive",
-        "declare": null,
-        "effect": "**Companion** weapons used by friendly **SERAPHON** units have **Crit (2 Hits)**."
-      },
-      {
-        "name": "Further the Great Plan",
-        "phase": "startOfTurn",
-        "phaseDetails": "Once Per Battle Round, Start of Battle Round",
-        "icon": "special",
-        "declare": "&#x20;You cannot use this ability in the first battle round. Pick an **ASTERISM** that you have prophesied. You cannot pick an **ASTERISM** that you have previously picked this battle. If you do not meet the condition below that corresponds to that Asterism, this ability has no effect.\n\n***Itzl the Tamer:*** 3 or more enemy units have been destroyed.\n\n***Quetzl the Preserver:*** There are no enemy units wholly within friendly territory.\n\n***Sotek the Deliverer:*** The enemy general is in combat or has been destroyed.\n\n***Tepok the Seer:*** There are any friendly **SLANN** units on the battlefield and no friendly **SLANN** units are in combat or have been destroyed.",
-        "effect": "Pick an **ASTERISM** ability to be prophesied. Its effects apply in addition to those of all other prophesied **ASTERISM** abilities."
-      },
-      {
-        "name": "The Great Plan",
+        "name": "Will of the Old Ones",
         "phase": "startOfTurn",
         "phaseDetails": "Once Per Battle, Deployment Phase",
         "icon": "special",
-        "declare": "You must use this ability. Pick an **ASTERISM** ability to be prophesied.",
-        "effect": "That **ASTERISM** ability can be used for the rest of the battle, but the others cannot, unless prophesied by the ‘Further the Great Plan’ ability."
+        "declare": null,
+        "effect": "Pick 1 of the following **asterisms** to witness:\n\n• Coils of Sotek\n• Rays of Chotec\n• Jaws of Itzl\n• Eye of Tepok"
       },
       {
-        "name": "Tepok the Seer",
+        "name": "Coils of Sotek",
         "phase": "heroPhase",
-        "phaseDetails": "Passive",
+        "phaseDetails": "Once Per Battle Round (Army), Any Hero Phase",
+        "icon": "defensive",
+        "declare": "You can only use this ability if you have witnessed the ‘Coils of Sotek’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.",
+        "effect": "For each target, pick an enemy unit in combat with that target. For the rest of the turn, subtract 1 from the Attacks characteristic of melee weapons used by those enemy units while they are in combat with any of the targets."
+      },
+      {
+        "name": "Heed the Stars",
+        "phase": "startOfTurn",
+        "phaseDetails": "Start of Any Turn",
         "icon": "special",
-        "declare": null,
-        "effect": "Add 1 to casting rolls for friendly **SERAPHON** units."
+        "declare": "You can use this ability if the condition of a stage of the Great Plan is being met and you have not already completed that stage.",
+        "effect": "You have now completed that stage of the Great Plan. Pick 1 of the following **asterisms** to witness:\n\n• Coils of Sotek\n• Rays of Chotec\n• Jaws of Itzl\n• Eye of Tepok\n\n**Designer’s Note**: *You can use this ability more than once per turn.*"
+      },
+      {
+        "name": "Rays of Chotec",
+        "phase": "movementPhase",
+        "phaseDetails": "Once Per Battle Round (Army), Any Movement Phase",
+        "icon": "movement",
+        "declare": "You can only use this ability if you have witnessed the ‘Rays of Chotec’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.",
+        "effect": "For the rest of the turn, the target can still use **SHOOT** and/or **CHARGE** abilities even if it used a **RUN** ability in the same turn."
+      },
+      {
+        "name": "Jaws of Itzl",
+        "phase": "combatPhase",
+        "phaseDetails": "Once Per Battle Round (Army), Any Combat Phase",
+        "icon": "offensive",
+        "declare": "You can only use this ability if you have witnessed the ‘Jaws of Itzl’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.",
+        "effect": "For the rest of the turn, the following effects apply to each target while it is within 6\" of any damaged enemy units:\n\n• Add 1 to the Attacks characteristic of its **Companion** weapons.\n• If it is a **MONSTER**, add 1 to the Damage characteristic of its **Companion** weapons."
+      },
+      {
+        "name": "Eye of Tepok",
+        "phase": "heroPhase",
+        "phaseDetails": "Once Per Battle Round (Army), Any Hero Phase",
+        "icon": "special",
+        "declare": "You can only use this ability if you have witnessed the ‘Eye of Tepok’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.",
+        "effect": "The next time each target uses a **SPELL** or **PRAYER** ability this turn, when making the casting roll or chanting roll, add 1 to the number of dice rolled, to a maximum of 3, then remove 1 dice of your choice and use the remaining dice as the roll."
       }
     ]
   }
