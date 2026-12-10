@@ -6,8 +6,8 @@
     "banner": "#572d0a",
     "header": "#3c4b3f"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:17.209Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:29.117Z",
   "parent_id": null,
   "parent_name": null,
   "rules": {
@@ -86,6 +86,22 @@
         ],
         "source": "40k-11e",
         "cardType": "armyRule"
+      },
+      {
+        "name": {
+          "en": "Strategic Commander"
+        },
+        "rules": [
+          {
+            "order": 1,
+            "type": "text",
+            "text": {
+              "en": "At the start of the battle round, if a model with this ability is your <k>WARLORD</k>, gain 1CP."
+            }
+          }
+        ],
+        "source": "40k-11e",
+        "cardType": "armyRule"
       }
     ],
     "detachment": [
@@ -103,7 +119,7 @@
                 "order": 1,
                 "type": "text",
                 "text": {
-                  "en": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more **IRON‑MASTER** and/or **MEMNYR STRATEGIST** models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a **BRÔKHYR**, **IRONKIN STEELJACKS** or **ARKANYST EVALUATOR** unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re‑roll a Hit roll of 1."
+                  "en": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n<ul><li>Friendly <k>BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR</k> units’ attacks can re‑roll <b>hit rolls</b> of 1.</li><li>In your Shooting phase, when a friendly <k>LEAGUES OF VOTANN</k> unit is <b>selected to shoot</b>, you can spend 1YP. If you do, that unit’s attacks can re‑roll <b>hit rolls</b> of 1.</li></ul>"
                 }
               }
             ],
@@ -126,7 +142,7 @@
                 "order": 1,
                 "type": "text",
                 "text": {
-                  "en": "**LEAGUES OF VOTANN** units from your army have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding **MONSTERS** and **VEHICLES**). Until the end of the phase, attacks made by models in this unit can only target that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements and Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it."
+                  "en": "Friendly <k>HERNKYN</k> units have the following ability:  \n\n<b>Guerrilla Adepts:</b> In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is <b>assailed</b>:<ul><li>Friendly <k>LEAGUES OF VOTANN</k> units’ ranged attacks that target an <b>assailed</b> enemy unit have <k>[IGNORES COVER]</k>.</li></ul>"
                 }
               }
             ],
@@ -785,6 +801,33 @@
   ],
   "stratagems": [
     {
+      "id": "cd762689-315b-5dac-bce1-083a82fc3c8c",
+      "name": {
+        "en": "Unwavering Accuracy"
+      },
+      "cost": 1,
+      "turn": "your",
+      "type": "Battle Tactic",
+      "phase": ["shooting"],
+      "target": {
+        "en": "That <k>BRÔKHYR/IRONKIN STEELJACKS</k> unit."
+      },
+      "when": {
+        "en": "Your Shooting phase, when a friendly <k>BRÔKHYR/IRONKIN STEELJACKS</k> unit is <b>selected to shoot</b>."
+      },
+      "effect": {
+        "en": "Your unit’s attacks can ignore modifiers to:<ul><li><b>BS</b>.</li><li><b>Hit rolls</b>.</li><li>If you spend 1YP, <b>wound rolls</b>.</li></ul>"
+      },
+      "fluff": {
+        "en": "Besides offering stable fire platforms, exoframes have multiple targeting and sensor subsystems that cut through foes’ duplicitous evasion."
+      },
+      "faction_id": "a42808ab-f00b-4664-aed5-8d9341b96e36",
+      "detachment": "Hearthfyre Arsenal",
+      "detachment_id": "2ddd7e9d-950f-4e3e-a709-8eb4beb83bd7",
+      "detachment_faction": "Leagues of Votann",
+      "source": "40k-11e"
+    },
+    {
       "id": "4ce50b47-a77b-55e5-8222-3021d2893d63",
       "name": {
         "en": "Wall of Steel"
@@ -1082,33 +1125,6 @@
       "source": "40k-11e"
     },
     {
-      "id": "cd762689-315b-5dac-bce1-083a82fc3c8c",
-      "name": {
-        "en": "Unwavering Accuracy"
-      },
-      "cost": 2,
-      "turn": "your",
-      "type": "Battle Tactic",
-      "phase": ["shooting"],
-      "target": {
-        "en": "One **BRÔKHYR THUNDERKYN** unit from your army that has not been selected to shoot this phase."
-      },
-      "when": {
-        "en": "Your Shooting phase."
-      },
-      "effect": {
-        "en": "Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack’s Armour Penetration characteristic."
-      },
-      "fluff": {
-        "en": "Besides offering stable fire platforms, exoframes have multiple targeting and sensor subsystems that cut through foes’ duplicitous evasion."
-      },
-      "faction_id": "a42808ab-f00b-4664-aed5-8d9341b96e36",
-      "detachment": "Hearthfyre Arsenal",
-      "detachment_id": "2ddd7e9d-950f-4e3e-a709-8eb4beb83bd7",
-      "detachment_faction": "Leagues of Votann",
-      "source": "40k-11e"
-    },
-    {
       "id": "d4b8e016-6866-5852-8166-03905c17108e",
       "name": {
         "en": "Superior Craftsmanship"
@@ -1145,13 +1161,13 @@
       "type": "Strategic Ploy",
       "phase": ["shooting"],
       "target": {
-        "en": "That **BRÔKHYR**, **IRONKIN STEELJACKS** or **ARKANYST EVALUATOR** unit."
+        "en": "That <k>BRÔKHYR/IRONKIN STEELJACKS</k> unit."
       },
       "when": {
-        "en": "Your Shooting phase, just after a **BRÔKHYR**, **IRONKIN STEELJACKS** or **ARKANYST EVALUATOR** unit from your army has shot."
+        "en": "Your Shooting phase, when a friendly <k>BRÔKHYR/IRONKIN STEELJACKS</k> unit has shot."
       },
       "effect": {
-        "en": "If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move."
+        "en": "<ul><li>If your unit is <b>unengaged</b>, your unit can make a <b>normal move</b> of up to 5\", and must end that move within range of an <b>objective</b>.</li><li>Your unit is not <b>eligible to declare a charge</b> or embark within a <k>TRANSPORT</k> until the end of the turn.</li></ul>"
       },
       "fluff": {
         "en": "Only after executing their prepared firing solutions will the kinhost’s heaviest gun lines move on, dispassionately assessing their next target."
@@ -1256,13 +1272,13 @@
       "type": "Strategic Ploy",
       "phase": ["shooting"],
       "target": {
-        "en": "One **LEAGUES OF VOTANN INFANTRY** or **LEAGUES OF VOTANN MOUNTED** unit from your army that was selected as the target of one or more of the attacking unit’s attacks."
+        "en": "That <k>LEAGUES OF VOTANN</k> unit."
       },
       "when": {
-        "en": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets."
+        "en": "Your Shooting phase,when a friendly <k>LEAGUES OF VOTANN</k> unit has shot."
       },
       "effect": {
-        "en": "Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack."
+        "en": "Those attacks do not prevent your unit from being <b>eligible to start an action</b>."
       },
       "fluff": {
         "en": "A prospect’s warriors will efficiently scatter to minimise the threat of concerted enemy fire."
@@ -2861,12 +2877,12 @@
       "name": {
         "en": "Writ of Acquisition"
       },
-      "cost": "10",
+      "cost": "20",
       "keywords": ["Leagues of Votann"],
       "excludes": [],
       "equipableByNonCharacter": false,
       "description": {
-        "en": "**LEAGUES OF VOTANN** model only. In your Shooting phase, after the bearer’s unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP)."
+        "en": "<k>LEAGUES OF VOTANN</k> model only. While your army is in Hostile Acquisition, this unit’s ranged attacks have <k>[ASSAULT]</k>."
       },
       "faction_id": "a42808ab-f00b-4664-aed5-8d9341b96e36",
       "detachment": "Persecution Prospect",
@@ -2885,7 +2901,7 @@
       "excludes": [],
       "equipableByNonCharacter": false,
       "description": {
-        "en": "**LEAGUES OF VOTANN** model only. In your Shooting phase, after the bearer’s unit has shot, select one **MONSTER** or **VEHICLE** unit hit by one or more of those attacks; until the start of your next Shooting phase, that unit is pinned."
+        "en": "<k>LEAGUES OF VOTANN</k> model only. In your Shooting phase, after the bearer’s unit has shot, select one enemy unit hit by those attacks. That enemy unit is <b>assailed</b>."
       },
       "faction_id": "a42808ab-f00b-4664-aed5-8d9341b96e36",
       "detachment": "Persecution Prospect",
@@ -3108,12 +3124,12 @@
       "name": {
         "en": "Mantle of Elders"
       },
-      "cost": "10",
+      "cost": "15",
       "keywords": ["Memnyr Strategist"],
       "excludes": [],
       "equipableByNonCharacter": false,
       "description": {
-        "en": "**MEMNYR STRATEGIST** model only. Each time the bearer’s unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP."
+        "en": "<k>IRON-MASTER/MEMNYR STRATEGIST</k> model only. This unit’s ranged attacks have <k>[IGNORES COVER]</k>."
       },
       "faction_id": "a42808ab-f00b-4664-aed5-8d9341b96e36",
       "detachment": "Hearthfyre Arsenal",
@@ -3127,12 +3143,12 @@
       "name": {
         "en": "Graviton Vault"
       },
-      "cost": "5",
-      "keywords": ["Brôkhyr"],
+      "cost": "10",
+      "keywords": ["Leagues of Votann"],
       "excludes": [],
       "equipableByNonCharacter": false,
       "description": {
-        "en": "**IRON‑MASTER** model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy **MONSTER** or **VEHICLE** unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+        "en": "<k>LEAGUES OF VOTANN</k> model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is <b>suppressed</b> until the start of your next Command phase:<ul><li>While a unit is <b>suppressed</b>, that unit has -1 to <b>hit rolls</b>.</li></ul>"
       },
       "faction_id": "a42808ab-f00b-4664-aed5-8d9341b96e36",
       "detachment": "Hearthfyre Arsenal",
@@ -3532,6 +3548,11 @@
           {
             "name": {
               "en": "Prioritised Efficiency"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -4382,6 +4403,11 @@
           {
             "name": {
               "en": "Prioritised Efficiency"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -7998,6 +8024,11 @@
             "name": {
               "en": "Prioritised Efficiency"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -8074,7 +8105,7 @@
       },
       "points": [
         {
-          "cost": "65",
+          "cost": "75",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9259,6 +9290,11 @@
             "name": {
               "en": "Prioritised Efficiency"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -9279,10 +9315,10 @@
           },
           {
             "name": {
-              "en": "Grim Efficiency"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, when a friendly **LEAGUES OF VOTANN** unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           }
         ],
@@ -9321,7 +9357,7 @@
       },
       "points": [
         {
-          "cost": "100",
+          "cost": "80",
           "models": "1",
           "keyword": null,
           "faction": null,

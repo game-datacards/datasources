@@ -6,8 +6,8 @@
     "banner": "#122d42",
     "header": "#023e58"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:15.418Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:27.302Z",
   "parent_id": null,
   "parent_name": null,
   "rules": {
@@ -21,7 +21,7 @@
             "order": 1,
             "type": "text",
             "text": {
-              "en": "If your Army Faction is **IMPERIAL KNIGHTS**, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts – one Deed and one Quality. There are three options for each part, shown below.\n\nTo determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1)."
+              "en": "If your Army Faction is **IMPERIAL KNIGHTS**, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts – one Deed and one Quality. There are three options for each part, shown below.\n\nTo determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1)."
             }
           },
           {
@@ -145,7 +145,7 @@
             "order": 1,
             "type": "text",
             "text": {
-              "en": "Each time a model with this ability makes a Normal, Advance or Fall Back move, it can move through models (excluding **TITANIC** models) and sections of terrain features that are 4\" or less in height. When doing so:\n\n■ It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n■ It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, that model is Battle-shocked."
+              "en": "Each time a unit with this ability makes a <b>normal</b>, <b>advance<b> or <b>fall-back move<b>:<ul><li>Models in that unit can move through enemy models (including <k>MONSTER/VEHICLE</k> models, but excluding <k>TITANIC</k> models) and can move horizontally through sections of <b>terrain features</b> that are 4\" or less in height.</li><li>Before moving that unit, you can select for all models in that unit to have the <k>MOBILE</k> keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 <b>mortal wounds</b>.</li></ul>"
             }
           }
         ],
@@ -162,6 +162,22 @@
             "type": "text",
             "text": {
               "en": "If every model in your army has the **IMPERIUM** keyword, you can include either one **TITANIC IMPERIAL KNIGHTS** model or up to three **ARMIGER** models in your army, even if they do not have the Faction keyword you selected in the Select Army Faction step. None of these models can be your **WARLORD**, and they cannot be given Enhancements."
+            }
+          }
+        ],
+        "source": "40k-11e",
+        "cardType": "armyRule"
+      },
+      {
+        "name": {
+          "en": "Strategic Commander"
+        },
+        "rules": [
+          {
+            "order": 1,
+            "type": "text",
+            "text": {
+              "en": "At the start of the battle round, if a model with this ability is your <k>WARLORD</k>, gain 1CP."
             }
           }
         ],
@@ -583,7 +599,7 @@
         "en": "Questoris Companions"
       },
       "faction": "Imperial Knights",
-      "detachmentPoints": 3,
+      "detachmentPoints": 2,
       "forceDisposition": {
         "id": "27b26ab3-d5e3-450c-af69-829ca3229f7f",
         "name": {
@@ -609,19 +625,6 @@
             "ja": "奪取と確保",
             "ko": "점령과 유지",
             "zh": "占领与坚守"
-          }
-        },
-        {
-          "id": "cc033412-45dd-4f17-9ef6-700f5b96c213",
-          "name": {
-            "en": "Reconnaissance",
-            "de": "Auskundschaften",
-            "es": "Reconocimiento",
-            "fr": "Reconnaissance",
-            "it": "Ricognizione",
-            "ja": "偵察",
-            "ko": "수색과 소탕",
-            "zh": "侦察"
           }
         }
       ],
@@ -2798,6 +2801,16 @@
           "ja": "フレーム",
           "ko": "동체",
           "zh": "外壳"
+        },
+        {
+          "en": "Character",
+          "de": "Charaktermodell",
+          "es": "Personaje",
+          "fr": "Personnage",
+          "it": "Personaggio",
+          "ja": "キャラクター",
+          "ko": "캐릭터",
+          "zh": "角色"
         }
       ],
       "modelKeywords": [],
@@ -2909,6 +2922,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -2925,6 +2943,14 @@
             },
             "description": {
               "en": "Each time this model makes an attack that targets a **VEHICLE**, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a **FORTIFICATION**, improve the Strength and Damage characteristics of that attack by 2 instead)."
+            }
+          },
+          {
+            "name": {
+              "en": "A Class of Their Own"
+            },
+            "description": {
+              "en": "This unit cannot be given an <b>enhancement</b>, unless otherwise stated."
             }
           }
         ],
@@ -3084,6 +3110,16 @@
           "ja": "フレーム",
           "ko": "동체",
           "zh": "外壳"
+        },
+        {
+          "en": "Character",
+          "de": "Charaktermodell",
+          "es": "Personaje",
+          "fr": "Personnage",
+          "it": "Personaggio",
+          "ja": "キャラクター",
+          "ko": "캐릭터",
+          "zh": "角色"
         }
       ],
       "modelKeywords": [],
@@ -3212,6 +3248,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -3228,6 +3269,14 @@
             },
             "description": {
               "en": "Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the **[LETHAL HITS]** ability."
+            }
+          },
+          {
+            "name": {
+              "en": "A Class of Their Own"
+            },
+            "description": {
+              "en": "This unit cannot be given an <b>enhancement</b>, unless otherwise stated."
             }
           }
         ],
@@ -4389,6 +4438,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -4401,10 +4455,10 @@
         "other": [
           {
             "name": {
-              "en": "Legendary Freeblade"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per turn, you can target this model with a Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem in the same phase."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {
@@ -4596,12 +4650,12 @@
                 "en": "Acheron flame cannon"
               },
               "range": "18\"",
-              "attacks": "2D6",
-              "skill": "-",
-              "strength": "8",
-              "ap": "-1",
+              "attacks": "D6+6",
+              "skill": "N/A",
+              "strength": "10",
+              "ap": "-2",
               "damage": "2",
-              "keywords": ["Torrent", "Ignores Cover"]
+              "keywords": ["Torrent"]
             }
           ]
         },
@@ -4630,7 +4684,7 @@
                 "en": "Reaper chainfist – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -4642,7 +4696,7 @@
                 "en": "Reaper chainfist – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -4662,6 +4716,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -4957,6 +5016,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -5156,7 +5220,7 @@
               "strength": "6",
               "ap": "-2",
               "damage": "2",
-              "keywords": ["Twin-linked"]
+              "keywords": ["Twin-linked", "IGNORES COVER"]
             }
           ]
         }
@@ -5169,7 +5233,7 @@
                 "en": "Tempest warblade – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -5181,7 +5245,7 @@
                 "en": "Tempest warblade – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -5201,6 +5265,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -5450,6 +5519,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -5653,10 +5727,10 @@
               "name": {
                 "en": "Plasma decimator – Standard"
               },
-              "range": "48\"",
+              "range": "36\"",
               "attacks": "D6+3",
               "skill": "3+",
-              "strength": "8",
+              "strength": "9",
               "ap": "-3",
               "damage": "2",
               "keywords": ["Blast"]
@@ -5665,10 +5739,10 @@
               "name": {
                 "en": "Plasma decimator – Supercharge"
               },
-              "range": "48\"",
+              "range": "36\"",
               "attacks": "D6+3",
               "skill": "3+",
-              "strength": "9",
+              "strength": "10",
               "ap": "-4",
               "damage": "3",
               "keywords": ["Hazardous", "Blast"]
@@ -5753,6 +5827,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -5769,7 +5848,7 @@
             },
             "isAura": true,
             "description": {
-              "en": "While a friendly **ARMIGER** model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack."
+              "en": "Friendly <k>ARMIGER</k> units within 6\" of this unit have <b>Feel No Pain 6+</b>."
             }
           },
           {
@@ -5817,7 +5896,7 @@
       },
       "points": [
         {
-          "cost": "425",
+          "cost": "435",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -6159,6 +6238,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -6496,7 +6580,7 @@
               "range": "36\"",
               "attacks": "D6+3",
               "skill": "3+",
-              "strength": "8",
+              "strength": "9",
               "ap": "-2",
               "damage": "2",
               "keywords": ["Blast"]
@@ -6508,7 +6592,7 @@
               "range": "36\"",
               "attacks": "D6+3",
               "skill": "3+",
-              "strength": "9",
+              "strength": "10",
               "ap": "-3",
               "damage": "3",
               "keywords": ["Hazardous", "Blast"]
@@ -6544,6 +6628,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -7240,7 +7329,7 @@
                 "en": "Thunderstrike gauntlet – Sweep"
               },
               "range": "Melee",
-              "attacks": "8",
+              "attacks": "10",
               "skill": "3+",
               "strength": "10",
               "ap": "-2",
@@ -7252,7 +7341,7 @@
                 "en": "Thunderstrike gauntlet – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "20",
               "ap": "-3",
@@ -7268,7 +7357,7 @@
                 "en": "Reaper chainsword – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -7280,7 +7369,7 @@
                 "en": "Reaper chainsword – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -7300,6 +7389,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -7703,6 +7797,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -8044,7 +8143,7 @@
                 "en": "Thunderstrike gauntlet – Sweep"
               },
               "range": "Melee",
-              "attacks": "8",
+              "attacks": "10",
               "skill": "3+",
               "strength": "10",
               "ap": "-2",
@@ -8056,7 +8155,7 @@
                 "en": "Thunderstrike gauntlet – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "20",
               "ap": "-3",
@@ -8072,7 +8171,7 @@
                 "en": "Reaper chainsword – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -8084,7 +8183,7 @@
                 "en": "Reaper chainsword – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -8104,6 +8203,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -8496,7 +8600,7 @@
                 "en": "Thunderstrike gauntlet – Sweep"
               },
               "range": "Melee",
-              "attacks": "8",
+              "attacks": "10",
               "skill": "3+",
               "strength": "10",
               "ap": "-2",
@@ -8508,7 +8612,7 @@
                 "en": "Thunderstrike gauntlet – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "20",
               "ap": "-3",
@@ -8524,7 +8628,7 @@
                 "en": "Reaper chainsword – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -8536,7 +8640,7 @@
                 "en": "Reaper chainsword – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -8556,6 +8660,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -8870,12 +8979,12 @@
                 "en": "Conflagration cannon"
               },
               "range": "18\"",
-              "attacks": "3D6",
-              "skill": "-",
-              "strength": "8",
-              "ap": "-1",
+              "attacks": "D6+6",
+              "skill": "N/A",
+              "strength": "10",
+              "ap": "-2",
               "damage": "2",
-              "keywords": ["Torrent", "Ignores Cover"]
+              "keywords": ["Torrent"]
             }
           ]
         },
@@ -8925,6 +9034,11 @@
             "name": {
               "en": "Super-heavy Walker"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -8941,7 +9055,7 @@
             },
             "isAura": true,
             "description": {
-              "en": "While a friendly **ARMIGER** model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack."
+              "en": "Friendly <k>ARMIGER</k> units within 6\" of this unit have <b>Feel No Pain 6+</b>."
             }
           },
           {
@@ -8989,7 +9103,7 @@
       },
       "points": [
         {
-          "cost": "390",
+          "cost": "400",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9278,7 +9392,7 @@
                 "en": "Thunderstrike gauntlet – Sweep"
               },
               "range": "Melee",
-              "attacks": "8",
+              "attacks": "10",
               "skill": "3+",
               "strength": "10",
               "ap": "-2",
@@ -9290,7 +9404,7 @@
                 "en": "Thunderstrike gauntlet – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "20",
               "ap": "-3",
@@ -9306,7 +9420,7 @@
                 "en": "Reaper chainsword – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -9318,7 +9432,7 @@
                 "en": "Reaper chainsword – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -9338,6 +9452,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -9687,7 +9806,7 @@
                 "en": "Reaper chainsword – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -9699,7 +9818,7 @@
                 "en": "Reaper chainsword – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -9719,6 +9838,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -10022,7 +10146,7 @@
                 "en": "Reaper chainsword – Sweep"
               },
               "range": "Melee",
-              "attacks": "12",
+              "attacks": "15",
               "skill": "3+",
               "strength": "9",
               "ap": "-3",
@@ -10034,7 +10158,7 @@
                 "en": "Reaper chainsword – Strike"
               },
               "range": "Melee",
-              "attacks": "4",
+              "attacks": "5",
               "skill": "3+",
               "strength": "14",
               "ap": "-4",
@@ -10054,6 +10178,11 @@
           {
             "name": {
               "en": "Super-heavy Walker"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -10292,7 +10421,7 @@
               "en": "Using Sir Hekhtur"
             },
             "description": {
-              "en": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **TRANSPORT** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed."
+              "en": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed Transport and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed."
             }
           }
         ]

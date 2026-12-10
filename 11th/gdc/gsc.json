@@ -6,8 +6,8 @@
     "banner": "#291221",
     "header": "#391625"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:18.522Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:30.443Z",
   "parent_id": null,
   "parent_name": null,
   "rules": {
@@ -26,9 +26,9 @@
           },
           {
             "order": 2,
-            "type": "image",
+            "type": "text",
             "text": {
-              "en": "-"
+              "en": "<b>Aberrants</b>\n5 models 3 Resurgence points\n10 models 6 Resurgence points\n<b>Acolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs</b>\n5 models 2 Resurgence points\n10 models 3 Resurgence points\n<b>Atalan Jackals</b>\n5 models: 2 Resurgence Points\n9 models: 5 Resurgence Points\n10 models: 5 Resurgence Points\n<b>Neophyte Hybrids</b>\n10 models 2 Resurgence points\n20 models 5 Resurgence points\n<b>Purestrain Genestealers</b>\n5 models 2 Resurgence points\n10 models 5 Resurgence points"
             }
           },
           {
@@ -49,7 +49,7 @@
             "order": 5,
             "type": "text",
             "text": {
-              "en": "Cult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described below, or by following the rules for Strategic Reserves in a subsequent turn. Units in Cult Ambush are not automically destroyed at the end of the third battle round."
+              "en": "Cult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described below, or by following the rules for Strategic Reserves in a subsequent turn (including in your first turn). Units in Cult Ambush are not automatically destroyed at the end of the third battle round."
             }
           },
           {
@@ -64,6 +64,22 @@
             "type": "text",
             "text": {
               "en": "Use a circular 32mm diameter marker for Cult Ambush markers. If an enemy model (excluding **AIRCRAFT**) ends any kind of move within 8\" of a Cult Ambush marker you placed, that Cult Ambush marker is removed from the battlefield. At the end of your opponent’s next Movement phase, for each of your Cult Ambush markers still on the battlefield, you can select one unit from your army that is in Cult Ambush to make an **ingress move**. For that **ingress move**, set that unit up with at least one model in that unit in base contact with that Cult Ambush marker and all other models placed wholly within 3\" of that Cult Ambush marker (that Cult Ambush marker is then removed from the battlefield). Units in Cult Ambush can make an **ingress move** in the first battle round using this rule."
+            }
+          }
+        ],
+        "source": "40k-11e",
+        "cardType": "armyRule"
+      },
+      {
+        "name": {
+          "en": "Strategic Commander"
+        },
+        "rules": [
+          {
+            "order": 1,
+            "type": "text",
+            "text": {
+              "en": "At the start of the battle round, if a model with this ability is your <k>WARLORD</k>, gain 1CP."
             }
           }
         ],
@@ -176,7 +192,7 @@
                 "order": 1,
                 "type": "text",
                 "text": {
-                  "en": "Add 1 to Charge rolls made for **ABERRANTS**, **BIOPHAGUS** and **PURESTRAIN GENESTEALERS** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit."
+                  "en": "Add 1 to Charge rolls made for <k>Aberrants</k>, <k>Biophagus</k> and <k>Purestrain Genestealers</k> units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit’s melee attacks have <k>[SUSTAINED HITS 1]</k>."
                 }
               }
             ],
@@ -882,13 +898,13 @@
       "type": "Battle Tactic",
       "phase": ["shooting"],
       "target": {
-        "en": "One **GENESTEALER CULTS MOUNTED** or **GENESTEALER CULTS VEHICLE** unit from your army that has not been selected to shoot this phase."
+        "en": "That <k>GENESTEALER CULTS MOUNTED/VEHICLE</k> unit."
       },
       "when": {
-        "en": "Your Shooting phase."
+        "en": "Your Shooting phase, when a friendly <k>GENESTEALER CULTS MOUNTED/VEHICLE</k> unit is <b>selected to shoot</b>."
       },
       "effect": {
-        "en": "Until the end of the phase, ranged weapons equipped by models in your unit have the **[LETHAL HITS]** ability while targeting an enemy unit within 18\"."
+        "en": "Your unit’s ranged attacks that target an enemy unit within 18\" have:<ul><li><k>[LETHAL HITS]</k>.</li><li><k>[SUSTAINED HITS 1]</k>.</li></ul>"
       },
       "fluff": {
         "en": "A cult’s experienced outriders are experts in hit-and-run attacks and close-range firefights. These skills are deadly when combined."
@@ -1035,6 +1051,33 @@
       "source": "40k-11e"
     },
     {
+      "id": "7a10c273-ecb8-5ab5-9a64-4402b97853f9",
+      "name": {
+        "en": "Primed and Readied"
+      },
+      "cost": 1,
+      "turn": "either",
+      "type": "Battle Tactic",
+      "phase": ["fight", "shooting"],
+      "target": {
+        "en": "That <k>GENESTEALER CULTS</k> unit."
+      },
+      "when": {
+        "en": "Your Shooting phase or the Fight phase, when a friendly <k>GENESTEALER CULTS</k> unit is <b>selected to attack</b>."
+      },
+      "effect": {
+        "en": "Your unit’s attacks have +1 <b>S</b>."
+      },
+      "fluff": {
+        "en": "The broodkin have been trained and equipped for this moment, with weapons readied for Ascension."
+      },
+      "faction_id": "800c0387-5033-47da-bad0-f42e53b37453",
+      "detachment": "Host of Ascension",
+      "detachment_id": "f8ab87bf-ffeb-4dae-8708-5e04ed4d45c6",
+      "detachment_faction": "Genestealer Cults",
+      "source": "40k-11e"
+    },
+    {
       "id": "6fb64e00-7487-5a68-8d96-76f66ab1deeb",
       "name": {
         "en": "Coordinated Trap"
@@ -1054,33 +1097,6 @@
       },
       "fluff": {
         "en": "A tenet of guerrilla warfare is the concentration of even inferior firepower to inflict maximum harm."
-      },
-      "faction_id": "800c0387-5033-47da-bad0-f42e53b37453",
-      "detachment": "Host of Ascension",
-      "detachment_id": "f8ab87bf-ffeb-4dae-8708-5e04ed4d45c6",
-      "detachment_faction": "Genestealer Cults",
-      "source": "40k-11e"
-    },
-    {
-      "id": "7a10c273-ecb8-5ab5-9a64-4402b97853f9",
-      "name": {
-        "en": "Primed and Readied"
-      },
-      "cost": 2,
-      "turn": "either",
-      "type": "Battle Tactic",
-      "phase": ["fight", "shooting"],
-      "target": {
-        "en": "One **GENESTEALER CULTS** units from your army that has not been selected to shoot or fight this phase."
-      },
-      "when": {
-        "en": "Your Shooting phase or the Fight phase."
-      },
-      "effect": {
-        "en": "Until the end of the phase, each time a model in your unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6."
-      },
-      "fluff": {
-        "en": "The broodkin have been trained and equipped for this moment, with weapons readied for Ascension."
       },
       "faction_id": "800c0387-5033-47da-bad0-f42e53b37453",
       "detachment": "Host of Ascension",
@@ -2304,14 +2320,14 @@
       "excludes": [],
       "equipableByNonCharacter": false,
       "description": {
-        "en": "<k>Patriarch</k> model only. This unit’s attacks can re‑roll <b>wound rolls</b> of 1.",
-        "de": "Nur für ein <k>Patriarch</k>-Modell. Für Attacken dieser Einheit können <b>Verwundungswürfe</b> von 1 wiederholt werden.",
-        "es": "Solo miniatura <k>Patriarca</k>. En los ataques de esta unidad se pueden repetir las <b>tiradas para herir</b> de 1.",
-        "fr": "Figurine de <k>Patriarche</k> seulement. Les attaques de cette unité peuvent relancer les <b>jets de blessure</b> de 1.",
-        "it": "Solo modelli di <k>Patriarca</k>. Gli attacchi di questa unità possono ripetere i <b>tiri per ferire</b> pari a 1.",
-        "ja": "<k>パトリアーク</k>・兵のみ。このユニットの攻撃の<b>ウーンズロール</b>の出目1をリロールできる。",
-        "ko": "<k>교부</k> 모델 전용.\n이 유닛의 공격은 값이 1인 <b>타격 굴림</b>을 재굴림할 수 있습니다.",
-        "zh": "仅限<k>族长</k>模型。该单位的攻击可以重掷结果为 1 的<b>致伤掷骰</b>。"
+        "en": "<k>PATRIARCH</k> model only. This unit’s attacks can:<ul><li>Re‑roll <b>hit rolls</b> of 1.</li><li>Re‑roll <b>wound rolls</b> of 1.</li></ul>",
+        "de": "Nur für ein <k>PATRIARCH</k>-Modell. Für Attacken dieser Einheit können:<ul><li><b>Trefferwürfe</b> von 1 wiederholt werden.</li><li><b>Verwundungswürfe</b> von 1 wiederholt werden.</li></ul>",
+        "es": "Solo miniatura <k>PATRIARCA</k>. En los ataques de esta unidad se pueden repetir:<ul><li>Las <b>tiradas para impactar</b> de 1.</li><li>Las <b>tiradas para herir</b> de 1.</li></ul>",
+        "fr": "Figurine de <k>PATRIARCHE</k> seulement. Les attaques de cette unité peuvent :<ul><li>Relancer les <b>jets de touche</b> de 1.</li><li>Relancer les <b>jets de blessure</b> de 1.</li></ul>",
+        "it": "Solo modelli di <k>PATRIARCA</k>. Gli attacchi di questa unità possono:<ul><li>Ripetere i <b>tiri per colpire</b> pari a 1.</li><li>Ripetere i <b>tiri per ferire</b> pari a 1.</li></ul>",
+        "ja": "<k>パトリアーク</k>・兵のみ。このユニットの攻撃は以下が可能になる：<ul><li><b>ヒットロール</b>の出目1をリロールしてもよい。</li><li><b>ウーンズロール</b>の出目1をリロールしてもよい。</li></ul>",
+        "ko": "<k>교부</k> 모델 전용. 이 유닛의 공격에 다음을 적용합니다.<ul><li>값이 1인 <b>명중 굴림</b>을 재굴림할 수 있습니다.</li><li>값이 1인 <b>타격 굴림</b>을 재굴림할 수 있습니다.</li></ul>",
+        "zh": "仅限<k>族长</k>模型。该单位的攻击可以：<ul><li>重掷结果为 1 的<b>命中掷骰</b>。</li><li>重掷结果为 1 的<b>致伤掷骰</b>。</li></ul>"
       },
       "faction_id": "800c0387-5033-47da-bad0-f42e53b37453",
       "detachment": "Purestrain Broodswarm",
@@ -3000,12 +3016,12 @@
                 "en": "Aberrant weapons"
               },
               "range": "Melee",
-              "attacks": "3",
+              "attacks": "4",
               "skill": "3+",
               "strength": "7",
               "ap": "-2",
               "damage": "2",
-              "keywords": []
+              "keywords": ["Lance"]
             }
           ]
         }
@@ -3065,14 +3081,14 @@
       },
       "points": [
         {
-          "cost": "280",
+          "cost": "300",
           "models": "10",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "140",
+          "cost": "150",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -3182,8 +3198,8 @@
               "skill": "3+",
               "strength": "12",
               "ap": "-2",
-              "damage": "D6+1",
-              "keywords": []
+              "damage": "D3+3",
+              "keywords": ["LANCE"]
             }
           ]
         }
@@ -3246,7 +3262,7 @@
       },
       "points": [
         {
-          "cost": "85",
+          "cost": "95",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -3440,7 +3456,7 @@
               "en": "Crossfire"
             },
             "description": {
-              "en": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **GENESTEALER CULTS** unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
+              "en": "In your Shooting phase, after this unit has shot, select one enemy unit targeted by one or more ranged weapons this model has. Until the end of the turn, each time a friendly <k>GENESTEALER CULTS</k> unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
             }
           }
         ],
@@ -3458,7 +3474,7 @@
               "en": "Survey Augur"
             },
             "description": {
-              "en": "Each time the bearer’s unit has shot, select one enemy unit that was hit by one or more attacks made by the bearer this phase. Until the end of the phase, each time a friendly **GENESTEALER CULTS** model makes an attack against that unit, that attack has the **[IGNORES COVER]** ability."
+              "en": "In your Shooting phase, after this unit has shot, select one enemy unit targeted by one or more ranged weapons this model has. Until the end of the phase, each time a friendly <k>GENESTEALER CULTS</k> model makes an attack against that unit, that attack has the <k>[IGNORES COVER]</k> ability."
             }
           },
           {
@@ -3466,7 +3482,7 @@
               "en": "Spotter"
             },
             "description": {
-              "en": "The bearer’s ranged weapons have a Ballistic Skill characteristic of 3+."
+              "en": "The bearer’s ranged weapons have a Ballistic Skill characteristic of 3+. In your Shooting phase, when this unit is <b>selected to shoot</b>, select up to one enemy unit within 24\" of this unit. That enemy unit has +6\" <b>detection range</b> until this unit has shot."
             }
           }
         ]
@@ -3672,7 +3688,7 @@
           "profiles": [
             {
               "name": {
-                "en": "Leader’s cult weapons"
+                "en": "Leader’s bio-weapons"
               },
               "range": "Melee",
               "attacks": "5",
@@ -3680,7 +3696,7 @@
               "strength": "5",
               "ap": "-2",
               "damage": "1",
-              "keywords": []
+              "keywords": ["ANTI-MONSTER/VEHICLE 4+"]
             }
           ]
         },
@@ -3691,12 +3707,12 @@
                 "en": "Heavy mining tool"
               },
               "range": "Melee",
-              "attacks": "2",
+              "attacks": "3",
               "skill": "3+",
               "strength": "5",
               "ap": "-2",
               "damage": "3",
-              "keywords": ["Anti-vehicle 4+"]
+              "keywords": ["ANTI-MONSTER/VEHICLE 4+"]
             }
           ]
         },
@@ -4888,7 +4904,14 @@
           },
           {
             "name": {
-              "en": "Leader"
+              "en": "Support",
+              "de": "Unterstützung",
+              "es": "Apoyo",
+              "fr": "Appui",
+              "it": "Supporto",
+              "ja": "支援",
+              "ko": "서포트",
+              "zh": "辅助"
             }
           }
         ],
@@ -4909,6 +4932,30 @@
             "isPsychic": true,
             "description": {
               "en": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, this model has a 4+ invulnerable save."
+            }
+          }
+        ],
+        "special": [
+          {
+            "name": {
+              "en": "Support",
+              "de": "Unterstützung",
+              "es": "Apoyo",
+              "fr": "Appui",
+              "it": "Supporto",
+              "ja": "支援",
+              "ko": "서포트",
+              "zh": "辅助"
+            },
+            "description": {
+              "en": "This model can be attached to the following units:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "de": "Dieses Modell kann sich den folgenden Einheiten anschließen:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "es": "Esta miniatura puede adjuntarse a las siguientes unidades:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "fr": "Cette figurine peut être attachée aux unités suivantes:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "it": "Questo modello può essere aggregato alle seguenti unità:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "ja": "この兵は以下のユニットに合流できる：\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "ko": "이 모델이 합류할 수 있는 유닛:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**",
+              "zh": "该模型可以与以下单位组成联合单位:\n\n■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS**\n■ **ACOLYTE HYBRIDS WITH HAND FLAMERS**\n■ **HYBRID METAMORPHS**\n■ **NEOPHYTE HYBRIDS**"
             }
           }
         ],
@@ -4965,34 +5012,24 @@
           ]
         }
       ],
-      "leader": {
-        "en": "This model can be attached to the following units:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "de": "Dieses Modell kann sich den folgenden Einheiten anschließen:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "es": "Esta miniatura puede adjuntarse a las siguientes unidades:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "fr": "Cette figurine peut être attachée aux unités suivantes:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "it": "Questo modello può essere aggregato alle seguenti unità:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "ja": "この兵は以下のユニットに合流できる：  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "ko": "이 모델이 합류할 수 있는 유닛:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**",
-        "zh": "该模型可以与以下单位组成联合单位:  ■ **ACOLYTE HYBRIDS WITH AUTOPISTOLS** ■ **ACOLYTE HYBRIDS WITH HAND FLAMERS** ■ **HYBRID METAMORPHS** ■ **NEOPHYTE HYBRIDS**"
-      },
       "attachesTo": [
         {
-          "type": "leader",
+          "type": "support",
           "target": "Acolyte Hybrids with Autopistols",
           "targetType": "datasheet"
         },
         {
-          "type": "leader",
+          "type": "support",
           "target": "Acolyte Hybrids with Hand Flamers",
           "targetType": "datasheet"
         },
         {
-          "type": "leader",
+          "type": "support",
           "target": "Hybrid Metamorphs",
           "targetType": "datasheet"
         },
         {
-          "type": "leader",
+          "type": "support",
           "target": "Neophyte Hybrids",
           "targetType": "datasheet"
         }
@@ -5681,10 +5718,10 @@
         "other": [
           {
             "name": {
-              "en": "Grinding Line-breaker"
+              "en": "Grinding Line-breaker (Once per phase, per unit)"
             },
             "description": {
-              "en": "Each time an enemy unit (excluding **MONSTERS** and **VEHICLES**) that is within Engagement Range of this model Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
+              "en": "You can target this unit with the <b>Crushing Impact stratagem</b>, regardless of any other uses of that <b>stratagem</b> this phase. If you do:<ul><li>That use is ‑1 CP.</li><li>That use does not prevent any uses of that <b>stratagem</b> on other units this phase.</li></ul>"
             }
           }
         ],
@@ -7783,10 +7820,10 @@
         "other": [
           {
             "name": {
-              "en": "Battlefield Analysis"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {
@@ -7975,13 +8012,20 @@
               "skill": "2+",
               "strength": "6",
               "ap": "-2",
-              "damage": "2",
+              "damage": "3",
               "keywords": ["Twin-linked", "Devastating Wounds"]
             }
           ]
         }
       ],
       "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
+          }
+        ],
         "core": [
           {
             "name": {
@@ -8061,7 +8105,7 @@
       },
       "points": [
         {
-          "cost": "80",
+          "cost": "85",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -8211,6 +8255,13 @@
         }
       ],
       "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
+          }
+        ],
         "core": [
           {
             "name": {
@@ -8229,7 +8280,7 @@
               "en": "Cult Demagogue"
             },
             "description": {
-              "en": "While this model is leading a unit, each time a model in that unit makes an attack, you can add 1 to the Hit roll."
+              "en": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll."
             }
           },
           {
@@ -8266,7 +8317,7 @@
       },
       "points": [
         {
-          "cost": "60",
+          "cost": "75",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -8391,7 +8442,7 @@
               "range": "Melee",
               "attacks": "4",
               "skill": "2+",
-              "strength": "4",
+              "strength": "6",
               "ap": "-2",
               "damage": "1",
               "keywords": []
@@ -8454,14 +8505,14 @@
       },
       "points": [
         {
-          "cost": "140",
+          "cost": "150",
           "models": "10",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "75",
+          "cost": "80",
           "models": "5",
           "keyword": null,
           "faction": null,

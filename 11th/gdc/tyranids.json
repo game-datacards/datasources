@@ -6,8 +6,8 @@
     "banner": "#411f41",
     "header": "#381a3a"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:12.008Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:23.851Z",
   "parent_id": null,
   "parent_name": null,
   "rules": {
@@ -38,6 +38,22 @@
             "type": "text",
             "text": {
               "en": "If your Army Faction is **TYRANIDS**, once per battle, in either player’s Command phase, if one or more units from your army with this ability are on the battlefield, you can unleash the Shadow in the Warp. When you do, each enemy unit on the battlefield must take a Battle-shock test. Each time an enemy unit takes such a Battle-shock test, if it is within 6\" of one or more **SYNAPSE** units from your army, subtract 1 from that test."
+            }
+          }
+        ],
+        "source": "40k-11e",
+        "cardType": "armyRule"
+      },
+      {
+        "name": {
+          "en": "Strategic Commander"
+        },
+        "rules": [
+          {
+            "order": 1,
+            "type": "text",
+            "text": {
+              "en": "At the start of the battle round, if a model with this ability is your <k>WARLORD</k>, gain 1CP."
             }
           }
         ],
@@ -553,7 +569,7 @@
         "en": "Unending Swarm"
       },
       "faction": "Tyranids",
-      "detachmentPoints": 2,
+      "detachmentPoints": 1,
       "forceDisposition": {
         "id": "27b26ab3-d5e3-450c-af69-829ca3229f7f",
         "name": {
@@ -1177,33 +1193,6 @@
       "source": "40k-11e"
     },
     {
-      "id": "68415937-7276-5e6e-a56e-44af601e5baa",
-      "name": {
-        "en": "Massive Impact"
-      },
-      "cost": 1,
-      "turn": "your",
-      "type": "Epic Deed",
-      "phase": ["charge"],
-      "target": {
-        "en": "That **TYRANIDS MONSTER** model."
-      },
-      "when": {
-        "en": "Your Charge phase, just after a **TYRANIDS MONSTER** model from your army ends a Charge move."
-      },
-      "effect": {
-        "en": "Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound."
-      },
-      "fluff": {
-        "en": "Employing their sheer bulk and vicious chitinous horns and spikes, the largest Tyranids crash headlong through the foe, often with devastating results."
-      },
-      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
-      "detachment": "Crusher Stampede",
-      "detachment_id": "75814c70-8935-4305-8507-01c8f8b0d119",
-      "detachment_faction": "Tyranids",
-      "source": "40k-11e"
-    },
-    {
       "id": "621e0067-156f-55b9-b8ad-a432092c738e",
       "name": {
         "en": "Broodguard Impulse"
@@ -1227,6 +1216,33 @@
       "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
       "detachment": "Assimilation Swarm",
       "detachment_id": "f88d7c8d-3766-4623-9192-ff35ed729622",
+      "detachment_faction": "Tyranids",
+      "source": "40k-11e"
+    },
+    {
+      "id": "83d2eb5a-94d6-5f30-a8e0-1bb007683c67",
+      "name": {
+        "en": "Subdermal Cysts"
+      },
+      "cost": 2,
+      "turn": "your",
+      "type": "Epic Deed",
+      "phase": ["charge"],
+      "target": {
+        "en": "That <k>TYRANIDS MONSTER</k> unit."
+      },
+      "when": {
+        "en": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>TYRANIDS MONSTER</k> unit."
+      },
+      "effect": {
+        "en": "Attacks that target your unit have ‑1 <b>D</b> until that enemy unit has attacked."
+      },
+      "fluff": {
+        "en": "Triggered by the Hive Mind, dormant cysts within the largest invasion-beasts can disgorge temporary fibroresinous masses that absorb tissue damage and shield the creature’s most vital ganglia."
+      },
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "detachment": "Crusher Stampede",
+      "detachment_id": "75814c70-8935-4305-8507-01c8f8b0d119",
       "detachment_faction": "Tyranids",
       "source": "40k-11e"
     },
@@ -1456,13 +1472,13 @@
       "type": "Strategic Ploy",
       "phase": ["movement"],
       "target": {
-        "en": "One **TYRANIDS MONSTER** unit from your army that has not been selected to move this phase."
+        "en": "That <k>TYRANIDS MONSTER</k> unit."
       },
       "when": {
-        "en": "Your Movement phase."
+        "en": "Your Movement/Charge phase, when a friendly <k>TYRANIDS MONSTER</k> unit is <b>selected to move</b> or <b>declares a charge</b>."
       },
       "effect": {
-        "en": "Until the end of the phase, each time a model in your unit makes a Normal, Advance or Fall Back move, it can move through models (excluding **TITANIC** models) and sections of terrain features that are 4\" or less in height. When doing so:\n■ It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n■ It can also move through sections of terrain features that are more than 4\" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is Battle-shocked."
+        "en": "Your unit has <k>MOBILE</k>."
       },
       "fluff": {
         "en": "Encircling and entrapping such physically powerful and fearless beasts is nigh on impossible."
@@ -2807,7 +2823,7 @@
       "excludes": [],
       "equipableByNonCharacter": false,
       "description": {
-        "en": "**TYRANIDS MONSTER** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
+        "en": "<k>TYRANIDS MONSTER</k> model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
       },
       "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
       "detachment": "Crusher Stampede",
@@ -2817,16 +2833,16 @@
       "cardType": "enhancement"
     },
     {
-      "id": "cf7321c9-07a8-5e55-af15-de033799a06c",
+      "id": "a6c93c11-21d9-568f-a865-b9ea421ef8e5",
       "name": {
-        "en": "Null Nodules"
+        "en": "Enhanced Senses (Upgrade)"
       },
       "cost": "10",
-      "keywords": ["Monster", "Tyranids"],
+      "keywords": ["Tyranids"],
       "excludes": [],
-      "equipableByNonCharacter": false,
+      "equipableByNonCharacter": true,
       "description": {
-        "en": "**TYRANIDS MONSTER** model only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks."
+        "en": "<k>CARNIFEXES</k> unit only. This unit has +1 <b>BS</b>."
       },
       "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
       "detachment": "Crusher Stampede",
@@ -3425,7 +3441,14 @@
           "zh": "大吞噬者"
         },
         {
-          "en": "Biovores"
+          "en": "Biovores",
+          "de": "Biovoren",
+          "es": "Biovoros",
+          "fr": "Biovores",
+          "it": "Biovore",
+          "ja": "バイオヴォア",
+          "ko": "바이오보어",
+          "zh": "吐菌虫"
         }
       ],
       "modelKeywords": [],
@@ -3673,7 +3696,7 @@
               "skill": "2+",
               "strength": "6",
               "ap": "-2",
-              "damage": "2",
+              "damage": "3",
               "keywords": ["Twin-linked", "Devastating Wounds"]
             }
           ]
@@ -3748,7 +3771,7 @@
       },
       "points": [
         {
-          "cost": "80",
+          "cost": "85",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -3843,12 +3866,12 @@
                 "en": "Stranglethorn cannon"
               },
               "range": "36\"",
-              "attacks": "D6+1",
+              "attacks": "4",
               "skill": "4+",
-              "strength": "7",
-              "ap": "-1",
+              "strength": "8",
+              "ap": "-2",
               "damage": "2",
-              "keywords": ["Blast"]
+              "keywords": ["BLAST 2"]
             }
           ]
         },
@@ -3891,12 +3914,12 @@
                 "en": "Heavy venom cannon"
               },
               "range": "36\"",
-              "attacks": "D3",
+              "attacks": "2",
               "skill": "4+",
-              "strength": "9",
-              "ap": "-2",
-              "damage": "3",
-              "keywords": ["Blast"]
+              "strength": "12",
+              "ap": "-3",
+              "damage": "D3+3",
+              "keywords": []
             }
           ]
         },
@@ -3958,7 +3981,7 @@
               },
               "range": "Melee",
               "attacks": "4",
-              "skill": "4+",
+              "skill": "3+",
               "strength": "12",
               "ap": "-3",
               "damage": "D6+1",
@@ -3974,7 +3997,7 @@
               },
               "range": "Melee",
               "attacks": "6",
-              "skill": "4+",
+              "skill": "3+",
               "strength": "9",
               "ap": "-2",
               "damage": "3",
@@ -3990,7 +4013,7 @@
               },
               "range": "Melee",
               "attacks": "2",
-              "skill": "4+",
+              "skill": "3+",
               "strength": "9",
               "ap": "-2",
               "damage": "3",
@@ -4116,7 +4139,7 @@
               "name": {
                 "en": "Heavy venom cannon"
               },
-              "cost": "0"
+              "cost": "5"
             },
             {
               "name": {
@@ -4446,7 +4469,7 @@
               "range": "36\"",
               "attacks": "D6+3",
               "skill": "3+",
-              "strength": "9",
+              "strength": "10",
               "ap": "-3",
               "damage": "3",
               "keywords": ["Heavy", "Blast"]
@@ -4527,7 +4550,7 @@
       },
       "points": [
         {
-          "cost": "135",
+          "cost": "145",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -4806,7 +4829,14 @@
           "zh": "入侵先锋"
         },
         {
-          "en": "Genestealers"
+          "en": "Genestealers",
+          "de": "Symbionten",
+          "es": "Genestealers",
+          "fr": "Genestealers",
+          "it": "Genoraptor",
+          "ja": "ジーンスティーラー",
+          "ko": "진스틸러",
+          "zh": "基因窃取者"
         }
       ],
       "modelKeywords": [],
@@ -4834,7 +4864,7 @@
               "range": "Melee",
               "attacks": "4",
               "skill": "2+",
-              "strength": "4",
+              "strength": "6",
               "ap": "-2",
               "damage": "1",
               "keywords": []
@@ -4892,14 +4922,14 @@
       },
       "points": [
         {
-          "cost": "140",
+          "cost": "150",
           "models": "10",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "75",
+          "cost": "80",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -5009,15 +5039,15 @@
           "profiles": [
             {
               "name": {
-                "en": "Twin stranglethorn cannon"
+                "en": "Stranglethorn cannon"
               },
               "range": "36\"",
-              "attacks": "D6+1",
-              "skill": "2+",
-              "strength": "7",
-              "ap": "-1",
+              "attacks": "4",
+              "skill": "4+",
+              "strength": "8",
+              "ap": "-2",
               "damage": "2",
-              "keywords": ["Twin-linked", "Blast"]
+              "keywords": ["Twin-linked", "BLAST 2"]
             }
           ]
         },
@@ -5041,15 +5071,15 @@
           "profiles": [
             {
               "name": {
-                "en": "Twin heavy venom cannon"
+                "en": "Heavy venom cannon"
               },
               "range": "36\"",
-              "attacks": "D3",
-              "skill": "3+",
-              "strength": "9",
-              "ap": "-2",
-              "damage": "3",
-              "keywords": ["Twin-linked", "Blast"]
+              "attacks": "2",
+              "skill": "4+",
+              "strength": "12",
+              "ap": "-3",
+              "damage": "D3+3",
+              "keywords": ["Twin-linked"]
             }
           ]
         }
@@ -5116,7 +5146,7 @@
       },
       "wargear": [
         {
-          "en": "This model’s twin stranglethorn cannon can be replaced with 1 twin heavy venom cannon."
+          "en": "This model’s stranglethorn cannon can be replaced with 1 heavy venom cannon."
         }
       ],
       "fluff": {
@@ -5127,7 +5157,7 @@
       },
       "points": [
         {
-          "cost": "185",
+          "cost": "175",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -5148,7 +5178,7 @@
             },
             {
               "name": {
-                "en": "Twin stranglethorn cannon"
+                "en": "Stranglethorn cannon"
               },
               "cost": "0"
             },
@@ -5162,12 +5192,12 @@
         },
         {
           "instruction": {
-            "en": "This model’s twin stranglethorn cannon can be replaced with 1 twin heavy venom cannon."
+            "en": "This model’s stranglethorn cannon can be replaced with 1 heavy venom cannon."
           },
           "options": [
             {
               "name": {
-                "en": "Twin heavy venom cannon"
+                "en": "Heavy venom cannon"
               },
               "cost": "0"
             }
@@ -6402,12 +6432,12 @@
                 "en": "Stranglethorn cannon"
               },
               "range": "36\"",
-              "attacks": "D6+1",
+              "attacks": "4",
               "skill": "2+",
-              "strength": "7",
-              "ap": "-1",
+              "strength": "8",
+              "ap": "-2",
               "damage": "2",
-              "keywords": ["Blast"]
+              "keywords": ["BLAST 2"]
             }
           ]
         },
@@ -6418,12 +6448,12 @@
                 "en": "Heavy venom cannon"
               },
               "range": "36\"",
-              "attacks": "D3",
+              "attacks": "2",
               "skill": "2+",
-              "strength": "9",
-              "ap": "-2",
-              "damage": "3",
-              "keywords": ["Blast"]
+              "strength": "12",
+              "ap": "-3",
+              "damage": "D3+3",
+              "keywords": []
             }
           ]
         }
@@ -6473,6 +6503,11 @@
             "name": {
               "en": "Synapse"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -6490,10 +6525,10 @@
         "other": [
           {
             "name": {
-              "en": "Will of the Hive Mind"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {
@@ -6571,7 +6606,7 @@
               "name": {
                 "en": "Heavy venom cannon"
               },
-              "cost": "0"
+              "cost": "10"
             },
             {
               "name": {
@@ -6596,7 +6631,7 @@
               "name": {
                 "en": "Heavy venom cannon"
               },
-              "cost": "0"
+              "cost": "10"
             },
             {
               "name": {
@@ -8273,6 +8308,11 @@
             "name": {
               "en": "Shadow in the Warp"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -8618,7 +8658,7 @@
         }
       ],
       "additionalCost": {
-        "cost": "20",
+        "cost": "40",
         "afterSelections": 1
       }
     },
@@ -8872,7 +8912,7 @@
         }
       ],
       "additionalCost": {
-        "cost": "20",
+        "cost": "30",
         "afterSelections": 1
       }
     },
@@ -8953,10 +8993,10 @@
               },
               "range": "Melee",
               "attacks": "12",
-              "skill": "3+",
+              "skill": "2+",
               "strength": "6",
               "ap": "-1",
-              "damage": "1",
+              "damage": "2",
               "keywords": []
             },
             {
@@ -8965,7 +9005,7 @@
               },
               "range": "Melee",
               "attacks": "6",
-              "skill": "3+",
+              "skill": "2+",
               "strength": "14",
               "ap": "-3",
               "damage": "D6+1",
@@ -9034,7 +9074,7 @@
       },
       "points": [
         {
-          "cost": "130",
+          "cost": "140",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9144,7 +9184,14 @@
           "zh": "突触"
         },
         {
-          "en": "Parasite of Mortrex"
+          "en": "Parasite of Mortrex",
+          "de": "Parasit von Mortrex",
+          "es": "Parásito de Mortrex",
+          "fr": "Parasite de Mortrex",
+          "it": "Parassita di Mortrex",
+          "ja": "モルトレックス寄生体",
+          "ko": "모트렉스의 기생수",
+          "zh": "摩崔克斯寄生虫"
         }
       ],
       "modelKeywords": [],
@@ -10960,6 +11007,11 @@
             "name": {
               "en": "Synapse"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -11407,6 +11459,11 @@
             "name": {
               "en": "Synapse"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -11424,19 +11481,19 @@
         "other": [
           {
             "name": {
-              "en": "Hive Commander"
-            },
-            "description": {
-              "en": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
-            }
-          },
-          {
-            "name": {
               "en": "Malign Presence"
             },
             "isAura": true,
             "description": {
               "en": "Once per turn, when your opponent targets a unit from their army within 12” of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP."
+            }
+          },
+          {
+            "name": {
+              "en": "Tactical Leader (Once per battle round, per army)"
+            },
+            "description": {
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {
@@ -13146,7 +13203,14 @@
           "zh": "大吞噬者"
         },
         {
-          "en": "Tyrant Guard"
+          "en": "Tyrant Guard",
+          "de": "Tyrantenwache",
+          "es": "Guardia Tiránido",
+          "fr": "Gardes Tyranides",
+          "it": "Guardia del Tiranno",
+          "ja": "タイラントガード",
+          "ko": "타이런트 가드",
+          "zh": "暴君护卫"
         }
       ],
       "modelKeywords": [],
@@ -13401,7 +13465,7 @@
             },
             "isAura": true,
             "description": {
-              "en": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**."
+              "en": "While a friendly <k>TYRANIDS</k> unit is within 6\" of this unit, that unit is <b>shrouded</b>:<ul><li>While a unit is <b>shrouded</b>, when an enemy unit is <b>selected to shoot</b>, friendly <b>shrouded</b> units more than 12\" from that enemy unit have <b>Stealth</b> until that unit has shot.</li></ul>"
             }
           }
         ]
@@ -13427,14 +13491,14 @@
       },
       "points": [
         {
-          "cost": "110",
+          "cost": "140",
           "models": "6",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "55",
+          "cost": "85",
           "models": "3",
           "keyword": null,
           "faction": null,
@@ -13731,12 +13795,12 @@
                 "en": "Stranglethorn cannon"
               },
               "range": "36\"",
-              "attacks": "D6+1",
+              "attacks": "4",
               "skill": "2+",
-              "strength": "7",
-              "ap": "-1",
+              "strength": "8",
+              "ap": "-2",
               "damage": "2",
-              "keywords": ["Blast"]
+              "keywords": ["BLAST 2"]
             }
           ]
         },
@@ -13747,12 +13811,12 @@
                 "en": "Heavy venom cannon"
               },
               "range": "36\"",
-              "attacks": "D3",
+              "attacks": "2",
               "skill": "2+",
-              "strength": "9",
-              "ap": "-2",
-              "damage": "3",
-              "keywords": ["Blast"]
+              "strength": "12",
+              "ap": "-3",
+              "damage": "D3+3",
+              "keywords": []
             }
           ]
         }
@@ -13818,6 +13882,11 @@
             "name": {
               "en": "Synapse"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -13835,10 +13904,10 @@
         "other": [
           {
             "name": {
-              "en": "Will of the Hive Mind"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {

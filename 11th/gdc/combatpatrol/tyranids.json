@@ -6,14 +6,51 @@
     "banner": "#411f41",
     "header": "#381a3a"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:12.017Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:23.861Z",
   "parent_id": null,
   "parent_name": null,
   "isCombatPatrol": true,
   "rules": {
     "army": [],
     "detachment": [
+      {
+        "detachment": "Assault Brood",
+        "detachment_id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+        "faction": "Tyranids",
+        "rules": [
+          {
+            "name": {
+              "en": "Chameleonic Biomorphs",
+              "de": "Spektralbiomorphe",
+              "es": "Biomorfos camaleónicos",
+              "fr": "Biomorphes Caméléons",
+              "it": "Biomorfi Camaleontici",
+              "ja": "外皮変色バイオモーフ",
+              "ko": "카멜레온형 생체기관",
+              "zh": "变色生物体"
+            },
+            "rules": [
+              {
+                "order": 1,
+                "type": "text",
+                "text": {
+                  "en": "<ul><li>Friendly <k>Assault Brood</k> units have <b>Stealth</b>.</li><li>Melee attacks that target friendly <k>Assault Brood Parasite of Mortrex</k> units have -1 to <b>hit rolls</b>.</li></ul>",
+                  "de": "<ul><li>Befreundete <k>Sturmrotte</k>-Einheiten haben <k>Tarnung</k>.</li><li>Nahkampfattacken gegen befreundete <k>Sturmrotte</k>-<k>Parasit</k>-<k>von</k>-<k>Mortrex</k>-Einheiten haben -1 auf <b>Trefferwürfe</b>.</li></ul>",
+                  "es": "<ul><li>Las unidades <k>Progenie de asalto</k> amigas tienen <b>Sigilo</b>.</li><li>Los ataques de combate que tomen como blanco unidades <k>Parásito de Mortrex Progenie de Asalto</k> amigas tienen -1 a las <b>tiradas para impactar</b>.</li></ul>",
+                  "fr": "<ul><li>Les unités de <k>Couvain Embusqué</k> amies ont <b>Discrétion</b>.</li><li>Les attaques de mêlée qui ciblent les unités de <k>Parasite de Mortrex</k> de<k>Couvain Embusqué</k> amies ont -1 aux <b>jets de touche</b>.</li></ul>",
+                  "it": "<ul><li>Le unità della <k>Nidiata Agguatatrice</k> amiche hanno <b>Furtività</b>.</li><li>Gli attacchi da mischia che hanno come bersaglio le unità di <k>Parassita di Mortrex</k> della <k>Nidiata Agguatatrice</k> amiche hanno -1 ai <b>tiri per colpire</b>.</li></ul>",
+                  "ja": "<ul><li>味方<k>奇襲個体群</k>・ユニットは<k>『隠密能力』</k>を持つ。</li><li>味方<k>奇襲個体群・モルトレックス寄生体</k>・ユニットを対象とする白兵攻撃は<b>ヒットロール</b>に-1の修正を受ける。</li></ul>",
+                  "ko": "<ul><li>아군<k>기습 무리</k> 유닛에 <b>스텔스</b>를 부여합니다.</li><li> 아군 <k>기습 무리 모트렉스의 기생수</k> 유닛을 대상으로 지정한 백병전 공격에 <b>명중 굴림</b> -1을 적용합니다.</li></ul>",
+                  "zh": "<ul><li>己方<k>伏击虫巢</k>单位拥有<b>隐匿</b>。</li><li>对己方<k>伏击虫巢摩崔克斯寄生虫</k>单位进行的近战攻击的<b>命中掷骰</b> -1 。</li></ul>"
+                }
+              }
+            ],
+            "source": "40k-11e",
+            "cardType": "detachmentRule"
+          }
+        ]
+      },
       {
         "detachment": "The Vardenghast Swarm",
         "detachment_id": "f8ac8c58-dd54-4a01-93a2-afee8fd1b55a",
@@ -54,6 +91,22 @@
     ]
   },
   "detachments": [
+    {
+      "id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+      "name": {
+        "en": "Assault Brood",
+        "de": "Sturmrotte",
+        "es": "Progenie de Asalto",
+        "fr": "Couvain d’Assaut",
+        "it": "Nidiata d'Assalto",
+        "ja": "奇襲個体群",
+        "ko": "강습 무리",
+        "zh": "突击虫巢"
+      },
+      "faction": "Tyranids",
+      "detachmentPoints": 1,
+      "uniqueTags": []
+    },
     {
       "id": "f8ac8c58-dd54-4a01-93a2-afee8fd1b55a",
       "name": {
@@ -100,6 +153,192 @@
     }
   ],
   "stratagems": [
+    {
+      "id": "0d081a9b-1ff3-5663-aca2-56166b7932aa",
+      "name": {
+        "en": "Shadow Stalkers",
+        "de": "Schattenpirscher",
+        "es": "Acechantes en las sombras",
+        "fr": "Rôdeur des Ombres",
+        "it": "Predatori nell'Ombra",
+        "ja": "影這うもの",
+        "ko": "그림자 추적자",
+        "zh": "阴影潜行者"
+      },
+      "cost": 1,
+      "turn": "opponents",
+      "type": "",
+      "phase": ["fight"],
+      "target": {
+        "en": "One friendly <b>unengaged</b> <k>Assault Brood Genestealers/Assault Brood Parasite of Mortrex</k> unit.",
+        "de": "Eine befreundete <k>Sturmrotte</k>-<k>Symbionten</k>-/<k>Sturmrotte</k>-<k>Parasit</k>-<k>von</k>-<k>Mortrex</k>-Einheit, die <b>nicht im Nahkampf</b> ist",
+        "es": "Una unidad <k>Genestealers Progenie de Asalto/Parásito de Mortrex Progenie de Asalto</k> amiga <b>que no esté trabada</b>.",
+        "fr": "Une unité de <k>Genestealers/Parasite of Mortrex</k> de <k>Couvain Embusqué</k> amie <b>non engagée</b>.",
+        "it": "Un'unità di <k>Genoraptor</k> della <k>Nidiata Agguatatrice</k>/<k>Parassita di Mortrex</k> della <k>Nidiata Agguatatrice</k> amica <b>non ingaggiata</b>.",
+        "ja": "味方の<b>非接敵状態</b>である<k>奇襲個体群・ジーンスティーラー/奇襲個体群・モルトレックス寄生体</k>・ユニット1個。",
+        "ko": "<b>교전 상태가 아닌</b> 아군 <k>기습 무리 진스틸러/기습 무리 모트렉스의 기생수</k> 유닛 하나.",
+        "zh": "一个<b>不处于交战状态</b>的己方<k>伏击虫巢基因窃取者/伏击虫巢摩崔克斯寄生虫</k>单位。"
+      },
+      "when": {
+        "en": "End of your opponent’s Fight phase.",
+        "de": "Ende der Nahkampfphase deines Gegners",
+        "es": "Al final de la fase de combate del oponente.",
+        "fr": "À la fin de la phase de Combat adverse.",
+        "it": "Alla fine della fase di Combattimento dell’avversario.",
+        "ja": "敵軍側白兵フェイズ終了時。",
+        "ko": "상대의 백병전 페이즈 종료 시.",
+        "zh": "在您对手的近战阶段结束时。"
+      },
+      "effect": {
+        "en": "Place your unit in <b>strategic reserves</b>.",
+        "de": "Versetze deine Einheit in die <b>strategische Reserve</b>.",
+        "es": "Coloca tu unidad en la <b>reserva estratégica</b>.",
+        "fr": "Placez votre unité en <b>réserve stratégique</b>.",
+        "it": "Colloca la tua unità nelle <b>riserve strategiche</b>.",
+        "ja": "その自軍ユニットを<b>戦略的予備戦力</b>に配置する。",
+        "ko": "이 유닛을 <b>전략 예비대</b>에 넣습니다.",
+        "zh": "将该己方单位放入<b>战略预备队</b>。"
+      },
+      "fluff": {
+        "en": "Disappearing into the shadows, these bioforms seek new angles of attack by which to surprise and overwhelm their wary prey.",
+        "de": "Diese Bioformen verschwinden in den Schatten und suchen nach neuen Richtungen, aus denen sie angreifen können, um ihre wachsame Beute zu überraschen und zu überwältigen.",
+        "es": "Estas bioformas se ocultan en las sombras, desde donde busca nuevos ángulos de ataque con los que sorprender y abrumar a su exhausta presa.",
+        "fr": "Disparaissant dans les ombres, ces bioformes cherchent un nouvel angle d'attaque depuis lequel surprendre et submerger leur proie méfiante.",
+        "it": "Dopo essere svanite nelle ombre, queste bioforme cercano nuove direzioni da cui attaccare per sorprendere e soverchiare la preda.",
+        "ja": "影の中に姿を消したこれらの個体種は、警戒する獲物を奇襲し圧倒すべく、新たな攻撃経路を探る。",
+        "ko": "이 개체는 그림자 속으로 자취를 감춘 뒤, 경계하는 먹잇감의 허를 찌르고 압도할 수 있는 공격 각도를 찾아 움직인다.",
+        "zh": "这些生物消失在阴影中，寻找新的攻击机会，出其不意地袭击保持警惕的猎物。"
+      },
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "detachment": "Assault Brood",
+      "detachment_id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+      "detachment_faction": "Tyranids",
+      "source": "40k-11e"
+    },
+    {
+      "id": "84c1946b-e383-5d3d-8e2c-c16d73346910",
+      "name": {
+        "en": "Hardened Chitin",
+        "de": "Gehärtetes Chitin",
+        "es": "Quitina endurecida",
+        "fr": "Chitine Robuste",
+        "it": "Chitina Indurita",
+        "ja": "硬化キチン質外殻",
+        "ko": "경화 키틴",
+        "zh": "硬化几丁质"
+      },
+      "cost": 1,
+      "turn": "either",
+      "type": "",
+      "phase": ["fight"],
+      "target": {
+        "en": "That <k>Assault Brood</k> unit.",
+        "de": "Jene <k>Sturmrotte</k>-Einheit",
+        "es": "Esa unidad <k>Progenie de Asalto</k>.",
+        "fr": "Cette unité de <k>Couvain Embusqué</k>.",
+        "it": "Quell’unità della <k>Nidiata Agguatatrice</k>.",
+        "ja": "その<k>奇襲個体群</k>・ユニット。",
+        "ko": "그 <k>기습 무리</k> 유닛.",
+        "zh": "那个<k>伏击虫巢</k>单位。"
+      },
+      "when": {
+        "en": "The Fight phase, when an enemy unit targets a friendly <k>Assault Brood</k> unit.",
+        "de": "Nahkampfphase, wenn eine feindliche Einheit eine befreundete <k>Sturmrotte</k>-Einheit als Ziel wählt",
+        "es": "En la fase de combate, cuando una unidad enemiga toma como blanco una unidad <k>Progenie de Asalto</k> amiga.",
+        "fr": "À la phase de Combat, quand une unité ennemie cible une unité de <k>Couvain Embusqué</k> amie.",
+        "it": "Nella fase di Combattimento, quando un’unità nemica ha come bersaglio un’unità della <k>Nidiata Agguatatrice</k> amica.",
+        "ja": "白兵フェイズ中、敵ユニットが味方<k>奇襲個体群</k>・ユニットを攻撃対象にした時。",
+        "ko": "백병전 페이즈, 적 유닛이 아군 <k>기습 무리</k> 유닛을 대상으로 지정할 때.",
+        "zh": "在近战阶段中，当一个敌方单位对一个己方<k>伏击虫巢</k>单位进行攻击时。"
+      },
+      "effect": {
+        "en": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+        "de": "Attacken gegen deine Einheit haben -1 <b>DS</b>, bis jene feindliche Einheit attackiert hat.",
+        "es": "Los ataques que tomen como blanco tu unidad tienen -1 a <b>FP</b> hasta que esa unidad enemiga haya atacado.",
+        "fr": "Les attaques qui ciblent votre unité ont -1 en <b>PA</b> jusqu'à ce que cette unité ennemie ait attaqué.",
+        "it": "Gli attacchi che hanno come bersaglio la tua unità hanno -1 <b>VP</b> finché quell’unità nemica non ha attaccato.",
+        "ja": "その敵ユニットの攻撃が終わるまでの間、その自軍ユニットを対象とする攻撃は<b>【貫】</b>に-1の修正を受ける。",
+        "ko": "그 적 유닛이 공격 수행을 종료할 때까지, 이 유닛을 대상으로 지정하는 공격에 <b>관통</b> -1을 적용합니다.",
+        "zh": "在那个敌方单位完成攻击前，对该己方单位进行的攻击拥有 -1 <b>AP</b>。"
+      },
+      "fluff": {
+        "en": "These organisms have been adapted to resist heavy gunfire and chitin-crushing blows, weathering such attacks as they scramble towards their prey.",
+        "de": "Diese Organismen wurden angepasst, um schwerem Beschuss und Chitin zerschmetternden Hieben zu widerstehen, und unbeeindruckt von solchen Attacken krabbeln sie weiter auf ihre Beute zu.",
+        "es": "Estos organismos se han adaptado para resistir fuego pesado y golpes aplastantes, así que estos ataques no los detienen en su avance hacia la presa.",
+        "fr": "Ces organismes ont été adaptés pour résister aux tirs nourris et aux coup capables de briser la chitine ; ils peuvent résister à ces attaques tout en progressant vers leur proie.",
+        "it": "Adattati per resistere al fuoco pesante e agli urti più violenti, questi organismi avanzano verso la preda incassando colpi che frantumerebbero la chitina di altri esemplari.",
+        "ja": "これらの個体は、猛烈な銃撃やキチン質を粉砕するほどの打撃にも耐えられるよう適応しており、そうした攻撃をものともせず獲物めがけて突き進む。",
+        "ko": "이 개체는 거센 총격과 키틴질 갑각마저 으스러뜨리는 강력한 타격을 견딜 수 있도록 적응했으며, 그러한 공격을 버텨 내며 먹잇감을 향해 맹렬히 기어간다.",
+        "zh": "这些生物已经适应了猛烈的炮火和粉碎性的打击，它们在向猎物奔去的过程中能够经受住各种攻击。"
+      },
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "detachment": "Assault Brood",
+      "detachment_id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+      "detachment_faction": "Tyranids",
+      "source": "40k-11e"
+    },
+    {
+      "id": "3ff27ab9-d3b9-5882-809d-6790e7b3abbe",
+      "name": {
+        "en": "Evasion Imperatives",
+        "de": "Ausweichen-Imperativ",
+        "es": "Imperativas de evasión",
+        "fr": "Esquive Impérative",
+        "it": "Imperativi di Elusione",
+        "ja": "回避指令",
+        "ko": "회피 지령",
+        "zh": "规避指令"
+      },
+      "cost": 1,
+      "turn": "opponents",
+      "type": "",
+      "phase": ["shooting"],
+      "target": {
+        "en": "One friendly <b>unengaged</b> <k>Assault Brood</k> unit hit by those ranged attacks.",
+        "de": "Eine befreundete <k>Sturmrotte</k>-Einheit, die von jenen Fernkampfattacken getroffen wurde und <b>nicht im Nahkampf</b> ist",
+        "es": "Una unidad <k>Progenie de Asalto</k> amiga que <b>no esté trabada</k> y en la que haya impactado alguno de esos ataques a distancia.",
+        "fr": "Une unité de <k>Couvain Embusqué</k> amie <b>non engagée</b> touchée par ces attaques de tir.",
+        "it": "Un’unità della <k>Nidiata Agguatatrice</k> amica <b>non ingaggiata</b> colpita da quegli attacchi da tiro.",
+        "ja": "それらの射撃攻撃がヒットした味方の<b>非接敵状態</b>である<k>奇襲個体群</k>・ユニット1個。",
+        "ko": "그 원거리 공격이 한 번 이상 명중했으며 <b>교전 상태가 아닌</b> 아군 <k>기습 무리</k> 유닛 하나.",
+        "zh": "一个被那些远程攻击命中的<b>不处于交战状态</b>的己方<k>伏击虫巢</k>单位。"
+      },
+      "when": {
+        "en": "Your opponent’s Shooting phase, when an enemy unit has shot.",
+        "de": "Fernkampfphase deines Gegners, wenn eine feindliche Einheit geschossen hat",
+        "es": "En la fase de disparo del oponente, cuando una unidad enemiga haya disparado.",
+        "fr": "À la phase de Tir adverse, une fois qu’une unité ennemie a tiré.",
+        "it": "Nella fase di Tiro dell’avversario, dopo che un’unità nemica ha tirato.",
+        "ja": "敵軍側射撃フェイズ中、敵ユニットが射撃を行なった時。",
+        "ko": "상대의 사격 페이즈, 적 유닛이 사격 수행을 종료했을 때.",
+        "zh": "在您对手的射击阶段中，在一个敌方单位完成射击后。"
+      },
+      "effect": {
+        "en": "Your unit can make a <b>normal move</b> of up to D3+1\".",
+        "de": "Deine Einheit kann eine <b>normale Bewegung</b> von bis zu W3+1\" ausführen.",
+        "es": "Tu unidad puede hacer un <b>movimiento normal</b> de hasta 1D3+3\".",
+        "fr": "Votre unité peut faire un <b>mouvement normal</b> de D3+1\" maximum.",
+        "it": "La tua unità può effettuare un <b>movimento normale</b> di massimo D3+1\".",
+        "ja": "自軍ユニットは、最大D3+1mvまでの<b>通常移動</b>を行える。",
+        "ko": "이 유닛이 최대 D3+1\"의 <b>일반 이동</b>을 수행할 수 있습니다.",
+        "zh": "您的单位可以进行一次最多 D3+1“ 的<b>常规移动</b>。"
+      },
+      "fluff": {
+        "en": "Reacting with eerie synchronicity to incoming fire, the swarm scurries for the shadows.",
+        "de": "Der Schwarm reagiert in unheimlicher Einheit auf eingehenden Beschuss und huscht in die Schatten.",
+        "es": "El enjambre reacciona con perturbadora sincronía al fuego enemigo y se retira correteando hacia las sombras.",
+        "fr": "L'essaim réagit aux tirs ennemis avec une synchronisation troublante et détale dans les ombres.",
+        "it": "Reagendo con inquietante sincronia al fuoco in arrivo, lo sciame ritorna fra le ombre.",
+        "ja": "敵の銃火に不気味なほど一糸乱れる反応を示し、群体は影へと駆け込む。",
+        "ko": "이 무리는 쏟아지는 사격에 기묘할 정도로 일사불란하게 반응하며 그림자 속으로 황급히 숨어든다.",
+        "zh": "面对袭来的炮火，虫群会以惊人的同步性做出反应，迅速躲进阴影中。"
+      },
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "detachment": "Assault Brood",
+      "detachment_id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+      "detachment_faction": "Tyranids",
+      "source": "40k-11e"
+    },
     {
       "id": "db4d16b5-f017-5ad6-82d8-57bf70213bde",
       "name": {
@@ -289,6 +528,72 @@
   ],
   "enhancements": [
     {
+      "id": "ce853a99-0512-5e5f-be8e-30cb5de0e0db",
+      "name": {
+        "en": "Cerebral Parasites",
+        "de": "Hirnparasiten",
+        "es": "Parásitos cerebrales",
+        "fr": "Parasites Cérébraux",
+        "it": "Parassiti Cerebrali",
+        "ja": "脳内寄生体",
+        "ko": "뇌 기생체",
+        "zh": "大脑寄生虫"
+      },
+      "cost": "10",
+      "keywords": ["Assault Brood", "Parasite of Mortrex"],
+      "excludes": [],
+      "equipableByNonCharacter": false,
+      "description": {
+        "en": "<k>Assault Brood Parasite of Mortrex</k> model only. This model has:<ul><li><b>Lone Operative 9\"</b>.</li><li>4+ <b>InSv</b>.</li></ul>",
+        "de": "Nur für <k>Sturmrotte</k>-<k>Parasit</k>-<k>von</k>-<k>Mortrex</k>-Modell. Dieses Modell hat:<ul><li><b>Einsamer Wolf 9\"</b>.</li><li>4+ <b>RE</b>.</li></ul>",
+        "es": "Solo miniatura <k>Parásito de Mortrex Progenie de Asalto</k>. Esta miniatura tiene:<ul><li><b>Agente solitario 9\"</b>.</li><li>4+ a <b>S Inv</b>.</li></ul>",
+        "fr": "Figurine de <k>Parasite de Mortrex</k> de <k>Couvain Embusqué</k> seulement. Cette figurine a :<ul><li><b>Agent Solitaire 9\"</b>.</li><li>Une <b>SvIn</b> de 4+.</li></ul>",
+        "it": "Solo modelli di <k>Parassita di Mortrex</k> della <k>Nidiata Agguatatrice</k>. Questo modello ha:<ul><li><b>Agente Solitario 9\"</b>.</li><li><b>SI</b> 4+.</li></ul>",
+        "ja": "<k>奇襲個体群・モルトレックス寄生体</k>・ユニットのみ。この兵は以下を持つ：<ul><b>『単独工作員9mv』</b><li><b>【特防】</b>4+。</li></ul></li></ul>",
+        "ko": "<k>기습 무리 모트렉스의 기생수</k> 모델 전용. 이 모델에 다음을 부여합니다.<ul><li><b>단독 요원 9\"</b></li><li> 4+ <b>절대 방호</b></li></ul>",
+        "zh": "仅限<k>伏击虫巢摩崔克斯寄生虫</k>模型。该模型拥有：<ul><li><b>独行特工 9\"</b>。</li><li>4+ <b>无敌豁免</b>。</li></ul>"
+      },
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "detachment": "Assault Brood",
+      "detachment_id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+      "detachment_faction": "Tyranids",
+      "source": "40k-11e",
+      "cardType": "enhancement"
+    },
+    {
+      "id": "3bc46e58-ef10-56c6-ae77-39f7643c9967",
+      "name": {
+        "en": "Hive Champions (Upgrade)",
+        "de": "Schwarmkämpen (Aufwertung)",
+        "es": "Campeones de la Colmena (Talento)",
+        "fr": "Champions de la Ruche (Amélioration)",
+        "it": "Campioni dell'Alveare (Miglioria)",
+        "ja": "群巣の筆頭個体（アップグレード）",
+        "ko": "군체의 대행자(업그레이드)",
+        "zh": "虫巢勇士（升级）"
+      },
+      "cost": "10",
+      "keywords": ["Assault Brood", "Tyrant Guard"],
+      "excludes": [],
+      "equipableByNonCharacter": true,
+      "description": {
+        "en": "<k>Assault Brood Tyrant Guard</k> unit only. This unit has:<ul><li>+2\" <b>M</b>.</li><li>+2 <b>OC</b>.</li></ul>",
+        "de": "Nur für <k>Sturmrotte</k>-<k>Tyrantenwache</k>-Einheit. Diese Einheit hat:<ul><li>+2\" <b>B</b>.</li><li>+2 <b>MK</b>.</li></ul>",
+        "es": "Solo unidad <k>Guardia Tiránido Progenie de Asalto</k>. Esta unidad tiene:<ul><li>+2\" a <b>M</b>.</li><li>+2 a <b>CO</b>.</li></ul>",
+        "fr": "Unité de <k>Gardes Tyranides</k> de <k>Couvain Embusqué</k> seulement. Cette unité a :<ul><li>+2\" en <b>M</b>.</li><li>+2 en <b>CO</b>.</li></ul>",
+        "it": "Solo unità di <k>Guardia del Tiranno</k> della <k>Nidiata Agguatatrice</k>. Questa unità ha:<ul><li>+2\" <b>M</b>.</li><li>+2 <b>CO</b>.</li></ul>",
+        "ja": "<k>奇襲個体群・タイラントガード</k>・ユニットのみ。このユニットは以下を持つ：<ul><b>【移】</b><li>+2mv。</li><li><b>【確】</b>+2。</li></ul>",
+        "ko": "<k>기습 무리 타이런트 가드</k> 유닛 전용. 이 유닛에 다음을 부여합니다.<ul><li><b>이동</b> +2\"</li><li><b>장악</b> +2</li></ul>",
+        "zh": "仅限<k>伏击虫巢暴君护卫</k>单位。该单位拥有：<ul><li>+2\" <b>M</b>。</li><li>+2 <b>OC</b>。</li></ul>"
+      },
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "detachment": "Assault Brood",
+      "detachment_id": "2faffec0-2a34-4998-823c-61e1944de8a9",
+      "detachment_faction": "Tyranids",
+      "source": "40k-11e",
+      "cardType": "enhancement"
+    },
+    {
       "id": "f07af4d1-6bfb-54c8-bd93-85bfa5f7248c",
       "name": {
         "en": "Adapted Organism",
@@ -356,6 +661,1427 @@
     }
   ],
   "datasheets": [
+    {
+      "id": "269d6669-ef7b-5db0-a954-4c619e8cabce",
+      "source": "40k-11e",
+      "name": {
+        "en": "Assault Brood Biovore",
+        "de": "Sturmrotte-Biovore",
+        "es": "Biovoro Progenie de Asalto",
+        "fr": "Biovore de Couvain d'Assaut",
+        "it": "Biovora della Nidiata d'Assalto",
+        "ja": "奇襲個体群・バイオヴォア",
+        "ko": "강습 무리 바이오보어",
+        "zh": "突击虫巢吐菌虫"
+      },
+      "factions": ["Tyranids"],
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "keywords": [
+        {
+          "en": "Assault Brood",
+          "de": "Sturmrotte",
+          "es": "Progenie de asalto",
+          "fr": "Couvain Embusqué",
+          "it": "Nidiata Agguatatrice",
+          "ja": "奇襲個体群",
+          "ko": "기습 무리",
+          "zh": "伏击虫巢"
+        },
+        {
+          "en": "Biovores",
+          "de": "Biovoren",
+          "es": "Biovoros",
+          "fr": "Biovores",
+          "it": "Biovore",
+          "ja": "バイオヴォア",
+          "ko": "바이오보어",
+          "zh": "吐菌虫"
+        },
+        {
+          "en": "Great Devourer",
+          "de": "Großer Verschlinger",
+          "es": "Gran Devorador",
+          "fr": "Grand Dévoreur",
+          "it": "Grande Divoratrice",
+          "ja": "グレイト・ディヴァウアー",
+          "ko": "압도적인 탐식자",
+          "zh": "大吞噬者"
+        },
+        {
+          "en": "Infantry",
+          "de": "Infanterie",
+          "es": "Infantería",
+          "fr": "Infanterie",
+          "it": "Fanteria",
+          "ja": "インファントリー",
+          "ko": "보병",
+          "zh": "步兵"
+        }
+      ],
+      "modelKeywords": [],
+      "stats": [
+        {
+          "name": {
+            "en": "Assault Brood Biovore",
+            "de": "Sturmrotte-Biovore",
+            "es": "Biovoro Progenie de Asalto",
+            "fr": "Biovore de Couvain d'Assaut",
+            "it": "Biovora della Nidiata d'Assalto",
+            "ja": "奇襲個体群・バイオヴォア",
+            "ko": "강습 무리 바이오보어",
+            "zh": "突击虫巢吐菌虫"
+          },
+          "m": "5\"",
+          "t": "6",
+          "sv": "3+",
+          "w": "5",
+          "ld": "8+",
+          "oc": "1"
+        }
+      ],
+      "rangedWeapons": [
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Spore Mine Launcher",
+                "de": "Sporenminenwerfer",
+                "es": "Lanzador de minas espora",
+                "fr": "Lanceur de Spores Mines",
+                "it": "Lancia mine spora",
+                "ja": "スポアマイン・ランチャー",
+                "ko": "포자 지뢰 발사기",
+                "zh": "孢子雷发射器"
+              },
+              "range": "48\"",
+              "attacks": "D3",
+              "skill": "4+",
+              "strength": "6",
+              "ap": "-1",
+              "damage": "2",
+              "keywords": [
+                "INDIRECT FIRE",
+                "HEAVY",
+                "DEVASTATING WOUNDS",
+                "BLAST 1"
+              ]
+            }
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Chitin-barbed Limbs",
+                "de": "Chitindornenglieder",
+                "es": "Extremidades de púas quitinosas",
+                "fr": "Membres Chitineux Acérés",
+                "it": "Arti con uncini di chitina",
+                "ja": "甲殻棘肢",
+                "ko": "키틴질 가시 사지",
+                "zh": "几丁质肢体"
+              },
+              "range": "Melee",
+              "attacks": "2",
+              "skill": "4+",
+              "strength": "5",
+              "ap": "0",
+              "damage": "1",
+              "keywords": []
+            }
+          ]
+        }
+      ],
+      "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Synapse",
+              "de": "Synapse",
+              "es": "Sinapsis",
+              "fr": "Synapse",
+              "it": "Sinapsi",
+              "ja": "シナプス",
+              "ko": "시냅스",
+              "zh": "突触"
+            }
+          }
+        ],
+        "core": [
+          {
+            "name": {
+              "en": "Deadly Demise 1",
+              "de": "Gefährliches Ende 1",
+              "es": "Final violento 1",
+              "fr": "Destruction Néfaste 1",
+              "it": "Dipartita Micidiale 1",
+              "ja": "恐るべき最期1",
+              "ko": "치명적 최후 1",
+              "zh": "致命破灭 1"
+            }
+          }
+        ],
+        "other": [
+          {
+            "name": {
+              "en": "Spore Residue",
+              "de": "Sporenrückstände",
+              "es": "Residuo de esporas",
+              "fr": "Résidus de Spores",
+              "it": "Residui di Spore",
+              "ja": "胞子残滓",
+              "ko": "포자 잔여물",
+              "zh": "孢子残留"
+            },
+            "description": {
+              "en": "In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is <b>impeded</b> until the start of your next Shooting phase:<ul><li>While a unit is <b>impeded</b>, it has:<ul><li>-1\" <b>M</b>.</li><li>-1 <b>Ld</b>.</li></ul></li></ul>",
+              "de": "Wenn diese Einheit in deiner Fernkampfphase geschossen hat, kannst du eine feindliche Einheit wählen, die von mindestens einer jener Fernkampfattacken getroffen wurde. Jene feindliche Einheit bis zu Beginn deines nächsten Zugs <b>gestört</b>:<ul><li>Solange eine Einheit <b>gestört</b> ist, hat sie:<ul><li>-1\" <b>B</b>.</li><li>-1 <b>MW</b>.</li></ul></li></ul>",
+              "es": "En tu fase de disparo, cuando esta unidad haya disparado, puedes elegir 1 unidad enemiga en la que haya impactado alguno de esos ataques. Si lo haces, esa unidad enemiga queda <b>impedida</b> hasta el inicio de tu siguiente fase de disparo:<ul><li>Mientras una unidad está <b>impedida</b>, tiene:<ul><li>-1\" a <b>M</b>.</li><li>-1 a <b>L</b>.</li></ul></li></ul>",
+              "fr": "À votre phase de Tir, une fois que cette unité a tiré, vous pouvez choisir une unité ennemie touchée par ces attaques de tir. L'unité choisie est <b>entravée</b> jusqu'au début de votre prochaine phase de Tir :<ul><li>Tant qu'une unité est <b>entravée</b>, elle a :<ul><li>-1\" en <b>M</b>.</li><li>-1 en <b>Cd</b>.</li></ul></li></ul>",
+              "it": "Nella tua fase di Tiro, dopo che questa unità ha tirato, puoi scegliere un'unità nemica colpita da quegli attacchi. Fino all'inizio della tua prossima fase di Tiro, quell'unità nemica è <b>impedita</b>:<ul><li>Fintanto che un'unità è <b>impedita</b>, ha:<ul><li>-1\" <b>M</b>.</li><li>-1 <b>D</b>.</li></ul></li></ul>",
+              "ja": "自軍の射撃フェイズ中、このユニットが射撃を行った時、自軍はそれらの攻撃がヒットした敵ユニットを1個選択できる。その敵ユニットは、次の自軍射撃フェイズ開始時まで<b>阻害状態</b>となる：<ul><li>ユニットが<b>阻害状態</b>である間、そのユニットは:<ul><li><b>【移】</b>に-1mvの修正を受ける。</li><li><b>【統】</b>に-1の修正を受ける。</li></ul></li></ul>",
+              "ko": "플레이어의 사격 페이즈에, 이 유닛이 사격 수행을 종료했을 때, 그 공격이 명중한 적 유닛 하나를 지정할 수 있습니다. 플레이어의 다음 사격 페이즈가 시작될 때까지, 그 적 유닛은 <b>발목을 잡힙니다</b>.<ul><li>유닛이 <b>발목을 잡힌</b> 동안, 그 유닛에 <ul><li><b>이동</b> -1\", </li><li><b>통솔</b> -1을 적용합니다.</li></ul></li></ul>",
+              "zh": "在您的射击阶段，当该单位进行射击后，您可以选择一个被那些攻击命中的敌方单位。在您的下一个射击阶段开始前，那个敌方单位<b>被阻碍</b>：<ul><li>当一个单位<b>被阻碍</b>时，那个单位拥有：<ul><li>-1\" <b>M</b>。</li><li>-1 <b>Ld</b>。</li></ul></li></ul>"
+            }
+          }
+        ]
+      },
+      "composition": [
+        {
+          "en": "• 1 Biovore model",
+          "de": "• 1 Biovoren-Modell",
+          "es": "• 1 miniatura Biovoro",
+          "fr": "• 1 figurine de Biovore",
+          "it": "• 1 modello di Biovora",
+          "ja": "• バイオヴォア・兵：1体",
+          "ko": "• 바이오보어 모델 1개",
+          "zh": "• 1 吐菌虫模型"
+        }
+      ],
+      "loadout": {
+        "en": "This model is equipped with: 1 Chitin-barbed Limbs; 1 Spore Mine Launcher.",
+        "de": "Dieses Modell ist ausgerüstet mit: 1 Chitindornengliedern; 1 Sporenminenwerfer.",
+        "fr": "Cette figurine est équipée de : 1 Membres Chitineux Acérés ; 1 Lanceur de Spores Mines.",
+        "it": "Questo modello è equipaggiato con: 1 arti con uncini di chitina; 1 lancia mine spora.",
+        "ja": "この兵は以下のウォーギアを装備している：甲殻棘肢1個、スポアマイン・ランチャー1個。",
+        "ko": "이 모델이 보유한 장비: 1 키틴질 가시 사지, 1 포자 지뢰 발사기",
+        "zh": "该模型装备有：1 几丁质肢体；1 孢子雷发射器。"
+      },
+      "wargear": [
+        {
+          "en": "None"
+        }
+      ],
+      "baseSize": {
+        "en": "80mm",
+        "de": "80mm",
+        "es": "80mm",
+        "fr": "80mm",
+        "it": "80mm",
+        "ja": "80mm",
+        "ko": "80mm",
+        "zh": "80mm"
+      },
+      "points": [
+        {
+          "cost": "0",
+          "models": "1",
+          "keyword": null,
+          "faction": null,
+          "detachment": null
+        }
+      ],
+      "wargearOptions": [
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Chitin-barbed Limbs",
+                "de": "Chitindornenglieder",
+                "es": "Extremidades de púas quitinosas",
+                "fr": "Membres Chitineux Acérés",
+                "it": "Arti con uncini di chitina",
+                "ja": "甲殻棘肢",
+                "ko": "키틴질 가시 사지",
+                "zh": "几丁质肢体"
+              },
+              "cost": "0"
+            },
+            {
+              "name": {
+                "en": "Spore Mine Launcher",
+                "de": "Sporenminenwerfer",
+                "es": "Lanzador de minas espora",
+                "fr": "Lanceur de Spores Mines",
+                "it": "Lancia mine spora",
+                "ja": "スポアマイン・ランチャー",
+                "ko": "포자 지뢰 발사기",
+                "zh": "孢子雷发射器"
+              },
+              "cost": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52060881-c7a0-5473-ae56-8b254cd5c946",
+      "source": "40k-11e",
+      "name": {
+        "en": "Assault Brood Genestealers",
+        "de": "Sturmrotte-Symbionten",
+        "es": "Genestealer Progenie de Asalto",
+        "fr": "Genestealers de Couvain d'Assaut",
+        "it": "Genoraptor della Nidiata d'Assalto",
+        "ja": "奇襲個体群・ジーンスティーラー",
+        "ko": "강습 무리 진스틸러",
+        "zh": "突击虫巢基因窃取者"
+      },
+      "factions": ["Tyranids"],
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "keywords": [
+        {
+          "en": "Assault Brood",
+          "de": "Sturmrotte",
+          "es": "Progenie de asalto",
+          "fr": "Couvain Embusqué",
+          "it": "Nidiata Agguatatrice",
+          "ja": "奇襲個体群",
+          "ko": "기습 무리",
+          "zh": "伏击虫巢"
+        },
+        {
+          "en": "Genestealers",
+          "de": "Symbionten",
+          "es": "Genestealers",
+          "fr": "Genestealers",
+          "it": "Genoraptor",
+          "ja": "ジーンスティーラー",
+          "ko": "진스틸러",
+          "zh": "基因窃取者"
+        },
+        {
+          "en": "Great Devourer",
+          "de": "Großer Verschlinger",
+          "es": "Gran Devorador",
+          "fr": "Grand Dévoreur",
+          "it": "Grande Divoratrice",
+          "ja": "グレイト・ディヴァウアー",
+          "ko": "압도적인 탐식자",
+          "zh": "大吞噬者"
+        },
+        {
+          "en": "Infantry",
+          "de": "Infanterie",
+          "es": "Infantería",
+          "fr": "Infanterie",
+          "it": "Fanteria",
+          "ja": "インファントリー",
+          "ko": "보병",
+          "zh": "步兵"
+        },
+        {
+          "en": "Vanguard Invader",
+          "de": "Vorhutkreatur",
+          "es": "Invasor de Vanguardia",
+          "fr": "Envahisseur d'Avant-garde",
+          "it": "Invasore d’Avanguardia",
+          "ja": "ヴァンガード・インヴェイダー",
+          "ko": "선봉 침략자",
+          "zh": "入侵先锋"
+        }
+      ],
+      "modelKeywords": [],
+      "stats": [
+        {
+          "name": {
+            "en": "Assault Brood Genestealers",
+            "de": "Sturmrotte-Symbionten",
+            "es": "Genestealer Progenie de Asalto",
+            "fr": "Genestealers de Couvain d'Assaut",
+            "it": "Genoraptor della Nidiata d'Assalto",
+            "ja": "奇襲個体群・ジーンスティーラー",
+            "ko": "강습 무리 진스틸러",
+            "zh": "突击虫巢基因窃取者"
+          },
+          "m": "8\"",
+          "t": "4",
+          "sv": "5+",
+          "w": "2",
+          "ld": "7+",
+          "oc": "1"
+        }
+      ],
+      "rangedWeapons": [],
+      "meleeWeapons": [
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Genestealer Claws and Talons",
+                "de": "Symbionten-Krallen und -Klauen",
+                "es": "Garras y espolones de Genestealer",
+                "fr": "Serres et Griffes de Genestealer",
+                "it": "Artigli e grinfie del Genoraptor",
+                "ja": "ジーンスティーラーの爪牙",
+                "ko": "진스틸러 갈퀴발톱",
+                "zh": "基因窃取者利爪"
+              },
+              "range": "Melee",
+              "attacks": "4",
+              "skill": "2+",
+              "strength": "4",
+              "ap": "-2",
+              "damage": "1",
+              "keywords": []
+            }
+          ]
+        }
+      ],
+      "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Synapse",
+              "de": "Synapse",
+              "es": "Sinapsis",
+              "fr": "Synapse",
+              "it": "Sinapsi",
+              "ja": "シナプス",
+              "ko": "시냅스",
+              "zh": "突触"
+            }
+          }
+        ],
+        "core": [
+          {
+            "name": {
+              "en": "Scouts 8\"",
+              "de": "Kundschafter 8\"",
+              "es": "Avanzadilla 8\"",
+              "fr": "Éclaireurs 8\"",
+              "it": "Esploratori 8\"",
+              "ja": "斥候8mv",
+              "ko": "정찰 8\"",
+              "zh": "斥候 8\""
+            }
+          }
+        ],
+        "other": [
+          {
+            "name": {
+              "en": "Vanguard Predator",
+              "de": "Vorhuträuber",
+              "es": "Depredador de vanguardia",
+              "fr": "Prédateur d'Avant-garde",
+              "it": "Predatore d'Avanguardia",
+              "ja": "先遣捕食体",
+              "ko": "선두 포식자",
+              "zh": "先锋捕食者"
+            },
+            "description": {
+              "en": "When this unit is <b>selected to fight</b>, its melee attacks:<ul><li>Can re-roll <b>hit rolls</b> of 1.</li><li>That target a unit within range of an <b>objective</b> can re-roll <b>wound rolls</b> of 1.</li></ul>",
+              "de": "Wenn diese Einheit <b>zum Kämpfen gewählt</b> wird, gilt für ihre Nahkampfattacken:<ul><li><b>Trefferwürfe</b> von 1 können wiederholt werden.</li><li>Wenn sie eine Einheit in Reichweite eines <b>Missionsziels</b> zum Ziel haben, können <b>Verwundungswürfe</b> von 1 wiederholt werden.</li></ul>",
+              "es": "Cuando esta unidad <b>se elija para combatir</b>, en sus ataques de combate:<ul><li>Puedes repetir las <b>tiradas para impactar</b> de 1.</li><li>Puedes repetir las <b>tiradas para herir</b> de 1 de los ataques que tomen como blanco una unidad dentro del alcance de un <b>objetivo</b>.</li></ul>",
+              "fr": "Quand cette unité est <b>choisie pour combattre</b>, ses attaques de mêlée :<ul><li>Peuvent relancer les <b>jets de touche</b> de 1.</li><li>Qui ciblent une unité à portée d'un <b>objectif</b> peuvent relancer les <b>jets de blessure</b> de 1.</li></ul>",
+              "it": "Quando questa unità viene <b>scelta per combattere</b>, i suoi attacchi da mischia possono:<ul><li>Ripetere i <b>tiri per colpire</b> pari a 1.</li><li>Se hanno come bersaglio un'unità entro la gittata di un <b>obiettivo</b>, ripetere i <b>tiri per ferire</b> pari a 1.</li></ul>",
+              "ja": "このユニットが<b>白兵を宣言</b>した時、その白兵攻撃は：<ul><li><b>ヒットロール</b>の出目1をリロールできる。</li><li><b>作戦目標</b>の確保範囲内にいるユニットを攻撃対象にしている場合、<b>ウーンズロール</b>の出目1をリロールできる。</li></ul>",
+              "ko": "이 유닛이 <b>백병전 수행을 위해 지정</b>될 때, 이 유닛의 백병전 공격에 다음을 적용합니다.<ul><li>값이 1인 <b>명중 굴림</b>을 재굴림할 수 있습니다.</li><li><b>목표물</b>의 범위 내에 있는 유닛을 대상으로 지정할 경우 값이 1인 <b>타격 굴림</b>을 재굴림할 수 있습니다.</li></ul>",
+              "zh": "当该单位<b>被选择进行近战</b>时，该单位的近战攻击：<ul><li>可以重掷结果为 1 的<b>命中掷骰</b>。</li><li>如果那些攻击的目标单位位于<b>目标</b>范围内，可以重掷结果为 1 的<b>致伤掷骰</b>。</li></ul>"
+            }
+          }
+        ],
+        "invul": {
+          "value": "5+"
+        }
+      },
+      "composition": [
+        {
+          "en": "• 5 Genestealer models",
+          "de": "• 5 Symbionten-Modelle",
+          "es": "• 5 miniaturas Genestealer",
+          "fr": "• 5 figurines de Genestealer",
+          "it": "• 5 modelli di Genoraptor",
+          "ja": "• ジーンスティーラー・兵：5体",
+          "ko": "• 진스틸러 모델 5개",
+          "zh": "• 5 基因窃取者模型"
+        }
+      ],
+      "loadout": {
+        "en": "Every model is equipped with: 1 Genestealer Claws and Talons.",
+        "de": "Jedes Modell ist ausgerüstet mit: 1 Symbionten-Krallen und -Klauen.",
+        "es": "Cada miniatura está equipada con: 1 garras y espolones de Genestealer",
+        "fr": "Chaque figurine est équipée de : 1 Serres et Griffes de Genestealer.",
+        "it": "Ogni modello è equipaggiato con: 1 artigli e grinfie del Genoraptor.",
+        "ja": "各兵はそれぞれ以下のウォーギアを装備している：ジーンスティーラーの爪牙1個。",
+        "ko": "모든 모델이 보유한 장비: 1 진스틸러 갈퀴발톱",
+        "zh": "每个模型装备有：1 基因窃取者利爪。"
+      },
+      "wargear": [
+        {
+          "en": "None"
+        }
+      ],
+      "baseSize": {
+        "en": "32mm",
+        "de": "32mm",
+        "es": "32mm",
+        "fr": "32mm",
+        "it": "32mm",
+        "ja": "32mm",
+        "ko": "32mm",
+        "zh": "32mm"
+      },
+      "points": [
+        {
+          "cost": "0",
+          "models": "5",
+          "keyword": null,
+          "faction": null,
+          "detachment": null
+        }
+      ],
+      "wargearOptions": [
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Genestealer Claws and Talons",
+                "de": "Symbionten-Krallen und -Klauen",
+                "es": "Garras y espolones de Genestealer",
+                "fr": "Serres et Griffes de Genestealer",
+                "it": "Artigli e grinfie del Genoraptor",
+                "ja": "ジーンスティーラーの爪牙",
+                "ko": "진스틸러 갈퀴발톱",
+                "zh": "基因窃取者利爪"
+              },
+              "cost": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a3efb36-c1e4-5ee6-bbf8-25beacdbbca8",
+      "source": "40k-11e",
+      "name": {
+        "en": "Assault Brood Genestealers",
+        "de": "Sturmrotte-Symbionten",
+        "es": "Genestealer Progenie de Asalto",
+        "fr": "Genestealers de Couvain d'Assaut",
+        "it": "Genoraptor della Nidiata d'Assalto",
+        "ja": "奇襲個体群・ジーンスティーラー",
+        "ko": "강습 무리 진스틸러",
+        "zh": "突击虫巢基因窃取者"
+      },
+      "factions": ["Tyranids"],
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "keywords": [
+        {
+          "en": "Assault Brood",
+          "de": "Sturmrotte",
+          "es": "Progenie de asalto",
+          "fr": "Couvain Embusqué",
+          "it": "Nidiata Agguatatrice",
+          "ja": "奇襲個体群",
+          "ko": "기습 무리",
+          "zh": "伏击虫巢"
+        },
+        {
+          "en": "Genestealers",
+          "de": "Symbionten",
+          "es": "Genestealers",
+          "fr": "Genestealers",
+          "it": "Genoraptor",
+          "ja": "ジーンスティーラー",
+          "ko": "진스틸러",
+          "zh": "基因窃取者"
+        },
+        {
+          "en": "Great Devourer",
+          "de": "Großer Verschlinger",
+          "es": "Gran Devorador",
+          "fr": "Grand Dévoreur",
+          "it": "Grande Divoratrice",
+          "ja": "グレイト・ディヴァウアー",
+          "ko": "압도적인 탐식자",
+          "zh": "大吞噬者"
+        },
+        {
+          "en": "Infantry",
+          "de": "Infanterie",
+          "es": "Infantería",
+          "fr": "Infanterie",
+          "it": "Fanteria",
+          "ja": "インファントリー",
+          "ko": "보병",
+          "zh": "步兵"
+        },
+        {
+          "en": "Vanguard Invader",
+          "de": "Vorhutkreatur",
+          "es": "Invasor de Vanguardia",
+          "fr": "Envahisseur d'Avant-garde",
+          "it": "Invasore d’Avanguardia",
+          "ja": "ヴァンガード・インヴェイダー",
+          "ko": "선봉 침략자",
+          "zh": "入侵先锋"
+        }
+      ],
+      "modelKeywords": [],
+      "stats": [
+        {
+          "name": {
+            "en": "Assault Brood Genestealers",
+            "de": "Sturmrotte-Symbionten",
+            "es": "Genestealer Progenie de Asalto",
+            "fr": "Genestealers de Couvain d'Assaut",
+            "it": "Genoraptor della Nidiata d'Assalto",
+            "ja": "奇襲個体群・ジーンスティーラー",
+            "ko": "강습 무리 진스틸러",
+            "zh": "突击虫巢基因窃取者"
+          },
+          "m": "8\"",
+          "t": "4",
+          "sv": "5+",
+          "w": "2",
+          "ld": "7+",
+          "oc": "1"
+        }
+      ],
+      "rangedWeapons": [],
+      "meleeWeapons": [
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Genestealer Claws and Talons",
+                "de": "Symbionten-Krallen und -Klauen",
+                "es": "Garras y espolones de Genestealer",
+                "fr": "Serres et Griffes de Genestealer",
+                "it": "Artigli e grinfie del Genoraptor",
+                "ja": "ジーンスティーラーの爪牙",
+                "ko": "진스틸러 갈퀴발톱",
+                "zh": "基因窃取者利爪"
+              },
+              "range": "Melee",
+              "attacks": "4",
+              "skill": "2+",
+              "strength": "4",
+              "ap": "-2",
+              "damage": "1",
+              "keywords": []
+            }
+          ]
+        }
+      ],
+      "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Synapse",
+              "de": "Synapse",
+              "es": "Sinapsis",
+              "fr": "Synapse",
+              "it": "Sinapsi",
+              "ja": "シナプス",
+              "ko": "시냅스",
+              "zh": "突触"
+            }
+          }
+        ],
+        "core": [
+          {
+            "name": {
+              "en": "Scouts 8\"",
+              "de": "Kundschafter 8\"",
+              "es": "Avanzadilla 8\"",
+              "fr": "Éclaireurs 8\"",
+              "it": "Esploratori 8\"",
+              "ja": "斥候8mv",
+              "ko": "정찰 8\"",
+              "zh": "斥候 8\""
+            }
+          }
+        ],
+        "other": [
+          {
+            "name": {
+              "en": "Vanguard Predator",
+              "de": "Vorhuträuber",
+              "es": "Depredador de vanguardia",
+              "fr": "Prédateur d'Avant-garde",
+              "it": "Predatore d'Avanguardia",
+              "ja": "先遣捕食体",
+              "ko": "선두 포식자",
+              "zh": "先锋捕食者"
+            },
+            "description": {
+              "en": "When this unit is <b>selected to fight</b>, its melee attacks:<ul><li>Can re-roll <b>hit rolls</b> of 1.</li><li>That target a unit within range of an <b>objective</b> can re-roll <b>wound rolls</b> of 1.</li></ul>",
+              "de": "Wenn diese Einheit <b>zum Kämpfen gewählt</b> wird, gilt für ihre Nahkampfattacken:<ul><li><b>Trefferwürfe</b> von 1 können wiederholt werden.</li><li>Wenn sie eine Einheit in Reichweite eines <b>Missionsziels</b> zum Ziel haben, können <b>Verwundungswürfe</b> von 1 wiederholt werden.</li></ul>",
+              "es": "Cuando esta unidad <b>se elija para combatir</b>, en sus ataques de combate:<ul><li>Puedes repetir las <b>tiradas para impactar</b> de 1.</li><li>Puedes repetir las <b>tiradas para herir</b> de 1 de los ataques que tomen como blanco una unidad dentro del alcance de un <b>objetivo</b>.</li></ul>",
+              "fr": "Quand cette unité est <b>choisie pour combattre</b>, ses attaques de mêlée :<ul><li>Peuvent relancer les <b>jets de touche</b> de 1.</li><li>Qui ciblent une unité à portée d'un <b>objectif</b> peuvent relancer les <b>jets de blessure</b> de 1.</li></ul>",
+              "it": "Quando questa unità viene <b>scelta per combattere</b>, i suoi attacchi da mischia possono:<ul><li>Ripetere i <b>tiri per colpire</b> pari a 1.</li><li>Se hanno come bersaglio un'unità entro la gittata di un <b>obiettivo</b>, ripetere i <b>tiri per ferire</b> pari a 1.</li></ul>",
+              "ja": "このユニットが<b>白兵を宣言</b>した時、その白兵攻撃は：<ul><li><b>ヒットロール</b>の出目1をリロールできる。</li><li><b>作戦目標</b>の確保範囲内にいるユニットを攻撃対象にしている場合、<b>ウーンズロール</b>の出目1をリロールできる。</li></ul>",
+              "ko": "이 유닛이 <b>백병전 수행을 위해 지정</b>될 때, 이 유닛의 백병전 공격에 다음을 적용합니다.<ul><li>값이 1인 <b>명중 굴림</b>을 재굴림할 수 있습니다.</li><li><b>목표물</b>의 범위 내에 있는 유닛을 대상으로 지정할 경우 값이 1인 <b>타격 굴림</b>을 재굴림할 수 있습니다.</li></ul>",
+              "zh": "当该单位<b>被选择进行近战</b>时，该单位的近战攻击：<ul><li>可以重掷结果为 1 的<b>命中掷骰</b>。</li><li>如果那些攻击的目标单位位于<b>目标</b>范围内，可以重掷结果为 1 的<b>致伤掷骰</b>。</li></ul>"
+            }
+          }
+        ],
+        "invul": {
+          "value": "5+"
+        }
+      },
+      "composition": [
+        {
+          "en": "• 5 Genestealer models",
+          "de": "• 5 Symbionten-Modelle",
+          "es": "• 5 miniaturas Genestealer",
+          "fr": "• 5 figurines de Genestealer",
+          "it": "• 5 modelli di Genoraptor",
+          "ja": "• ジーンスティーラー・兵：5体",
+          "ko": "• 진스틸러 모델 5개",
+          "zh": "• 5 基因窃取者模型"
+        }
+      ],
+      "loadout": {
+        "en": "Every model is equipped with: 1 Genestealer Claws and Talons.",
+        "de": "Jedes Modell ist ausgerüstet mit: 1 Symbionten-Krallen und -Klauen.",
+        "es": "Cada miniatura está equipada con: 1 garras y espolones de Genestealer",
+        "fr": "Chaque figurine est équipée de : 1 Serres et Griffes de Genestealer.",
+        "it": "Ogni modello è equipaggiato con: 1 artigli e grinfie del Genoraptor.",
+        "ja": "各兵はそれぞれ以下のウォーギアを装備している：ジーンスティーラーの爪牙1個。",
+        "ko": "모든 모델이 보유한 장비: 1 진스틸러 갈퀴발톱",
+        "zh": "每个模型装备有：1 基因窃取者利爪。"
+      },
+      "wargear": [
+        {
+          "en": "None"
+        }
+      ],
+      "baseSize": {
+        "en": "32mm",
+        "de": "32mm",
+        "es": "32mm",
+        "fr": "32mm",
+        "it": "32mm",
+        "ja": "32mm",
+        "ko": "32mm",
+        "zh": "32mm"
+      },
+      "points": [
+        {
+          "cost": "0",
+          "models": "5",
+          "keyword": null,
+          "faction": null,
+          "detachment": null
+        }
+      ],
+      "wargearOptions": [
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Genestealer Claws and Talons",
+                "de": "Symbionten-Krallen und -Klauen",
+                "es": "Garras y espolones de Genestealer",
+                "fr": "Serres et Griffes de Genestealer",
+                "it": "Artigli e grinfie del Genoraptor",
+                "ja": "ジーンスティーラーの爪牙",
+                "ko": "진스틸러 갈퀴발톱",
+                "zh": "基因窃取者利爪"
+              },
+              "cost": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c2d2a65-6627-5ff6-b764-fb77277d0baf",
+      "source": "40k-11e",
+      "name": {
+        "en": "Assault Brood Leader",
+        "de": "Sturmrotte-Anführer",
+        "es": "Líder Progenie de Asalto",
+        "fr": "Meneur de Couvain d'Assaut",
+        "it": "Leader della Nidiata d'Assalto",
+        "ja": "奇襲個体群統率個体",
+        "ko": "강습 무리 지휘수",
+        "zh": "突击虫巢领袖"
+      },
+      "factions": ["Tyranids"],
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "keywords": [
+        {
+          "en": "Assault Brood",
+          "de": "Sturmrotte",
+          "es": "Progenie de asalto",
+          "fr": "Couvain Embusqué",
+          "it": "Nidiata Agguatatrice",
+          "ja": "奇襲個体群",
+          "ko": "기습 무리",
+          "zh": "伏击虫巢"
+        },
+        {
+          "en": "Character",
+          "de": "Charaktermodell",
+          "es": "Personaje",
+          "fr": "Personnage",
+          "it": "Personaggio",
+          "ja": "キャラクター",
+          "ko": "캐릭터",
+          "zh": "角色"
+        },
+        {
+          "en": "Fly",
+          "de": "Fliegen",
+          "es": "Volar",
+          "fr": "Vol",
+          "it": "Volare",
+          "ja": "飛行",
+          "ko": "비행",
+          "zh": "飞行"
+        },
+        {
+          "en": "Great Devourer",
+          "de": "Großer Verschlinger",
+          "es": "Gran Devorador",
+          "fr": "Grand Dévoreur",
+          "it": "Grande Divoratrice",
+          "ja": "グレイト・ディヴァウアー",
+          "ko": "압도적인 탐식자",
+          "zh": "大吞噬者"
+        },
+        {
+          "en": "Infantry",
+          "de": "Infanterie",
+          "es": "Infantería",
+          "fr": "Infanterie",
+          "it": "Fanteria",
+          "ja": "インファントリー",
+          "ko": "보병",
+          "zh": "步兵"
+        },
+        {
+          "en": "Parasite of Mortrex",
+          "de": "Parasit von Mortrex",
+          "es": "Parásito de Mortrex",
+          "fr": "Parasite de Mortrex",
+          "it": "Parassita di Mortrex",
+          "ja": "モルトレックス寄生体",
+          "ko": "모트렉스의 기생수",
+          "zh": "摩崔克斯寄生虫"
+        },
+        {
+          "en": "Vanguard Invader",
+          "de": "Vorhutkreatur",
+          "es": "Invasor de Vanguardia",
+          "fr": "Envahisseur d'Avant-garde",
+          "it": "Invasore d’Avanguardia",
+          "ja": "ヴァンガード・インヴェイダー",
+          "ko": "선봉 침략자",
+          "zh": "入侵先锋"
+        }
+      ],
+      "modelKeywords": [],
+      "stats": [
+        {
+          "name": {
+            "en": "Assault Brood Leader",
+            "de": "Sturmrotte-Anführer",
+            "es": "Líder Progenie de Asalto",
+            "fr": "Meneur de Couvain d'Assaut",
+            "it": "Leader della Nidiata d'Assalto",
+            "ja": "奇襲個体群統率個体",
+            "ko": "강습 무리 지휘수",
+            "zh": "突击虫巢领袖"
+          },
+          "m": "12\"",
+          "t": "5",
+          "sv": "4+",
+          "w": "5",
+          "ld": "8+",
+          "oc": "1"
+        }
+      ],
+      "rangedWeapons": [],
+      "meleeWeapons": [
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Clawed Limbs",
+                "de": "Klauenbewehrte Glieder",
+                "es": "Patas con garras",
+                "fr": "Membres griffus",
+                "it": "Zampe artigliate",
+                "ja": "鉤爪付肢",
+                "ko": "날카로운 사지",
+                "zh": "爪肢"
+              },
+              "range": "Melee",
+              "attacks": "6",
+              "skill": "2+",
+              "strength": "5",
+              "ap": "-1",
+              "damage": "1",
+              "keywords": []
+            }
+          ]
+        },
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Barbed Ovipositor",
+                "de": "Widerhakenbesetzter Ovipositor",
+                "es": "Ovipositor enredadera",
+                "fr": "Ovipositeur Acéré",
+                "it": "Ovopositore uncinato",
+                "ja": "棘付産卵管",
+                "ko": "가시 돋친 산란관",
+                "zh": "产卵针刺"
+              },
+              "range": "Melee",
+              "attacks": "1",
+              "skill": "2+",
+              "strength": "3",
+              "ap": "-2",
+              "damage": "3",
+              "keywords": ["EXTRA ATTACKS", "ANTI-INFANTRY 3+"]
+            }
+          ]
+        }
+      ],
+      "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Synapse",
+              "de": "Synapse",
+              "es": "Sinapsis",
+              "fr": "Synapse",
+              "it": "Sinapsi",
+              "ja": "シナプス",
+              "ko": "시냅스",
+              "zh": "突触"
+            }
+          }
+        ],
+        "core": [
+          {
+            "name": {
+              "en": "Deep Strike",
+              "de": "Schocktruppen",
+              "es": "Despliegue rápido",
+              "fr": "Frappe en Profondeur",
+              "it": "Attacco in Profondità",
+              "ja": "縦深攻撃",
+              "ko": "심층 타격",
+              "zh": "深入打击"
+            }
+          },
+          {
+            "name": {
+              "en": "Lone Operative",
+              "de": "Einsamer Wolf",
+              "es": "Agente solitario",
+              "fr": "Agent Solitaire",
+              "it": "Agente Solitario",
+              "ja": "単独工作員",
+              "ko": "단독 요원",
+              "zh": "独行特工"
+            }
+          },
+          {
+            "name": {
+              "en": "Stealth",
+              "de": "Tarnung",
+              "es": "Sigilo",
+              "fr": "Discrétion",
+              "it": "Furtività",
+              "ja": "隠密能力",
+              "ko": "스텔스",
+              "zh": "隐匿"
+            }
+          }
+        ],
+        "other": [
+          {
+            "name": {
+              "en": "It Itches!",
+              "de": "Es juckt",
+              "es": "¡Me pica, me pica!",
+              "fr": "Ça Gratte !",
+              "it": "Che Prurito!",
+              "ja": "痒い！",
+              "ko": "가려워!",
+              "zh": "瘙痒！"
+            },
+            "description": {
+              "en": "At the start of the Fight phase, you can select one enemy unit <b>engaged</b> with this model. That enemy unit makes a <b>battle-shock roll</b>.",
+              "de": "Zu Beginn der Nahkampfphase kannst du eine feindliche Einheit wählen, die mit diesem Modell <b>im Nahkampf</b> ist. Jene feindliche Einheit führt einen <b>Erschütterungswurf</b> aus.",
+              "es": "Al inicio de la fase de combate, puedes elegir 1 unidad enemiga <b>trabada</b> con esta miniatura. Esa unidad enemiga hace un <b>chequeo de acobardamiento</b>.",
+              "fr": "Au début de la phase de Combat, vous pouvez choisir une unité ennemie <b>engagée</b> avec cette figurine. L'unité ennemie choisie fait un <b>jet d'ébranlement</b>.",
+              "it": "All'inizio della fase di Combattimento puoi scegliere un’unità nemica <b>ingaggiata</b> con questo modello. Quell'unità nemica effettua un <b>tiro per i traumi</b>.",
+              "ja": "白兵戦フェイズ開始時、この兵と<b>接敵状態</b>である敵ユニットを1個選択できる。その敵ユニットは<b>戦闘ショックロール</b>を行う。",
+              "ko": "백병전 페이즈 시작 시, 이 모델과 <b>교전 상태</b>인 적 유닛 하나를 지정합니다. 그 적 유닛이 <b>전투충격 굴림</b>을 수행합니다.",
+              "zh": "在您的近战阶段开始时，您可以选择一个与该模型处于<b>交战状态</b>的敌方单位。那个敌方单位进行一次<b>战斗震慑掷骰</b>。"
+            }
+          },
+          {
+            "name": {
+              "en": "Whipfast Response (Once per phase, per unit)",
+              "de": "Peitschenschnelle Reaktion (Einmal pro Phase, pro Einheit)",
+              "es": "Respuesta relámpago (Una vez por fase, por unidad)",
+              "fr": "Réaction Fulgurante (Une fois par phase, par unité)",
+              "it": "Risposta Repentina (Una volta per fase, per unità)",
+              "ja": "瞬発的反応 (ユニットごとに、各フェイズにつき1回)",
+              "ko": "찰나의 대응 (유닛마다 페이즈당 한 번)",
+              "zh": "快鞭反应 (每个单位，每个阶段限一次)"
+            },
+            "description": {
+              "en": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is <b>unengaged</b>, this unit can make a <b>normal move</b> of up to D6\".",
+              "de": "Wenn eine feindliche Einheit in der Bewegungsphase deines Gegners eine Bewegung innerhalb von 8\" um diese Einheit beendet und diese Einheit <b>nicht im Nahkampf</b> ist, kann diese Einheit eine <b>normale Bewegung</b> von bis zu W6\" ausführen.",
+              "es": "En la fase de movimiento del oponente, cuando una unidad enemiga termina un movimiento a 8\" o menos de esta unidad, si esta unidad <b>no está trabada</b>, esta unidad puede hacer un <b>movimiento normal</b> de hasta 1D6\".",
+              "fr": "À la phase de Mouvement adverse, quand une unité ennemie finit un mouvement à 8\" ou moins de cette unité, si cette dernière est <b>non engagée</b>, elle peut faire un <b>mouvement normal</b> de D6\" maximum.",
+              "it": "Nella fase di Movimento dell’avversario, quando un’unità nemica termina un movimento entro 8\" da questa unità, se è <b>non ingaggiata</b> questa unità può effettuare un <b>movimento normale</b> di massimo D6\".",
+              "ja": "敵軍側移動フェイズ中、敵ユニットが、このユニットの8mv以内に一部でも入っている位置で移動を終了した時、このユニットが<b>非接敵状態</b>ならば、このユニットは最大D6mvまで<b>通常移動</b>を行える。",
+              "ko": "상대의 이동 페이즈에, 적 유닛이 이 유닛의 8\" 내에서 이동을 종료할 때, 이 유닛이 <b>교전 상태가 아니라면</b>, 이 유닛이 최대 D6\"의 <b>일반 이동</b>을 수행할 수 있습니다.",
+              "zh": "在您对手的移动阶段中，当一个敌方单位在该单位的 8\" 内结束移动时，如果该单位<b>不处于交战状态</b>，该单位可以进行一次最多 D6\" 的<b>常规移动</b>。"
+            }
+          }
+        ]
+      },
+      "composition": [
+        {
+          "en": "• 1 Assault Brood Leader model",
+          "de": "• 1 Sturmrotte-Anführer-Modell",
+          "es": "• 1 miniatura Líder Progenie de Asalto",
+          "fr": "• 1 figurine de Meneur de Couvain Embusqué",
+          "it": "• 1 modello di Leader della Nidiata Agguatatrice",
+          "ja": "• 奇襲個体群統率個体・兵：1体",
+          "ko": "• 기습 무리 지휘수 모델 1개",
+          "zh": "• 1 伏击虫巢领袖模型"
+        }
+      ],
+      "loadout": {
+        "en": "This model is equipped with: 1 Barbed Ovipositor; 1 Clawed Limbs.",
+        "de": "Dieses Modell ist ausgerüstet mit: 1 Widerhakenbesetztem Ovipositor; 1 Klauenbewehrten Gliedern.",
+        "es": "Esta miniatura está equipada con: 1 ovipositor enredadera; 1 patas con garras.",
+        "fr": "Cette figurine est équipée de : 1 Ovipositeur acéré ; 1 Membres Griffus.",
+        "it": "Questo modello è equipaggiato con: 1 ovopositore uncinato; 1 zampe artigliate.",
+        "ja": "この兵は以下のウォーギアを装備している：棘付産卵管1個、鉤爪付肢1個。",
+        "ko": "이 모델이 보유한 장비: 1 가시 돋친 산란관, 1 날카로운 사지",
+        "zh": "该模型装备有：1 产卵针刺；1 爪肢。"
+      },
+      "wargear": [
+        {
+          "en": "None"
+        }
+      ],
+      "baseSize": {
+        "en": "40mm",
+        "de": "40mm",
+        "es": "40mm",
+        "fr": "40mm",
+        "it": "40mm",
+        "ja": "40mm",
+        "ko": "40mm",
+        "zh": "40mm"
+      },
+      "points": [
+        {
+          "cost": "0",
+          "models": "1",
+          "keyword": null,
+          "faction": null,
+          "detachment": null
+        }
+      ],
+      "wargearOptions": [
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Barbed Ovipositor",
+                "de": "Widerhakenbesetzter Ovipositor",
+                "es": "Ovipositor enredadera",
+                "fr": "Ovipositeur Acéré",
+                "it": "Ovopositore uncinato",
+                "ja": "棘付産卵管",
+                "ko": "가시 돋친 산란관",
+                "zh": "产卵针刺"
+              },
+              "cost": "0"
+            },
+            {
+              "name": {
+                "en": "Clawed Limbs",
+                "de": "Klauenbewehrte Glieder",
+                "es": "Patas con garras",
+                "fr": "Membres griffus",
+                "it": "Zampe artigliate",
+                "ja": "鉤爪付肢",
+                "ko": "날카로운 사지",
+                "zh": "爪肢"
+              },
+              "cost": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4aa69720-2a0c-548a-b62a-5e143bbacbdd",
+      "source": "40k-11e",
+      "name": {
+        "en": "Assault Brood Tyrant Guard",
+        "de": "Sturmrotte-Tyrantenwache",
+        "es": "Guardia Tiránido Progenie de Asalto",
+        "fr": "Gardes Tyranides de Couvain d’Assaut",
+        "it": "Guardia del Tiranno della Nidiata d'Assalto",
+        "ja": "奇襲個体群・タイラントガード",
+        "ko": "강습 무리 타이런트 가드",
+        "zh": "突击虫巢暴君护卫"
+      },
+      "factions": ["Tyranids"],
+      "faction_id": "b30b3258-9140-46b8-9c9e-113be9008ea9",
+      "keywords": [
+        {
+          "en": "Assault Brood",
+          "de": "Sturmrotte",
+          "es": "Progenie de asalto",
+          "fr": "Couvain Embusqué",
+          "it": "Nidiata Agguatatrice",
+          "ja": "奇襲個体群",
+          "ko": "기습 무리",
+          "zh": "伏击虫巢"
+        },
+        {
+          "en": "Tyrant Guard",
+          "de": "Tyrantenwache",
+          "es": "Guardia Tiránido",
+          "fr": "Gardes Tyranides",
+          "it": "Guardia del Tiranno",
+          "ja": "タイラントガード",
+          "ko": "타이런트 가드",
+          "zh": "暴君护卫"
+        },
+        {
+          "en": "Great Devourer",
+          "de": "Großer Verschlinger",
+          "es": "Gran Devorador",
+          "fr": "Grand Dévoreur",
+          "it": "Grande Divoratrice",
+          "ja": "グレイト・ディヴァウアー",
+          "ko": "압도적인 탐식자",
+          "zh": "大吞噬者"
+        },
+        {
+          "en": "Infantry",
+          "de": "Infanterie",
+          "es": "Infantería",
+          "fr": "Infanterie",
+          "it": "Fanteria",
+          "ja": "インファントリー",
+          "ko": "보병",
+          "zh": "步兵"
+        }
+      ],
+      "modelKeywords": [],
+      "stats": [
+        {
+          "name": {
+            "en": "Tyrant Guard with Bone Cleaver",
+            "de": "Tyrantenwache mit Hornbeil",
+            "es": "Guardia Tiránido con cuchilla ósea",
+            "fr": "Garde Tyranide avec Hachoir d’Os",
+            "it": "Guardia del Tiranno con osteomannaia",
+            "ja": "タイラントガード（ボーンクリーバー装備）",
+            "ko": "타이런트 가드·골각칼",
+            "zh": "装备粉碎爪的暴君护卫模型"
+          },
+          "m": "6\"",
+          "t": "8",
+          "sv": "3+",
+          "w": "4",
+          "ld": "8+",
+          "oc": "1",
+          "showName": true
+        },
+        {
+          "name": {
+            "en": "Tyrant Guard with Crushing Claws",
+            "de": "Tyrantenwache mit Scherenklauen",
+            "es": "Guardia Tiránido con garras aplastadoras",
+            "fr": "Garde Tyranide avec Pinces Broyeuses",
+            "it": "Guardia del Tiranno con artigli stritolanti",
+            "ja": "タイラントガード（クラッシュクロウ装備）",
+            "ko": "타이런트 가드·분쇄 발톱",
+            "zh": "装备坚骨砍刀的暴君护卫模型"
+          },
+          "m": "6\"",
+          "t": "8",
+          "sv": "3+",
+          "w": "4",
+          "ld": "8+",
+          "oc": "1",
+          "showName": true
+        },
+        {
+          "name": {
+            "en": "Tyrant Guard with Scything Talons",
+            "de": "Tyrantenwache mit Sensenklauen",
+            "es": "Guardia Tiránido con espolones afilados",
+            "fr": "Garde Tyranide avec Griffes Tranchantes",
+            "it": "Guardia del Tiranno con artigli falcati",
+            "ja": "タイラントガード（サイジングタロン装備）",
+            "ko": "타이런트 가드·낫질 갈퀴",
+            "zh": "装备镰刀爪的暴君护卫模型"
+          },
+          "m": "6\"",
+          "t": "8",
+          "sv": "3+",
+          "w": "4",
+          "ld": "8+",
+          "oc": "1",
+          "showName": true
+        }
+      ],
+      "rangedWeapons": [],
+      "meleeWeapons": [
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Bone Cleaver, Lash Whip and Rending Claws",
+                "de": "Hornbeil, Tentakelpeitsche und Zangenkrallen",
+                "es": "Cuchilla ósea, látigo orgánico y garras perforantes",
+                "fr": "Hachoir d'os, Bioknout et Serres Perforantes",
+                "it": "Osteomannaia, frusta sferzante e artigli dilanianti",
+                "ja": "ボーンクリーバー＆ラッシュウィップ＆レンディングクロウ",
+                "ko": "골각칼과 거센 채찍, 난도질 발톱",
+                "zh": "坚骨砍刀，抽击鞭和撕裂利爪"
+              },
+              "range": "Melee",
+              "attacks": "3",
+              "skill": "3+",
+              "strength": "5",
+              "ap": "-1",
+              "damage": "2",
+              "keywords": []
+            }
+          ]
+        },
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Scything Talons and Rending Claws",
+                "de": "Sensenklauen und Zangenkrallen",
+                "es": "Espolones afilados y garras aceradas",
+                "fr": "Griffes Tranchantes et Serres Perforantes",
+                "it": "Artigli falcati e artigli dilanianti",
+                "ja": "サイジングタロン＆レンディングクロウ",
+                "ko": "낫질 갈퀴와 난도질 발톱",
+                "zh": "镰刀爪和撕裂利爪"
+              },
+              "range": "Melee",
+              "attacks": "5",
+              "skill": "3+",
+              "strength": "5",
+              "ap": "-1",
+              "damage": "1",
+              "keywords": []
+            }
+          ]
+        },
+        {
+          "profiles": [
+            {
+              "name": {
+                "en": "Crushing Claws and Rending Claws",
+                "de": "Scherenklauen und Zangenkrallen",
+                "es": "Garras aplastadoras y garras aplastadoras",
+                "fr": "Pinces Broyeuses et Serres Perforantes",
+                "it": "Artigli stritolanti e artigli dilanianti",
+                "ja": "クラッシュクロウ＆レンディングクロウ",
+                "ko": "압쇄 발톱과 난도질 발톱",
+                "zh": "粉碎爪和撕裂利爪"
+              },
+              "range": "Melee",
+              "attacks": "2",
+              "skill": "4+",
+              "strength": "8",
+              "ap": "-2",
+              "damage": "2",
+              "keywords": ["TWIN-LINKED"]
+            }
+          ]
+        }
+      ],
+      "abilities": {
+        "faction": [
+          {
+            "name": {
+              "en": "Synapse",
+              "de": "Synapse",
+              "es": "Sinapsis",
+              "fr": "Synapse",
+              "it": "Sinapsi",
+              "ja": "シナプス",
+              "ko": "시냅스",
+              "zh": "突触"
+            }
+          }
+        ]
+      },
+      "composition": [
+        {
+          "en": "• 1 Tyrant Guard with Bone Cleaver model",
+          "de": "• 1 Modell Tyrantenwache mit Hornbeil",
+          "es": "• 1 miniatura Guardia Tiránido con cuchilla ósea",
+          "fr": "• 1 figurine de Garde Tyranide avec Hachoir d’Os",
+          "it": "• 1 modello di Guardia del Tiranno con osteomannaia",
+          "ja": "・タイラントガード（ボーンクリーバー装備）・兵：1体",
+          "ko": "• 타이런트 가드·골각칼 모델 1개",
+          "zh": "• 1 装备坚骨砍刀的暴君护卫模型"
+        },
+        {
+          "en": "• 1 Tyrant Guard with Crushing Claws model",
+          "de": "• 1 Modell Tyrantenwache mit Scherenklauen",
+          "es": "• 1 miniatura Guardia Tiránido con garras aplastadoras",
+          "fr": "• 1 figurine de Garde Tyranide avec Pinces Broyeuses",
+          "it": "• 1 modello di Guardia del Tiranno con artigli stritolanti",
+          "ja": "・タイラントガード（クラッシュクロウ装備）・兵：1体",
+          "ko": "• 타이런트 가드·분쇄 발톱 모델 1개",
+          "zh": "• 1 装备粉碎爪的暴君护卫模型"
+        },
+        {
+          "en": "• 1 Tyrant Guard with Scything Talons model",
+          "de": "• 1 Modell Tyrantenwache mit Sensenklauen",
+          "es": "• 1 miniatura Guardia Tiránido con espolones afilados",
+          "fr": "• 1 figurine de Garde Tyranide avec Griffes Tranchantes",
+          "it": "• 1 modello di Guardia del Tiranno con artigli falcati",
+          "ja": "・タイラントガード（サイジングタロン装備）・兵：1体",
+          "ko": "• 타이런트 가드·낫질 갈퀴 모델 1개",
+          "zh": "• 1 装备镰刀爪的暴君护卫模型"
+        }
+      ],
+      "loadout": {
+        "en": "The Tyrant Guard with Bone Cleaver is equipped with: 1 Bone Cleaver, Lash Whip and Rending Claws.\nThe Tyrant Guard with Crushing Claws is equipped with: 1 Crushing Claws and Rending Claws.\nThe Tyrant Guard with Scything Talons is equipped with: 1 Scything Talons and Rending Claws.",
+        "de": "Die Tyrantenwache mit Hornbeil ist ausgerüstet mit: 1 Hornbeil, Tentakelpeitsche und Zangenkrallen.\nDie Tyrantenwache mit Scherenklauen ist ausgerüstet mit: 1 Scherenklauen und Zangenkrallen.\nDie Tyrantenwache mit Sensenklauen ist ausgerüstet mit: 1 Sensenklauen und Zangenkrallen.",
+        "es": "La miniatura Guardia Tiránido con cuchilla ósea está equipada con: 1 cuchilla ósea, látigo orgánico y garras perforantes.\nEl Guardia Tiránido con garras aplastadoras está equipado con: 1 garras aplastadoras y garras perforantes.\nEl Guardia Tiránido con espolones afilados está equipado con: 1 espolones afilados y garras perforantes.",
+        "fr": "Le Garde Tyranide avec Hachoir d’Os est équipé de : 1 Hachoir d'os, Bioknout et Serres Perforantes.\nLe Garde Tyranide avec Pinces Broyeuses est équipé de : 1 Pinces Broyeuses et Serres Perforantes.\nLe Garde Tyranide avec Griffes Tranchantes est équipé de : 1 Griffes Tranchantes et Serres Perforantes.",
+        "it": "La Guardia del Tiranno con osteomannaia è equipaggiata con: 1 osteomannaia, frusta sferzante e artigli dilanianti.\nLa Guardia del Tiranno con artigli stritolanti è equipaggiata con: 1 artigli stritolanti e artigli dilanianti.\nLa Guardia del Tiranno con artigli falcati è equipaggiata con: 1 artigli falcati e artigli dilanianti.",
+        "ja": "タイラントガード（ボーンクリーバー装備）は以下のウォーギアを装備している：ボーンクリーバー＆ラッシュウィップ＆レンディングクロウ1個。\nタイラントガード（クラッシュクロウ装備）は以下のウォーギアを装備している：クラッシュクロウ＆レンディングクロウ1個。\nタイラントガード（サイジングタロン装備）は以下のウォーギアを装備している：サイジングタロン＆レンディングクロウ1個。",
+        "ko": "타이런트 가드·골각칼이 보유한 장비: 1 골각칼과 거센 채찍, 난도질 발톱\n타이런트 가드·분쇄 발톱이 보유한 장비: 1 압쇄 발톱과 난도질 발톱\n타이런트 가드·낫질 갈퀴가 보유한 장비: 1 낫질 갈퀴와 난도질 발톱",
+        "zh": "装备坚骨砍刀的暴君护卫装备有：1 坚骨砍刀，抽击鞭和撕裂利爪。\n装备粉碎爪的暴君护卫装备有：1 粉碎爪和撕裂利爪。\n装备镰刀爪的暴君护卫装备有：1 镰刀爪和撕裂利爪。"
+      },
+      "wargear": [
+        {
+          "en": "None"
+        }
+      ],
+      "baseSize": {
+        "en": "50mm",
+        "de": "50mm",
+        "es": "50mm",
+        "fr": "50mm",
+        "it": "50mm",
+        "ja": "50mm",
+        "ko": "50mm",
+        "zh": "50mm"
+      },
+      "points": [
+        {
+          "cost": "0",
+          "models": "3",
+          "keyword": null,
+          "faction": null,
+          "detachment": null
+        }
+      ],
+      "wargearOptions": [
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Bone Cleaver, Lash Whip and Rending Claws",
+                "de": "Hornbeil, Tentakelpeitsche und Zangenkrallen",
+                "es": "Cuchilla ósea, látigo orgánico y garras perforantes",
+                "fr": "Hachoir d'os, Bioknout et Serres Perforantes",
+                "it": "Osteomannaia, frusta sferzante e artigli dilanianti",
+                "ja": "ボーンクリーバー＆ラッシュウィップ＆レンディングクロウ",
+                "ko": "골각칼과 거센 채찍, 난도질 발톱",
+                "zh": "坚骨砍刀，抽击鞭和撕裂利爪"
+              },
+              "cost": "0"
+            }
+          ]
+        },
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Crushing Claws and Rending Claws",
+                "de": "Scherenklauen und Zangenkrallen",
+                "es": "Garras aplastadoras y garras aplastadoras",
+                "fr": "Pinces Broyeuses et Serres Perforantes",
+                "it": "Artigli stritolanti e artigli dilanianti",
+                "ja": "クラッシュクロウ＆レンディングクロウ",
+                "ko": "압쇄 발톱과 난도질 발톱",
+                "zh": "粉碎爪和撕裂利爪"
+              },
+              "cost": "0"
+            }
+          ]
+        },
+        {
+          "instruction": {
+            "en": "Default Wargear"
+          },
+          "options": [
+            {
+              "name": {
+                "en": "Scything Talons and Rending Claws",
+                "de": "Sensenklauen und Zangenkrallen",
+                "es": "Espolones afilados y garras aceradas",
+                "fr": "Griffes Tranchantes et Serres Perforantes",
+                "it": "Artigli falcati e artigli dilanianti",
+                "ja": "サイジングタロン＆レンディングクロウ",
+                "ko": "낫질 갈퀴와 난도질 발톱",
+                "zh": "镰刀爪和撕裂利爪"
+              },
+              "cost": "0"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9a4a25e8-f03c-5fba-89ca-d9f60e1488f8",
       "source": "40k-11e",

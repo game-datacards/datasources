@@ -6,8 +6,8 @@
     "banner": "#2c290c",
     "header": "#4d560e"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:11.708Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:23.524Z",
   "parent_id": null,
   "parent_name": null,
   "rules": {
@@ -1539,7 +1539,7 @@
         "en": "Your opponent’s Shooting phase.just after an enemy unit has selected its targets."
       },
       "effect": {
-        "en": "Until the end of the phase, each time you would allocate an attack to a model in your **DEATH GUARD** unit, if your **POXWALKERS** unit is visible to the attacking model and is an eligible target for that attack, no saving throw is made for that attack; instead a number of **POXWALKERS** from your **POXWALKERS** unit equal to the Damage characteristic of that attack are destroyed."
+        "en": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that <k>DEATH GUARD</k> unit and if your <k>POXWALKERS</k> unit is <b>visible</b> to the attacking unit, your opponent does the following:\n<ul><li>Select one wound.</li>\n<li>End the attack sequence for that wound.</li>\n<li>A number of models in your <k>POXWALKERS</k> unit equal to that attack's <b>D</b> are <b>destroyed</b>.</li></ul>\nYour opponent repeats these steps until there are no wounds to resolve, or until your <k>POXWALKERS</k> unit is <b>destroyed</b> (whichever happens first). When your <k>POXWALKERS</k> unit is <b>destroyed</b>, the attack sequence continues for any remaining attacks."
       },
       "fluff": {
         "en": "Lacking even basic self-preservation instincts, Poxwalkers make excellent walking shields."
@@ -2432,39 +2432,6 @@
       "cardType": "enhancement"
     },
     {
-      "id": "6abab6c9-3670-5578-965c-07bd20c36659",
-      "name": {
-        "en": "Rejuvenating Swarm",
-        "de": "Schorfschwarm",
-        "es": "Enjambre rejuvenecedor",
-        "fr": "Essaim Revigorant",
-        "it": "Sciame Rinvigorente",
-        "ja": "再生の大群",
-        "ko": "재생 무리",
-        "zh": "回复虫群"
-      },
-      "cost": "20",
-      "keywords": ["Infantry", "Death Guard"],
-      "excludes": ["Terminator"],
-      "equipableByNonCharacter": false,
-      "description": {
-        "en": "<k>Death Guard Infantry</k> model only (excluding <k>Terminator</k> models). Attacks that target this unit with a <b>S</b> greater than this unit’s <b>T</b> have -1 to <b>wound rolls</b>.",
-        "de": "Nur für ein <k>Death</k>-<k>Guard</k>-<k>Infanterie</k>-Modell (ausgenommen <k>Terminator</k>-Modelle). Attacken gegen diese Einheit, deren <b>S</b> höher ist als der <b>W</b> dieser Einheit, haben -1 auf <b>Verwundungswürfe</b>.",
-        "es": "Solo miniatura <k>Infantería Guardia de la Muerte</k> (salvo <k>Exterminador</k>). Los ataques que tomen como blanco esta unidad con una <b>F</b> mayor que la <b>R</b> de esta unidad tienen -1 a las <b>tiradas para herir</b>.",
-        "fr": "Figurine d’<k>Infanterie</k> de la <k>Death Guard</k> seulement (figurines de <k>Terminator</k> exclues). Les attaques qui ciblent cette unité avec une <b>F</b> supérieure à son <b>E</b> ont -1 aux <b>jets de blessure</b>.",
-        "it": "Solo modelli di <k>Fanteria</k> della <k>Death Guard</k> (esclusi i modelli <k>Terminator</k>). Gli attacchi che hanno come bersaglio questa unità e che hanno una <b>Fo</b> maggiore della <b>R</b> di questa unità hanno -1 ai <b>tiri per ferire</b>.",
-        "ja": "<k>デスガード・インファントリー</k>・兵のみ（<k>ターミネイター</k>・兵を除く）。このユニットを対象とした攻撃の<b>【攻】</b>が、このユニットの<b>【耐】</b>を上回っている場合、その攻撃の<b>ウーンズロール</b>は-1の修正を受ける。",
-        "ko": "<k>데스 가드 보병</k> 모델(<k>터미네이터</k> 모델 제외) 전용. 이 유닛을 대상으로 지정한 공격의 <b>위력</b>이 이 유닛의 <b>내구</b>보다 높다면, 그 공격에 <b>타격 굴림</b> -1을 적용합니다.",
-        "zh": "仅限<k>死亡守卫步兵</k>模型（<k>终结者</k>模型除外）。如果针对该单位进行的攻击的 <b>S</b> 属性大于该单位的 <b>T</b> 属性，那么攻击的<b>致伤掷骰</b>结果 -1。"
-      },
-      "faction_id": "19176137-2faa-4d6e-adb4-2572510032b7",
-      "detachment": "Paragons of Putrescence",
-      "detachment_id": "39484a39-656d-4552-9eff-acbd524e4f5e",
-      "detachment_faction": "Death Guard",
-      "source": "40k-11e",
-      "cardType": "enhancement"
-    },
-    {
       "id": "17b153b8-ddf4-5646-8179-5b009f3a1029",
       "name": {
         "en": "Host of the Hybridised Pox",
@@ -2476,7 +2443,7 @@
         "ko": "혼종 역병 군단",
         "zh": "混合瘟疫宿主"
       },
-      "cost": "40",
+      "cost": "25",
       "keywords": ["Infantry", "Death Guard"],
       "excludes": [],
       "equipableByNonCharacter": false,
@@ -2489,6 +2456,39 @@
         "ja": "<k>デスガード・インファントリー</k>・兵のみ。（アーミーごとに、バトル中1回限り）自軍側指揮フェイズ中、自軍はこのアビリティを使用できる。使用した場合、<b>『ナーグル神の恩寵』</b>（<b>『コデックス：デスガード』</b>参照）に記されている<b>疫病</b>を1個選択する。このバトル終了時まで、このユニットの<b>感染範囲</b>内にいる敵ユニットは、自軍が選択した<b>疫病</b>に加え、ここで選択した<b>疫病</b>の効果も受ける。",
         "ko": "<k>데스 가드 보병</k> 모델 전용. (군대를 통틀어 전투당 한 번) 플레이어의 지휘 페이즈에, 이 능력을 사용할 수 있습니다. 그렇게 할 경우, <b>너글의 은총</b>에 수록된 <b>질병</b> 하나를 선택합니다(<i>코덱스: 데스 가드</i> 참고). 전투가 종료될 때까지 이 유닛의 <b>전염 범위</b> 내에 있는 적 유닛은 그 <b>질병</b>과 플레이어의 군대가 선택한 <b>질병</b>의 효과를 <u>모두</u> 보유합니다.",
         "zh": "仅限<k>死亡守卫步兵</k>模型。(每支军队，每场战斗限一次）在己方指挥阶段中，您可以使用本技能。若使用，那么选择<b>纳垢赠礼</b>中的一个<b>瘟疫</b>（参见<i>《圣典：死亡守卫》</i>)。直到战斗结束前，除了您为军队选择的<b>瘟疫</b>以外，位于该单位<b>感染范围</b>内的敌方单位还将受到被选择<b>瘟疫</b>的效果影响。"
+      },
+      "faction_id": "19176137-2faa-4d6e-adb4-2572510032b7",
+      "detachment": "Paragons of Putrescence",
+      "detachment_id": "39484a39-656d-4552-9eff-acbd524e4f5e",
+      "detachment_faction": "Death Guard",
+      "source": "40k-11e",
+      "cardType": "enhancement"
+    },
+    {
+      "id": "6abab6c9-3670-5578-965c-07bd20c36659",
+      "name": {
+        "en": "Rejuvenating Swarm",
+        "de": "Schorfschwarm",
+        "es": "Enjambre rejuvenecedor",
+        "fr": "Essaim Revigorant",
+        "it": "Sciame Rinvigorente",
+        "ja": "再生の大群",
+        "ko": "재생 무리",
+        "zh": "回复虫群"
+      },
+      "cost": "30",
+      "keywords": ["Infantry", "Death Guard"],
+      "excludes": ["Terminator"],
+      "equipableByNonCharacter": false,
+      "description": {
+        "en": "<k>Death Guard Infantry</k> model only (excluding <k>Terminator</k> models). Attacks that target this unit with a <b>S</b> greater than this unit’s <b>T</b> have -1 to <b>wound rolls</b>.",
+        "de": "Nur für ein <k>Death</k>-<k>Guard</k>-<k>Infanterie</k>-Modell (ausgenommen <k>Terminator</k>-Modelle). Attacken gegen diese Einheit, deren <b>S</b> höher ist als der <b>W</b> dieser Einheit, haben -1 auf <b>Verwundungswürfe</b>.",
+        "es": "Solo miniatura <k>Infantería Guardia de la Muerte</k> (salvo <k>Exterminador</k>). Los ataques que tomen como blanco esta unidad con una <b>F</b> mayor que la <b>R</b> de esta unidad tienen -1 a las <b>tiradas para herir</b>.",
+        "fr": "Figurine d’<k>Infanterie</k> de la <k>Death Guard</k> seulement (figurines de <k>Terminator</k> exclues). Les attaques qui ciblent cette unité avec une <b>F</b> supérieure à son <b>E</b> ont -1 aux <b>jets de blessure</b>.",
+        "it": "Solo modelli di <k>Fanteria</k> della <k>Death Guard</k> (esclusi i modelli <k>Terminator</k>). Gli attacchi che hanno come bersaglio questa unità e che hanno una <b>Fo</b> maggiore della <b>R</b> di questa unità hanno -1 ai <b>tiri per ferire</b>.",
+        "ja": "<k>デスガード・インファントリー</k>・兵のみ（<k>ターミネイター</k>・兵を除く）。このユニットを対象とした攻撃の<b>【攻】</b>が、このユニットの<b>【耐】</b>を上回っている場合、その攻撃の<b>ウーンズロール</b>は-1の修正を受ける。",
+        "ko": "<k>데스 가드 보병</k> 모델(<k>터미네이터</k> 모델 제외) 전용. 이 유닛을 대상으로 지정한 공격의 <b>위력</b>이 이 유닛의 <b>내구</b>보다 높다면, 그 공격에 <b>타격 굴림</b> -1을 적용합니다.",
+        "zh": "仅限<k>死亡守卫步兵</k>模型（<k>终结者</k>模型除外）。如果针对该单位进行的攻击的 <b>S</b> 属性大于该单位的 <b>T</b> 属性，那么攻击的<b>致伤掷骰</b>结果 -1。"
       },
       "faction_id": "19176137-2faa-4d6e-adb4-2572510032b7",
       "detachment": "Paragons of Putrescence",
@@ -2711,7 +2711,7 @@
       "name": {
         "en": "Cornucophagus"
       },
-      "cost": "35",
+      "cost": "20",
       "keywords": ["Lord of Poxes"],
       "excludes": [],
       "equipableByNonCharacter": false,
@@ -3461,7 +3461,7 @@
       },
       "points": [
         {
-          "cost": "370",
+          "cost": "390",
           "models": "10",
           "keyword": null,
           "faction": null,
@@ -4858,7 +4858,7 @@
       },
       "points": [
         {
-          "cost": "75",
+          "cost": "85",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -5213,6 +5213,11 @@
             "name": {
               "en": "Nurgle’s Gift (Aura)"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -5233,10 +5238,10 @@
           },
           {
             "name": {
-              "en": "Fevered Strategist"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when a friendly **DEATH GUARD** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {
@@ -5274,7 +5279,7 @@
       },
       "points": [
         {
-          "cost": "185",
+          "cost": "170",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -5443,6 +5448,11 @@
           {
             "name": {
               "en": "Nurgle’s Gift (Aura)"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -6235,7 +6245,7 @@
               "name": {
                 "en": "Hades lascannon"
               },
-              "cost": "15"
+              "cost": "10"
             },
             {
               "name": {
@@ -6260,7 +6270,7 @@
               "name": {
                 "en": "Hades lascannon"
               },
-              "cost": "15"
+              "cost": "10"
             },
             {
               "name": {
@@ -7696,6 +7706,11 @@
             "name": {
               "en": "Nurgle’s Gift (Aura)"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -7724,7 +7739,7 @@
               "en": "Unholy Resilience"
             },
             "description": {
-              "en": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle."
+              "en": "(Once per battle, per unit) When a friendly model with this ability is <b>destroyed</b>, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was <b>destroyed</b>, <b>unengaged</b>, with 3 wounds remaining."
             }
           }
         ],
@@ -7921,6 +7936,11 @@
           {
             "name": {
               "en": "Nurgle’s Gift (Aura)"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -8150,6 +8170,11 @@
           {
             "name": {
               "en": "Nurgle’s Gift (Aura)"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -8457,7 +8482,7 @@
       },
       "points": [
         {
-          "cost": "60",
+          "cost": "75",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -8491,6 +8516,10 @@
           ]
         }
       ],
+      "additionalCost": {
+        "cost": "10",
+        "afterSelections": 2
+      },
       "leader": {
         "en": "This model can be attached to the following units:  ■ **PLAGUE MARINES** ■ **POXWALKERS**",
         "de": "Dieses Modell kann sich den folgenden Einheiten anschließen:  ■ **PLAGUE MARINES** ■ **POXWALKERS**",
@@ -8882,6 +8911,11 @@
             "name": {
               "en": "Nurgle’s Gift (Aura)"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -8995,7 +9029,7 @@
       },
       "points": [
         {
-          "cost": "375",
+          "cost": "390",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9244,7 +9278,7 @@
           "detachment": null
         },
         {
-          "cost": "95",
+          "cost": "105",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9283,7 +9317,11 @@
             }
           ]
         }
-      ]
+      ],
+      "additionalCost": {
+        "cost": "10",
+        "afterSelections": 2
+      }
     },
     {
       "id": "d1cbfd48-6aed-5140-ad04-6f047ad5565e",
@@ -9872,7 +9910,7 @@
       },
       "points": [
         {
-          "cost": "175",
+          "cost": "190",
           "models": "10",
           "keyword": null,
           "faction": null,
@@ -9886,7 +9924,7 @@
           "detachment": null
         },
         {
-          "cost": "90",
+          "cost": "100",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -10710,7 +10748,7 @@
       },
       "points": [
         {
-          "cost": "130",
+          "cost": "140",
           "models": "20",
           "keyword": null,
           "faction": null,
@@ -11097,6 +11135,11 @@
             "name": {
               "en": "Nurgle’s Gift (Aura)"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -11155,7 +11198,7 @@
       },
       "points": [
         {
-          "cost": "90",
+          "cost": "105",
           "models": "1",
           "keyword": null,
           "faction": null,

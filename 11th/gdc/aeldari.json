@@ -6,8 +6,8 @@
     "banner": "#0a353a",
     "header": "#347379"
   },
-  "compatibleDataVersion": 995,
-  "updated": "2026-10-16T18:38:18.146Z",
+  "compatibleDataVersion": 1008,
+  "updated": "2026-12-10T10:06:30.065Z",
   "parent_id": null,
   "parent_name": null,
   "rules": {
@@ -294,7 +294,7 @@
                 "order": 3,
                 "type": "text",
                 "text": {
-                  "en": "At the end of your opponent’s Shooting phase, if one or more **YNNARI** units from your army were destroyed this phase, select one **YNNARI INFANTRY** or **YNNARI MOUNTED** unit from your army that was within 6\" of your destroyed unit. That unit can make a Normal move of up to D6+1\"."
+                  "en": "At the end of your opponent’s Shooting phase, if one or more <k>YNNARI</k> units from your army were destroyed this phase, select one <k>YNNARI INFANTRY</k> or <k>YNNARI MOUNTED</k> unit from your army that was within 6\" of your destroyed unit. That unit can make a normal move of up to 7”."
                 }
               },
               {
@@ -2341,6 +2341,33 @@
       "source": "40k-11e"
     },
     {
+      "id": "0c49e0d7-7335-524f-985e-e64ce4b1ded0",
+      "name": {
+        "en": "Parting the Veil"
+      },
+      "cost": 1,
+      "turn": "either",
+      "type": "Strategic Ploy",
+      "phase": ["fight"],
+      "target": {
+        "en": "One **YNNARI** unit from your army that was selected as the target of one or more of the attacking unit’s attacks."
+      },
+      "when": {
+        "en": "Fight phase, just after an enemy unit has selected its targets."
+      },
+      "effect": {
+        "en": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+      },
+      "fluff": {
+        "en": "In the moment of transcendent glory, before the Ynnari give their essence to their god, they fight harder than ever to take the foe with them to death."
+      },
+      "faction_id": "2cb72f92-bfc7-4d2c-a183-b2bff6b26bfc",
+      "detachment": "Devoted of Ynnead",
+      "detachment_id": "3b0ed811-f339-4f72-ba0b-532a04a18089",
+      "detachment_faction": "Asuryani",
+      "source": "40k-11e"
+    },
+    {
       "id": "0bbbac8c-1177-5564-b5c7-8cd39f566655",
       "name": {
         "en": "Death Answers Death"
@@ -2937,33 +2964,6 @@
       "faction_id": "2cb72f92-bfc7-4d2c-a183-b2bff6b26bfc",
       "detachment": "Aspect Host",
       "detachment_id": "fc9dead1-222d-4925-bf9c-ba18c4121f50",
-      "detachment_faction": "Asuryani",
-      "source": "40k-11e"
-    },
-    {
-      "id": "0c49e0d7-7335-524f-985e-e64ce4b1ded0",
-      "name": {
-        "en": "Parting the Veil"
-      },
-      "cost": 2,
-      "turn": "either",
-      "type": "Strategic Ploy",
-      "phase": ["fight"],
-      "target": {
-        "en": "One **YNNARI** unit from your army that was selected as the target of one or more of the attacking unit’s attacks."
-      },
-      "when": {
-        "en": "Fight phase, just after an enemy unit has selected its targets."
-      },
-      "effect": {
-        "en": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
-      },
-      "fluff": {
-        "en": "In the moment of transcendent glory, before the Ynnari give their essence to their god, they fight harder than ever to take the foe with them to death."
-      },
-      "faction_id": "2cb72f92-bfc7-4d2c-a183-b2bff6b26bfc",
-      "detachment": "Devoted of Ynnead",
-      "detachment_id": "3b0ed811-f339-4f72-ba0b-532a04a18089",
       "detachment_faction": "Asuryani",
       "source": "40k-11e"
     },
@@ -5012,7 +5012,7 @@
       },
       "points": [
         {
-          "cost": "135",
+          "cost": "125",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -5268,6 +5268,11 @@
             "name": {
               "en": "Battle Focus"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -5288,10 +5293,10 @@
           },
           {
             "name": {
-              "en": "Path of Command"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           }
         ],
@@ -5689,6 +5694,11 @@
             "name": {
               "en": "Battle Focus"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -5714,10 +5724,10 @@
           },
           {
             "name": {
-              "en": "Path of Command"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           }
         ],
@@ -6557,6 +6567,9 @@
           "en": "None"
         }
       ],
+      "baseSize": {
+        "en": "75x42mm Oval Base"
+      },
       "points": [
         {
           "cost": "70",
@@ -6926,7 +6939,7 @@
           "detachment": null
         },
         {
-          "cost": "75",
+          "cost": "70",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -7868,28 +7881,28 @@
       },
       "points": [
         {
-          "cost": "140",
+          "cost": "125",
           "models": "8",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "140",
+          "cost": "125",
           "models": "7",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "140",
+          "cost": "125",
           "models": "6",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "140",
+          "cost": "125",
           "models": "13",
           "keyword": null,
           "faction": null,
@@ -8330,7 +8343,7 @@
       },
       "points": [
         {
-          "cost": "160",
+          "cost": "145",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9086,7 +9099,7 @@
       },
       "points": [
         {
-          "cost": "65",
+          "cost": "60",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -9770,6 +9783,9 @@
           "zh": "该单位中每有 3 个模型，该单位便可装备 2 矫龙。"
         }
       ],
+      "baseSize": {
+        "en": "75x42mm Oval Base"
+      },
       "points": [
         {
           "cost": "180",
@@ -10064,6 +10080,11 @@
             "name": {
               "en": "Battle Focus"
             }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
+            }
           }
         ],
         "core": [
@@ -10076,10 +10097,10 @@
         "other": [
           {
             "name": {
-              "en": "Diviner of Futures"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           },
           {
@@ -10117,7 +10138,7 @@
       },
       "points": [
         {
-          "cost": "120",
+          "cost": "110",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -11708,7 +11729,7 @@
       },
       "points": [
         {
-          "cost": "150",
+          "cost": "140",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -11754,7 +11775,11 @@
             }
           ]
         }
-      ]
+      ],
+      "additionalCost": {
+        "cost": "10",
+        "afterSelections": 2
+      }
     },
     {
       "id": "147ca91a-b950-53fd-988f-b9f657b1f38f",
@@ -12485,7 +12510,7 @@
       },
       "points": [
         {
-          "cost": "155",
+          "cost": "140",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -13591,6 +13616,9 @@
           "en": "None"
         }
       ],
+      "baseSize": {
+        "en": "75x42mm Oval Base"
+      },
       "points": [
         {
           "cost": "75",
@@ -14096,7 +14124,7 @@
       },
       "points": [
         {
-          "cost": "100",
+          "cost": "90",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -14327,7 +14355,7 @@
       },
       "points": [
         {
-          "cost": "165",
+          "cost": "155",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -14928,6 +14956,11 @@
           {
             "name": {
               "en": "Battle Focus"
+            }
+          },
+          {
+            "name": {
+              "en": "Strategic Commander"
             }
           }
         ],
@@ -16584,7 +16617,7 @@
           "detachment": null
         },
         {
-          "cost": "90",
+          "cost": "85",
           "models": "3",
           "keyword": null,
           "faction": null,
@@ -16827,14 +16860,14 @@
       },
       "points": [
         {
-          "cost": "180",
+          "cost": "160",
           "models": "4",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "90",
+          "cost": "80",
           "models": "2",
           "keyword": null,
           "faction": null,
@@ -17074,7 +17107,7 @@
       },
       "points": [
         {
-          "cost": "105",
+          "cost": "95",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -17460,7 +17493,7 @@
               "en": "Hallucinogen Grenades"
             },
             "description": {
-              "en": "At the start of your opponent’s Shooting phase, this unit can use this ability. If it does, select one **AELDARI INFANTRY** unit from your army visible to and within 36” of this unit: until the end of the phase, that unit has the Stealth ability."
+              "en": "In your Shooting phase, when this unit has shot, select up to one enemy unit (excluding <k>MONSTER/VEHICLE</k> units) hit by those Starfang Grenade Launcher attacks. That enemy unit is <b>hallucinating</b> until the start of your next turn: \n<ul><li>While a unit is <b>hallucinating</b>, that unit’s ranged attacks have ‑6\" <b>R</b> (to a minimum of 6\" <b>R</b>).'</li></ul>"
             }
           }
         ]
@@ -17693,6 +17726,14 @@
             },
             "description": {
               "en": "At the end of the Fight phase, if there are no models currently embarked within this **TRANSPORT**, you can select one friendly **HARLEQUINS INFANTRY** unit that has 6 or fewer models that is wholly within 6\" of this **TRANSPORT**. Unless that unit is within Engagement Range of one or more enemy units, it can embark within this **TRANSPORT**. That unit can embark within this **TRANSPORT** in a turn it disembarked from this **TRANSPORT**."
+            }
+          },
+          {
+            "name": {
+              "en": "Acrobatic Escape"
+            },
+            "description": {
+              "en": "When a unit embarked within this unit is selected to make an <b>emergency disembark move</b>, +1 to those <b>hazard rolls</b>."
             }
           }
         ],
@@ -18065,6 +18106,9 @@
           "en": "None"
         }
       ],
+      "baseSize": {
+        "en": "75x42mm Oval Base"
+      },
       "points": [
         {
           "cost": "55",
@@ -18723,14 +18767,14 @@
       },
       "points": [
         {
-          "cost": "145",
+          "cost": "130",
           "models": "10",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "75",
+          "cost": "70",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -19104,7 +19148,7 @@
           "detachment": null
         },
         {
-          "cost": "95",
+          "cost": "90",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -19940,28 +19984,28 @@
       },
       "points": [
         {
-          "cost": "205",
+          "cost": "180",
           "models": "12",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "190",
+          "cost": "175",
           "models": "11",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "100",
+          "cost": "90",
           "models": "6",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "85",
+          "cost": "75",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -20817,7 +20861,7 @@
       },
       "points": [
         {
-          "cost": "115",
+          "cost": "105",
           "models": "1",
           "keyword": null,
           "faction": null,
@@ -21055,7 +21099,7 @@
               "en": "Harassment Fire"
             },
             "description": {
-              "en": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+              "en": "In your Shooting phase, when this unit has shot, if this unit is <b>unengaged</b>, you can use this ability. If you do:<ul><li>This unit can make a <b>normal move</b> of up to D6\".</li><li>This unit is not <b>eligible to declare a charge</b> until the end of the turn.'</li></ul>"
             }
           }
         ]
@@ -21624,7 +21668,7 @@
             },
             "isPsychic": true,
             "description": {
-              "en": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 2 from the Charge roll."
+              "en": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 1 from the Charge roll."
             }
           },
           {
@@ -22649,14 +22693,14 @@
       },
       "points": [
         {
-          "cost": "200",
+          "cost": "190",
           "models": "10",
           "keyword": null,
           "faction": null,
           "detachment": null
         },
         {
-          "cost": "105",
+          "cost": "100",
           "models": "5",
           "keyword": null,
           "faction": null,
@@ -23128,7 +23172,7 @@
         "afterSelections": 3
       },
       "transport": {
-        "en": "This model has a transport capacity of 12 **ASURYANI INFANTRY** models. Each **WRAITH CONSTRUCT** model takes the space of 2 models. It cannot transport **JUMP PACK** models or **YNNARI** models (excluding **ASURYANI**, **YVRAINE** and **THE VISARCH** models)."
+        "en": "This model has a <b>transport capacity</b> of 12 <k>AELDARI INFANTRY</k> models. It cannot transport <k>JUMP PACK</k> models, and it cannot transport <k>YNNARI</k> models (excluding <k>ASURYANI/YVRAINE/THE VISARCH</k> models). Each <k>WRAITH CONSTRUCT</k> model takes up the space of 2 models."
       }
     },
     {
@@ -23827,11 +23871,11 @@
                 "en": "Heavy wraithcannon"
               },
               "range": "36\"",
-              "attacks": "D3",
+              "attacks": "2",
               "skill": "3+",
               "strength": "20",
               "ap": "-4",
-              "damage": "2D6",
+              "damage": "D6+4",
               "keywords": ["Devastating Wounds"]
             }
           ]
@@ -23859,12 +23903,12 @@
                 "en": "Suncannon"
               },
               "range": "48\"",
-              "attacks": "D6+4",
+              "attacks": "8",
               "skill": "3+",
               "strength": "10",
               "ap": "-3",
               "damage": "3",
-              "keywords": ["Blast"]
+              "keywords": ["BLAST 2"]
             }
           ]
         },
@@ -23945,10 +23989,10 @@
           },
           {
             "name": {
-              "en": "Point‐blank Devastation"
+              "en": "Relentless Fusillade"
             },
             "description": {
-              "en": "Each time this model’s heavy wraithcannon or suncannon targets a unit within half range, you can re‐roll the dice to determine the number of attacks made."
+              "en": "When this unit is selected to make a <b>fall-back move</b>, that <b>fall-back move</b> does not prevent this unit from being <b>eligible to shoot</b>."
             }
           }
         ],
@@ -24184,11 +24228,11 @@
                 "en": "Heavy wraithcannon"
               },
               "range": "36\"",
-              "attacks": "D3",
+              "attacks": "2",
               "skill": "3+",
               "strength": "20",
               "ap": "-4",
-              "damage": "2D6",
+              "damage": "D6+4",
               "keywords": ["Devastating Wounds"]
             }
           ]
@@ -24247,27 +24291,15 @@
           "profiles": [
             {
               "name": {
-                "en": "Titanic ghostglaive – Sweep"
+                "en": "Titanic ghostglaive"
               },
               "range": "Melee",
-              "attacks": "15",
+              "attacks": "8",
               "skill": "3+",
-              "strength": "8",
-              "ap": "-2",
-              "damage": "2",
-              "keywords": []
-            },
-            {
-              "name": {
-                "en": "Titanic ghostglaive – Strike"
-              },
-              "range": "Melee",
-              "attacks": "5",
-              "skill": "3+",
-              "strength": "16",
+              "strength": "14",
               "ap": "-3",
-              "damage": "6",
-              "keywords": []
+              "damage": "5",
+              "keywords": ["DEVASTATING WOUNDS", "CLEAVE 2"]
             }
           ]
         }
@@ -24936,10 +24968,10 @@
           },
           {
             "name": {
-              "en": "Reborn Mastermind"
+              "en": "Tactical Leader (Once per battle round, per army)"
             },
             "description": {
-              "en": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+              "en": "When you target this unit with a <b>core stratagem</b>, that use is -1 CP."
             }
           }
         ],
@@ -25117,27 +25149,27 @@
           "profiles": [
             {
               "name": {
+                "en": "Demiklaives – Single blade"
+              },
+              "range": "Melee",
+              "attacks": "4",
+              "skill": "3+",
+              "strength": "5",
+              "ap": "-2",
+              "damage": "2",
+              "keywords": []
+            },
+            {
+              "name": {
                 "en": "Demiklaives – Dual blades"
               },
               "range": "Melee",
               "attacks": "6",
               "skill": "3+",
               "strength": "4",
-              "ap": "-1",
+              "ap": "-2",
               "damage": "1",
               "keywords": ["Twin-linked"]
-            },
-            {
-              "name": {
-                "en": "Demiklaives – Single blade"
-              },
-              "range": "Melee",
-              "attacks": "3",
-              "skill": "3+",
-              "strength": "4",
-              "ap": "-2",
-              "damage": "2",
-              "keywords": []
             }
           ]
         },
@@ -25150,7 +25182,7 @@
               "range": "Melee",
               "attacks": "3",
               "skill": "3+",
-              "strength": "4",
+              "strength": "5",
               "ap": "-2",
               "damage": "2",
               "keywords": []
@@ -27217,7 +27249,7 @@
               "en": "Herald of Ynnead"
             },
             "description": {
-              "en": "**Herald of Ynnead:** At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly **AELDARI** model makes an attack that targets that unit, you can re‐roll a Wound roll of 1."
+              "en": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly <k>AELDARI</k> model makes an attack that targets that unit, that model’s attacks can:<ul><li>Re‑roll <b>hit rolls</b> of 1.</li>\n<li>Re‑roll <b>wound rolls</b> of 1.</li></ul>"
             }
           }
         ],
