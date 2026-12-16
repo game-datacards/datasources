@@ -8,8 +8,8 @@
     "banner": "#2a1a1a",
     "header": "#2a1a1a"
   },
-  "updated": "2026-12-09T12:05:11.072Z",
-  "compatibleDataVersion": 507,
+  "updated": "2026-12-16T16:22:34.744Z",
+  "compatibleDataVersion": 514,
   "warscrolls": [
     {
       "id": "c987854f-52b9-582e-a2c5-d6c36b332b1d",
@@ -118,7 +118,7 @@
         "wizard": null,
         "priest": "1"
       },
-      "points": 130,
+      "points": 140,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -661,7 +661,7 @@
         "wizard": "2",
         "priest": null
       },
-      "points": 290,
+      "points": 270,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -953,7 +953,7 @@
         "wizard": "2",
         "priest": null
       },
-      "points": 380,
+      "points": 360,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1155,7 +1155,7 @@
         "wizard": null,
         "priest": "1"
       },
-      "points": 140,
+      "points": 150,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1340,7 +1340,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 170,
+      "points": 150,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1977,7 +1977,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 150,
+      "points": 140,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -2133,7 +2133,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 110,
+      "points": 120,
       "modelCount": 14,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -2278,7 +2278,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 190,
+      "points": 180,
       "modelCount": 2,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -2863,7 +2863,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 140,
+      "points": 150,
       "modelCount": 5,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -2938,7 +2938,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 180,
+      "points": 170,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -3700,13 +3700,13 @@
       "rules": [
         {
           "name": "Denizens of the Garden",
-          "phase": "combatPhase",
-          "phaseDetails": "Passive",
-          "icon": "offensive",
+          "phase": "endOfTurn",
+          "phaseDetails": "Once Per Turn (Army), Reaction: You declared the 'Power Through' command for a friendly **MAGGOTKIN OF NURGLE** unit",
+          "icon": "movement",
           "declare": null,
-          "effect": "**Companion** weapons used by friendly **MAGGOTKIN OF NURGLE** units have **Crit (2 Hits)**.",
+          "effect": "Pick a friendly **MAGGOTKIN OF NURGLE CAVALRY** or **BEAST** unit to be **frolicking**. After that ‘Power Through’ command has been resolved, the **frolicking** unit can immediately use the ‘Power Through’ command without any command points being spent. When it does so, the target of that command does not have to have a lower Health characteristic.",
           "cpCost": null,
-          "isReaction": false
+          "isReaction": true
         }
       ]
     },
@@ -3723,12 +3723,12 @@
         {
           "name": "Filth-laden Daemonic Blooms",
           "phase": "movementPhase",
-          "phaseDetails": "Passive",
+          "phaseDetails": "Reaction: You declared a **RUN** ability for a friendly **MAGGOTKIN OF NURGLE** unit",
           "icon": "movement",
           "declare": null,
-          "effect": "Each time you make a run roll for a friendly non-**MONSTER MAGGOTKIN OF NURGLE DAEMON** unit, you can change that roll to a 4.",
+          "effect": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
           "cpCost": null,
-          "isReaction": false
+          "isReaction": true
         }
       ]
     },
@@ -3745,10 +3745,10 @@
         {
           "name": "Vectors of Contagion",
           "phase": "endOfTurn",
-          "phaseDetails": "Passive",
+          "phaseDetails": "Once Per Turn (Army), End of Any Turn",
           "icon": "control",
-          "declare": null,
-          "effect": "Add 5 to the control scores of friendly non-**HERO ROTBRINGERS** units while they are wholly within 12\" of any friendly **MAGGOTKIN OF NURGLE DAEMON** units.",
+          "declare": "Pick a **DISEASED** enemy unit that is in combat with a both a friendly **ROTBRINGERS** unit and a friendly **MAGGOTKIN OF NURGLE DAEMON** unit to be the target.",
+          "effect": "For the rest of the turn, the target has a maximum control score of 1.",
           "cpCost": null,
           "isReaction": false
         }
@@ -4504,7 +4504,7 @@
         "cardType": "Enhancement",
         "enhancementType": "heroicTraits",
         "source": "aos-4e",
-        "points": null,
+        "points": 20,
         "phase": "combatPhase",
         "phaseDetails": "Any Combat Phase",
         "icon": "offensive",

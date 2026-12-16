@@ -3,8 +3,8 @@
   "name": "General's Handbook 2026-27",
   "cardType": "Battlepack",
   "source": "aos-4e",
-  "updated": "2026-12-09T12:05:51.835Z",
-  "compatibleDataVersion": 507,
+  "updated": "2026-12-16T16:24:11.033Z",
+  "compatibleDataVersion": 514,
   "description": "War spreads across the Great Parch of Aqshy like an unstoppable inferno. Skaven swarm out from the twisted hellscape of the Gnaw, eager to corrupt and despoil. The lands that border the Heartblood Sea are subjected to near-constant raids from blood-crazed killers, whilst the smoke from corpse-fires and ruined war engines rises over the Snow Peaks.",
   "battleTacticsCardLimit": 2,
   "armyBuilder": {
@@ -1240,6 +1240,40 @@
       ]
     },
     {
+      "id": "9e18d973-2850-5e5a-b7f4-b21c38f22bd2",
+      "name": "Scorched Earth",
+      "cardType": "BattleTacticCard",
+      "source": "aos-4e",
+      "lore": "The time for the precise excision of your enemies from this place has ended; the time for the purge has come. Let flame be your sword. Burn it all.",
+      "rulesText": "You can use the following ability:\n\nOnce Per Turn (Army), End of Your Turn\n**SET ABLAZE**\n**Declare:** Pick up to 3 friendly units that have not used an **ATTACK** ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non‑**FACTION TERRAIN** terrain feature or objective which that unit is contesting to be a target.\n**Effect:** For the rest of the battle, you have set the target **ablaze**.",
+      "tactics": [
+        {
+          "id": "2fd69e98-db9e-5cb8-918f-b832192884fe",
+          "name": "Ignite",
+          "tacticType": "strike",
+          "lore": "The fuel is the enemy; the spark is our wrath!",
+          "rulesText": "You complete this battle tactic at the end of your turn if you control every Place of Power on the battlefield and you have used the ‘Activate Place of Power’ ability this turn.",
+          "victoryPoints": 5
+        },
+        {
+          "id": "f2536b24-74a1-54aa-952b-ba552b8678d1",
+          "name": "Smoulder",
+          "tacticType": "affray",
+          "lore": "Let the embers of your discontent be stoked by your rising fury.",
+          "rulesText": "You complete this battle tactic at the end of your turn if there are 3 different terrain features or objectives that you have set **ablaze** and at least 2 are not within friendly territory.",
+          "victoryPoints": 5
+        },
+        {
+          "id": "037c43c0-bf18-53e7-8ba9-b1a3cfd4790c",
+          "name": "Incinerate",
+          "tacticType": "domination",
+          "lore": "Rejoice as the enemy’s works are consumed in the flames!",
+          "rulesText": "You complete this battle tactic at the end of your turn if every non‑**FACTION TERRAIN** terrain features and objectives that are not within friendly territory have been set **ablaze** by you.",
+          "victoryPoints": 5
+        }
+      ]
+    },
+    {
       "id": "a7d0cd09-c622-5a5d-b0e4-9ce434786f17",
       "name": "Siege of Ashes",
       "cardType": "BattleTacticCard",
@@ -1976,6 +2010,50 @@
               "type": "loreAccordion",
               "title": "Lore",
               "text": "As raging fire and death threatens to consume all, a hero will arise and a legend will be born."
+            }
+          ]
+        },
+        {
+          "id": "f0d77448-4a75-5517-828a-63be68f55ac2",
+          "title": "Battle Tactics Card - Scorched Earth",
+          "subtitle": null,
+          "containerType": "standard",
+          "components": [
+            {
+              "type": "text",
+              "text": "You can use the following ability:"
+            },
+            {
+              "type": "ability",
+              "ability": {
+                "id": "00916531-6eeb-526a-bb76-866f19800041",
+                "name": "Set Ablaze",
+                "phase": "endOfTurn",
+                "phaseDetails": "Once Per Turn (Army), End of Your Turn",
+                "icon": "special",
+                "cpCost": null,
+                "declare": "Pick up to 3 friendly units that have not used an **ATTACK** ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non‑**FACTION TERRAIN** terrain feature or objective which that unit is contesting to be a target.",
+                "effect": "For the rest of the battle, you have set the target **ablaze**.",
+                "usedBy": null,
+                "additionalRulesText": null
+              }
+            },
+            {
+              "type": "battleTactic",
+              "battleTactic": "Smoulder"
+            },
+            {
+              "type": "battleTactic",
+              "battleTactic": "Ignite"
+            },
+            {
+              "type": "battleTactic",
+              "battleTactic": "Incinerate"
+            },
+            {
+              "type": "loreAccordion",
+              "title": "Lore",
+              "text": "The time for the precise excision of your enemies from this place has ended; the time for the purge has come. Let flame be your sword. Burn it all."
             }
           ]
         }

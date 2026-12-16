@@ -8,8 +8,8 @@
     "banner": "#1a1a2a",
     "header": "#1a1a2a"
   },
-  "updated": "2026-12-09T12:05:15.939Z",
-  "compatibleDataVersion": 507,
+  "updated": "2026-12-16T16:22:50.939Z",
+  "compatibleDataVersion": 514,
   "warscrolls": [
     {
       "id": "bdc5a6e9-9841-5b8d-aa32-8684aee1dcdb",
@@ -31,7 +31,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 150,
+      "points": 160,
       "modelCount": 8,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -66,14 +66,14 @@
         {
           "name": "Gut-wrenching Howl",
           "phase": "combatPhase",
-          "phaseDetails": "Any Combat Phase",
-          "icon": "defensive",
+          "phaseDetails": "Once Per Turn (Army), Any Combat Phase",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick an enemy unit in combat with this unit’s **Curseblood** to be the target.",
-          "effect": "Roll a dice. On a 4+, the target has **STRIKE-LAST** for the rest of the turn."
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. Add 1 to the roll for each **Curseblood** in this unit. On a 4+, the target has **STRIKE-LAST** for the rest of the turn."
         },
         {
           "name": "Creed of the Askurga Renkai",
@@ -283,7 +283,7 @@
         "wizard": "2",
         "priest": null
       },
-      "points": 200,
+      "points": 180,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -501,7 +501,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 210,
+      "points": 190,
       "modelCount": 5,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -836,7 +836,7 @@
         "wizard": "1",
         "priest": null
       },
-      "points": 210,
+      "points": 190,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -1210,7 +1210,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 90,
+      "points": 100,
       "modelCount": 3,
       "cannotBeReinforced": false,
       "isSpearhead": false,
@@ -1442,7 +1442,7 @@
         "wizard": "1",
         "priest": null
       },
-      "points": 100,
+      "points": 90,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2000,7 +2000,7 @@
         "wizard": "1",
         "priest": null
       },
-      "points": 210,
+      "points": 190,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2302,7 +2302,7 @@
         "wizard": "2",
         "priest": null
       },
-      "points": 450,
+      "points": 430,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2584,7 +2584,7 @@
         "wizard": "1",
         "priest": null
       },
-      "points": 250,
+      "points": 240,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -2963,7 +2963,7 @@
         "wizard": null,
         "priest": null
       },
-      "points": 290,
+      "points": 270,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -3360,7 +3360,7 @@
         "wizard": "2",
         "priest": null
       },
-      "points": 160,
+      "points": 140,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -3990,7 +3990,7 @@
         "wizard": "1",
         "priest": null
       },
-      "points": 140,
+      "points": 120,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -4054,7 +4054,7 @@
         "wizard": "1",
         "priest": null
       },
-      "points": 170,
+      "points": 150,
       "modelCount": 1,
       "cannotBeReinforced": true,
       "isSpearhead": false,
@@ -5077,7 +5077,7 @@
           "phaseDetails": "Passive",
           "icon": "offensive",
           "declare": null,
-          "effect": "Add 1 to the Rend characteristic of melee weapons used by friendly **DEATHRATTLE** units that charged in the same turn for attacks that target a unit that has fewer models than the attacking unit.",
+          "effect": "Attacks made by friendly **DEATHRATTLE** units that charged in the same turn score critical hits on unmodified hit rolls of 5+ if those attacks target an enemy unit in combat with another friendly **DEATHRATTLE** unit that charged in the same turn.",
           "cpCost": null,
           "isReaction": false
         }
@@ -5096,10 +5096,10 @@
         {
           "name": "Horror Unending",
           "phase": "heroPhase",
-          "phaseDetails": "Passive",
-          "icon": "special",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
+          "icon": "rallying",
           "declare": null,
-          "effect": "You can pick 1 additional target when using the ‘Deathly Invocation’ ability.",
+          "effect": "For the rest of the turn, each time a friendly unit is picked to be the target of the ‘Deathly Invocation’ ability, return a slain model to that unit (in addition to any returned by that ability). If that unit has a Health characteristic of 1, return D3 slain models to it instead.",
           "cpCost": null,
           "isReaction": false
         }
@@ -5905,7 +5905,7 @@
         "phaseDetails": "Passive",
         "icon": "special",
         "declare": null,
-        "effect": "Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
+        "effect": "Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
         "cpCost": null
       },
       {
