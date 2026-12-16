@@ -1,8 +1,8 @@
 {
   "id": "GENERIC",
   "name": "Generic",
-  "updated": "2026-12-09T12:05:20.155Z",
-  "compatibleDataVersion": 507,
+  "updated": "2026-12-16T16:23:04.884Z",
+  "compatibleDataVersion": 514,
   "warscrolls": [
     {
       "id": "57bda7b4-8efe-5720-a468-4bed354cc483",
@@ -64,34 +64,34 @@
           "effect": "Each time this **MANIFESTATION** is targeted by the ‘Banish Manifestation’ ability, if it would be banished, it is not banished. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points)."
         },
         {
-          "name": "Devourer of Magics",
-          "phase": "endOfTurn",
-          "phaseDetails": "End of Any Turn",
-          "icon": "defensive",
+          "name": "Inspired Ferocity",
+          "phase": "combatPhase",
+          "phaseDetails": "Any Combat Phase",
+          "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "If this **MANIFESTATION** destroyed any enemy **MANIFESTATIONS** this turn, **Heal (6)** this **MANIFESTATION**."
+          "effect": "If your opponent’s **fury level** is higher than yours, apply the effects below for the rest of the turn:\n\n•  Add 3 to the Attacks characteristic of this **MANIFESTATION**’s melee weapons.\n\n•  For each unmodified hit roll of 1 made for this **MANIFESTATION**’s combat attacks, allocate 2 damage points to this **MANIFESTATION** after that **FIGHT** ability has been resolved (ward rolls cannot be made for those damage points)."
         },
         {
-          "name": "Arcane Predator",
-          "phase": "chargePhase",
-          "phaseDetails": "Passive",
-          "icon": "movement",
+          "name": "Siphon Power",
+          "phase": "movementPhase",
+          "phaseDetails": "Your Movement Phase",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "You can add 1 to the number of dice rolled when making charge rolls for this **MANIFESTATION**, to a maximum of 3\", while it is within 18\" of any enemy **MANIFESTATIONS**, but if you do so, it must end the charge move within ½\" of an enemy **MANIFESTATION**."
+          "effect": "If this **MANIFESTATION** was not set up this turn and is within 3\" of a **Place of Power**, pick 1 of the effects below:\n\n***Savagery of Ghur:*** Until the start of your next turn, you can re-roll charge rolls for this **MANIFESTATION**.\n\n***Bones of Ghur:*** Until the start of your next turn, this **MANIFESTATION** has **WARD (5+)**.\n\n***Indignation of Ghur:*** Remove this **MANIFESTATION** from the battlefield, then set it up again within 3\" of a **Place of Power** and more than 9\" from all enemy units."
         }
       ],
       "summonedBy": {
         "spell": "Summon Krondspine Incarnate of Ghur",
         "lore": "Krondspine Incarnate",
-        "castingValue": 8
+        "castingValue": 7
       },
       "loadout": null,
       "baseSize": "130mm",
@@ -139,6 +139,18 @@
       },
       "abilities": [
         {
+          "name": "Circling Spheres",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
+          "icon": "special",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "A **Geminids of Uhl-Gysh** endless spell has 2 parts that must be set up within 1/2\" of each other.\n\nWhen a number of damage points equal to this **MANIFESTATION**'s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play.\n\nEach time this **MANIFESTATION** moves, both its parts must end that move within 1/2\" of each other.\n\nEach part of this **MANIFESTATION** is armed with **Tendrils of Light and Shadow**."
+        },
+        {
           "name": "Tendrils of Light and Shadow",
           "phase": "startOfTurn",
           "phaseDetails": "Passive",
@@ -148,19 +160,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Enemy units cannot use commands while they are within 3\" of either part of this **MANIFESTATION**."
-        },
-        {
-          "name": "Multiple Parts",
-          "phase": "startOfTurn",
-          "phaseDetails": "Passive",
-          "icon": "special",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play.\n\nEach time this **MANIFESTATION** moves, both its parts must end within 9\" of each other.\n\nEach part of this **MANIFESTATION** is armed with **Tendrils of Light and Shadow**."
+          "effect": "When this **MANIFESTATION** is set up on the battlefield, you must pick whether the **Tendril of Light** or the **Tendril of Shadow** is **waxing**. The other is **waning**.\n\nAt the start of each battle round, the **waxing** tendril becomes **waning** and the **waning** tendril becomes **waxing**.\n\nWhile the **Tendril of Light** is **waxing**, subtract 1 from unbinding rolls and banishment rolls for enemy units while they are within 12\" of and visible to this **MANIFESTATION**.\n\nWhile the **Tendril of Darkness** is **waxing**, subtract 1 from casting rolls and chanting rolls for enemy units while they are within 12\" of this **MANIFESTATION**."
         }
       ],
       "summonedBy": {
@@ -202,17 +202,17 @@
         {
           "name": "Arcane Passage",
           "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
           "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": "Pick a friendly **WIZARD** within 3\" of this **MANIFESTATION** to be the target.",
-          "effect": "The next time the target uses a non-**SUMMON** **SPELL** ability this phase, add 1 to the casting value of that spell. When picking targets for that spell, you can measure range and visibility from either part of this **MANIFESTATION** instead of from the caster, and your opponent can measure range and visibility to either part of this **MANIFESTATION** instead of to the caster for the purposes of the ‘Unbind’ ability."
+          "effect": "The next time the target uses a non-**SUMMON SPELL** ability this phase, when picking targets for that spell, you must measure range and visibility from this **MANIFESTATION** instead from the caster, and your opponent can measure range and visibility to that part of this **MANIFESTATION** instead of the caster for the purposes of the ‘Unbind’ ability. That **SPELL** ability does not count towards the number of **SPELL** abilities the target can use this phase."
         },
         {
-          "name": "Multiple Parts",
+          "name": "Two-way Mirror",
           "phase": "startOfTurn",
           "phaseDetails": "Passive",
           "icon": "special",
@@ -221,7 +221,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play."
+          "effect": "An **Umbral Spellportal** has 2 parts that must be set up within 12\" of each other.\n\nWhen a number of damage points equal to this **MANIFESTATION**'s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play."
         }
       ],
       "summonedBy": {
@@ -269,8 +269,8 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick a friendly unit wholly within 6\" of one part of this **MANIFESTATION** to be the target.",
-          "effect": "Remove the target from the battlefield and set it up again on the battlefield wholly within 6\" of the other part of this **MANIFESTATION** and more than 9\" from all enemy units."
+          "declare": "Pick a friendly unit wholly within 7\" of one part of this **MANIFESTATION** to be the target.",
+          "effect": "Remove the target from the battlefield and set it up again on the battlefield wholly within 7\" of the other part of this **MANIFESTATION** and more than 9\" from all enemy units."
         },
         {
           "name": "Multiple Parts",
@@ -282,7 +282,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play."
+          "effect": "This **MANIFESTATION** has 2 parts that must be set up more than 9\" of each other and wholly within 18\" of each other. When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play."
         }
       ],
       "summonedBy": {
@@ -324,14 +324,14 @@
         {
           "name": "Mechanisms of Time",
           "phase": "heroPhase",
-          "phaseDetails": "Once Per Turn, Your Hero Phase",
+          "phaseDetails": "Once Per Turn (Army), Your Hero Phase",
           "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "If there are any friendly **WIZARDS** within 3\" of this **MANIFESTATION**, pick 1 of the following effects:\n\n***Increase Time Flow***: Until the start of your next turn, you can re roll charge rolls for friendly units while they are wholly within 12\" of this **MANIFESTATION**.\n\n***Decrease Time Flow***: Until the start of your next turn, subtract 1 from hit rolls for attacks that target friendly **WIZARDS** while they are wholly within 12\" of this **MANIFESTATION**."
+          "effect": "Pick a friendly **WIZARD** within 6\" of this **MANIFESTATION** to be the **fulcrum**, then remove this **MANIFESTATION** from the battlefield and set it up within 6\" of the **fulcrum**. Then, pick 1 of the following effects:\n\n***Increase Time Flow***: Until the start of your next turn, add 2 to run rolls and add 1 to charge rolls for units (friendly and enemy) while they are wholly within 12\" of this **MAINFESTATION**.\n\n***Decrease Time Flow***: Until the start of your next turn, subtract 1 from hit rolls for attacks that target the **fulcrum** while it is wholly within 12\" of this **MANIFESTATION**."
         }
       ],
       "summonedBy": {
@@ -394,7 +394,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Ward rolls cannot be made for damage points inflicted by this **MANIFESTATION**’s attacks."
+          "effect": "Ward rolls cannot be made for damage points inflicted by this **MANIFESTATION**'s attacks.\n\nYou cannot remove damage points that were inflicted by this **MANIFESTATION**'s attacks from the damage pool with the ‘Fight Through the Pain’ ability."
         }
       ],
       "summonedBy": {
@@ -443,7 +443,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This **MANIFESTATION** can move a distance up to its Move characteristic in one direction (see ‘The Pendulum Swings’). It can pass through models during that move and can end that move in combat. Then, pick up to 3 enemy units that this **MANIFESTATION** passed across during that move or that are within 1⁄2\" of it to be the targets. Roll a dice for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+          "effect": "This **MANIFESTATION** can move a distance up to its Move characteristic in one direction (see ‘The Pendulum Swings’). It can pass through models during that move and can end that move in combat. Then, pick up to 3 enemy units that this **MANIFESTATION** passed across during that move or that are within 1/2\" of it to be the targets. Roll a dice for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
           "keywords": ["Core", "Move"]
         },
         {
@@ -456,7 +456,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This **MANIFESTATION** cannot use **CHARGE** or **FIGHT** abilities. In addition, when this **MANIFESTATION** moves, it must move in a straight line either in the direction in which the tip of the pendulum blade is pointing or in the opposite direction to the direction in which the tip of the pendulum blade is pointing."
+          "effect": "This **MANIFESTATION** cannot use **CHARGE** or **FIGHT** abilities. In addition, when this **MANIFESTATION** moves, it must move in a straight line either in the direction in which the tip of the pendulum blade is pointing or in the opposite direction to the direction in which the tip of the pendulum blade is pointing.\n\n**Designer’s Note**: *For the purposes of this rule, the blade of the pendulum aligns along the long axis of its base.*"
         }
       ],
       "summonedBy": {
@@ -532,7 +532,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": "Pick an enemy unit that was targeted by this **MANIFESTATION**’s shooting attacks this phase to be the target.",
-          "effect": "Roll a dice. If the roll is less than the number of models in the target unit that were slain this phase, the target cannot use commands for the rest of the turn."
+          "effect": "Roll a dice. If the roll is less than the number of models in the target unit that were slain this phase, for the rest of the turn, each time your opponent declares a command for the target, unless your opponent spends 1 additional command point to use that command, the command has no effect, it still counts as having been used and the command points spent to use the command are still lost."
         }
       ],
       "summonedBy": {
@@ -599,7 +599,7 @@
       },
       "abilities": [
         {
-          "name": "Burning Up",
+          "name": "Fuelled By Fury",
           "phase": "shootingPhase",
           "phaseDetails": "Passive",
           "icon": "shooting",
@@ -608,7 +608,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Each time this **MANIFESTATION** uses a **SHOOT** ability, after that ability has been resolved, allocate 1 damage point to this **MANIFESTATION** (ward rolls cannot be made for that damage point)."
+          "effect": "While your opponent’s **fury level** is higher than yours, the following effects apply:\n\n• Add 1 to the Damage characteristic of this **MANIFESTATION**'s ranged weapons.\n\n• Each time this **MANIFESTATION** uses a **SHOOT** ability, for each unmodified hit roll of 1, after that ability has been resolved, allocate 1 damage point to this **MANIFESTATION** (ward rolls cannot be made for those damage points)."
         }
       ],
       "summonedBy": {
@@ -710,7 +710,7 @@
         "move": "12\"",
         "save": "6+",
         "control": "7+",
-        "health": "10",
+        "health": "8",
         "ward": "6+",
         "wizard": null,
         "priest": null
@@ -745,9 +745,20 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick a friendly **INFANTRY WIZARD HERO** within 3\" of this **MANIFESTATION** to be the target.",
-          "effect": "This **MANIFESTATION** can move a distance up to its Move characteristic. It can pass through models during that move but cannot end that move in combat. Then, remove the target from the battlefield and set them up again on the battlefield within 3\" of this **MANIFESTATION** and not in combat. Then, inflict 1 mortal damage on the target.",
-          "keywords": ["Core", "Move"]
+          "declare": "Pick a unit (friendly or enemy) that this unit has passed across this turn to be the target. Then, if there is no friendly returned spirit, pick a friendly non-**UNIQUE INFANTRY HERO** that has been destroyed.",
+          "effect": "Inflict D3 mortal damage on the target. If any damage points were allocated to the target by this ability, you can set up a replacement unit of that friendly non-**UNIQUE INFANTRY HERO** with **X** damage points allocated to it, where **X** is equal to half its Health characteristic. It must be set up within 1\" of the Manifestation and cannot be set up in combat. That replacement unit is a **returned spirit** until it is destroyed."
+        },
+        {
+          "name": "Broken Link",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
+          "icon": "special",
+          "castingValue": null,
+          "chantValue": null,
+          "cpCost": null,
+          "isReaction": false,
+          "declare": null,
+          "effect": "If this **MANIFESTATION** is banished or destroyed, if there is a friendly **returned spirit**, it is automatically destroyed."
         }
       ],
       "summonedBy": {
@@ -790,7 +801,7 @@
             "name": "Spectral Riptide",
             "type": "melee",
             "range": null,
-            "attacks": "8",
+            "attacks": "10",
             "hit": "4+",
             "wound": "3+",
             "rend": "1",
@@ -804,20 +815,20 @@
           "name": "Pulled to the Grave",
           "phase": "movementPhase",
           "phaseDetails": "Your Movement Phase",
-          "icon": "movement",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This **MANIFESTATION** can move a distance up to its Move characteristic. It can pass through models during that move but cannot end that move in combat. Then, you can pick an enemy unit that this **MANIFESTATION** passed across during that move to be the target. Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
+          "effect": "This **MANIFESTATION** can move a distance up to its Move characteristic. It cannot end that move in combat. Then, you can pick an enemy unit that this **MANIFESTATION** passed across during that move to be the target. Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
           "keywords": ["Core", "Move"]
         }
       ],
       "summonedBy": {
         "spell": "Summon Suffocating Gravetide",
         "lore": "Morbid Conjuration",
-        "castingValue": 8
+        "castingValue": 7
       },
       "loadout": null,
       "baseSize": "Use model",
@@ -833,7 +844,7 @@
       "factions": ["Generic"],
       "keywords": ["Manifestation", "Endless Spell", "Ward (6+)", "Fly"],
       "factionKeywords": [],
-      "referenceKeywords": "Manifestation, Endless Spell, Fly, Ward (6+)",
+      "referenceKeywords": "Ward (6+), Fly, Manifestation, Endless Spell",
       "stats": {
         "move": "8\"",
         "save": "6+",
@@ -857,7 +868,7 @@
             "attacks": "2D6",
             "hit": "4+",
             "wound": "3+",
-            "rend": "1",
+            "rend": "2",
             "damage": "1",
             "abilities": ["Crit (Mortal)"]
           }
@@ -866,16 +877,15 @@
       "abilities": [
         {
           "name": "End Given Form",
-          "phase": "movementPhase",
-          "phaseDetails": "Your Movement Phase",
-          "icon": "movement",
+          "phase": "endOfTurn",
+          "phaseDetails": "End of Any Turn",
+          "icon": "offensive",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": null,
-          "effect": "This **MANIFESTATION** can move a distance up to its Move characteristic. It can pass through models during that move but cannot end that move in combat. Then, pick up to 3 enemy units that this **MANIFESTATION** passed across during that move to be the targets. Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
-          "keywords": ["Core", "Move"]
+          "declare": "You must use this ability. Pick the closest unit (friendly or enemy) within 6\" of this **MANIFESTATION** to be the target.",
+          "effect": "If the target is within 3\" of this **MANIFESTATION**, inflict 3 mortal damage on the target, otherwise inflict D3 mortal damage on the target."
         },
         {
           "name": "Pull of the Nadir",
@@ -887,7 +897,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Subtract 1 from save rolls for friendly and enemy units while they are within 3\" of this **MANIFESTATION**."
+          "effect": "Subtract 1 from save rolls for units (friendly and enemy) while they are within 3\" of this **MANIFESTATION**."
         }
       ],
       "summonedBy": {
@@ -909,7 +919,7 @@
       "factions": ["Generic"],
       "keywords": ["Manifestation", "Endless Spell", "Ward (6+)"],
       "factionKeywords": [],
-      "referenceKeywords": "Manifestation, Endless Spell, Ward (6+)",
+      "referenceKeywords": "Endless Spell, Manifestation, Ward (6+)",
       "stats": {
         "move": "-",
         "save": "6+",
@@ -927,8 +937,8 @@
       "weapons": {},
       "abilities": [
         {
-          "name": "Blinding Light",
-          "phase": "defensive",
+          "name": "Dazzling Illumination",
+          "phase": "shootingPhase",
           "phaseDetails": "Passive",
           "icon": "defensive",
           "castingValue": null,
@@ -936,13 +946,13 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "This **MANIFESTATION** cannot be targeted by shooting attacks. In addition, a unit cannot be targeted by shooting attacks if it is impossible to draw a straight line from a model in the attacking unit to a model in the target unit without that line passing across this **MANIFESTATION**."
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this **MANIFESTATION** or units (friendy or enemy) wholly within 7\" of this **MANIFESTATION**."
         }
       ],
       "summonedBy": {
         "spell": "Summon Prismatic Palisade",
         "lore": "Twilit Sorceries",
-        "castingValue": 7
+        "castingValue": 6
       },
       "loadout": null,
       "baseSize": "Use model",
@@ -984,7 +994,7 @@
             "wound": "4+",
             "rend": "-",
             "damage": "1",
-            "abilities": ["Anti-INFANTRY (+1 Rend)"]
+            "abilities": []
           }
         ]
       },
@@ -998,8 +1008,8 @@
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "Pick a friendly unit within 3\" of this **MANIFESTATION** to be the target.",
-          "effect": "**Heal (3)** the target."
+          "declare": "Pick a visible friendly unit within 6\" of this **MANIFESTATION** to be the target.",
+          "effect": "Pick 1 of the following:\n\n• **Heal (3)** the target.\n\n• Return a number of slain models to the target with a combined Health characteristic of up to 3."
         },
         {
           "name": "Restored Vigour",
@@ -1037,7 +1047,7 @@
       "stats": {
         "move": "-",
         "save": "6+",
-        "control": "7+",
+        "control": "6+",
         "health": "8",
         "ward": "6+",
         "wizard": null,
@@ -1052,27 +1062,15 @@
       "abilities": [
         {
           "name": "Ensnaring Soul-Drain",
-          "phase": "movementPhase",
+          "phase": "startOfTurn",
           "phaseDetails": "Passive",
-          "icon": "movement",
+          "icon": "special",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "Each time an enemy unit uses a **MOVE** ability while it is within 9\" of any parts of this **MANIFESTATION**, the effects of the ‘Fly’ ability do not apply to that unit. Enemy units cannot be set up within 9\" of either part of this **MANIFESTATION**."
-        },
-        {
-          "name": "Phantasmal Translocation",
-          "phase": "movementPhase",
-          "phaseDetails": "Your Movement Phase",
-          "icon": "movement",
-          "castingValue": null,
-          "chantValue": null,
-          "cpCost": null,
-          "isReaction": false,
-          "declare": null,
-          "effect": "Pick a part of this **MANIFESTATION**, remove it from the battlefield and set it up again on the battlefield wholly within 9\" of the other part and more than 3\" from all enemy units."
+          "effect": "Enemy units cannot be set up within 9\" of either part of this **MANIFESTATION**."
         },
         {
           "name": "Multiple Parts",
@@ -1084,7 +1082,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play."
+          "effect": "This **MANIFESTATION** has 2 parts that must be set up more than 9\" from each other but wholly within 18\" of each other. When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and both its parts are removed from play."
         }
       ],
       "summonedBy": {
@@ -1106,7 +1104,7 @@
       "factions": ["Generic"],
       "keywords": ["Manifestation", "Endless Spell", "Ward (6+)"],
       "factionKeywords": [],
-      "referenceKeywords": "Manifestation, Endless Spell, Ward (6+)",
+      "referenceKeywords": "Manifestation, Endless Spell, Fly, Ward (6+)",
       "stats": {
         "move": "-",
         "save": "6+",
@@ -1124,16 +1122,16 @@
       "weapons": {},
       "abilities": [
         {
-          "name": "Bound for the Great Oubliette",
-          "phase": "heroPhase",
-          "phaseDetails": "Any Hero Phase",
-          "icon": "special",
+          "name": "Chained to the Realms",
+          "phase": "startOfTurn",
+          "phaseDetails": "Passive",
+          "icon": "movement",
           "castingValue": null,
           "chantValue": null,
           "cpCost": null,
           "isReaction": false,
-          "declare": "For each part of this **MANIFESTATION**, you can pick an enemy unit within 3\" of that part to be the targets. You cannot pick the same unit to be the target of this ability more than once per turn.",
-          "effect": "Roll a D3 for each target. On a 2+:\n\n• Inflict an amount of mortal damage on the target equal to the roll.\n• Subtract a number of inches equal to the roll from the target’s Move characteristic for the rest of the turn."
+          "declare": null,
+          "effect": "While they are within 6\" of this **MANIFESTATION**:\n\n• Enemy units cannot be removed from the battlefield by ability that would allow them to be set up elsewhere on the battlefield or in reserve.\n\n• Enemy units cannot use **RUN** abilities."
         },
         {
           "name": "Multiple Parts",
@@ -1145,7 +1143,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": null,
-          "effect": "When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and all its parts are removed from play."
+          "effect": "This **MANIFESTATION** has 3 parts that must each be set up within 3\" of at least 1 other part. When a number of damage points equal to this **MANIFESTATION**’s Health characteristic are allocated to it, this **MANIFESTATION** is destroyed and all its parts are removed from play."
         }
       ],
       "summonedBy": {
@@ -1165,9 +1163,9 @@
       "source": "aos-4e",
       "faction_id": "GENERIC",
       "factions": ["Generic"],
-      "keywords": ["Manifestation", "Endless Spell", "Ward (6+)"],
+      "keywords": ["Manifestation", "Endless Spell", "Ward (6+)", "Fly"],
       "factionKeywords": [],
-      "referenceKeywords": "Manifestation, Endless Spell, Ward (6+)",
+      "referenceKeywords": "Manifestation, Endless Spell, Fly, Ward (6+)",
       "stats": {
         "move": "3D6\"",
         "save": "6+",
@@ -1208,7 +1206,7 @@
           "cpCost": null,
           "isReaction": false,
           "declare": "If this **MANIFESTATION** charged this turn, pick an enemy unit within 1\" of it to be the target.",
-          "effect": "Roll 10 dice. For each 5+, inflict 1 mortal damage on the target."
+          "effect": "Roll 10 dice. Add 1 to each roll if your **fury level** is higher than your opponent’s. For each 5+, inflict 1 mortal damage on the target."
         }
       ],
       "summonedBy": {
@@ -1231,22 +1229,9 @@
       "restrictionText": null,
       "spells": [
         {
-          "id": "44eb73ac-0057-5a29-82f3-e603674786b3",
-          "name": "Summon Geminids of Uhl-Gysh",
-          "castingValue": 7,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "special",
-          "declare": "If there is not a friendly **Geminids of Uhl-Gysh** endless spell on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Geminids of Uhl-Gysh** endless spell wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units. A Geminids of Uhl-Gysh endless spell has 2 parts that must be set up within 9\" of each other.",
-          "keywords": ["Summon", "Spell"],
-          "linkedWarscroll": "Geminids of Uhl-Gysh"
-        },
-        {
           "id": "53246cd6-ae5b-5f26-a229-897dbae77540",
           "name": "Summon Prismatic Palisade",
-          "castingValue": 7,
+          "castingValue": 6,
           "chantValue": null,
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
@@ -1257,6 +1242,19 @@
           "linkedWarscroll": "Prismatic Palisade"
         },
         {
+          "id": "44eb73ac-0057-5a29-82f3-e603674786b3",
+          "name": "Summon Geminids of Uhl-Gysh",
+          "castingValue": 7,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "special",
+          "declare": "If there is not a friendly **Geminids of Uhl-Gysh** endless spell on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "Set up a **Geminids of Uhl-Gysh** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "keywords": ["Summon", "Spell"],
+          "linkedWarscroll": "Geminids of Uhl-Gysh"
+        },
+        {
           "id": "77ee0410-13f8-57ff-b7cc-09be3532bbf5",
           "name": "Summon Umbral Spellportal",
           "castingValue": 7,
@@ -1265,7 +1263,7 @@
           "phaseDetails": "Your Hero Phase",
           "icon": "special",
           "declare": "If there is not a friendly **Umbral Spellportal** on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up an **Umbral Spellportal** wholly within 18\" of the caster and visible to them. An **Umbral Spellportal** has 2 parts that must be set up within 9\" of each other.",
+          "effect": "Set up an **Umbral Spellportal** wholly within 18\" of the caster and visible to them. An **Umbral Spellportal** has 2 parts that must be set up within 12\" of each other.\n\nIf it is not your hero phase, that **Umbral Spellportal** can immediately use its ‘Arcane Passage’ ability but can only pick the caster as the target.",
           "keywords": ["Summon", "Spell"],
           "linkedWarscroll": "Umbral Spellportal"
         }
@@ -1301,9 +1299,22 @@
           "phaseDetails": "Your Hero Phase",
           "icon": "special",
           "declare": "If there is not a friendly **Soulsnare Shackles** endless spell on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Soulsnare Shackles** endless spell wholly within 18\" of the caster and visible to them. A **Soulsnare Shackles** endless spell has 3 parts that must each be set up within 3\" of at least 1 other part.",
+          "effect": "Set up a **Soulsnare Shackles** wholly within 18\" of the caster and visible to them.",
           "keywords": ["Summon", "Spell"],
           "linkedWarscroll": "Soulsnare Shackles"
+        },
+        {
+          "id": "f244362c-36ea-5d78-bade-06f544bdef8a",
+          "name": "Summon Suffocating Gravetide",
+          "castingValue": 7,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "special",
+          "declare": "If there is not a friendly **Suffocating Gravetide** on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "Set up a **Suffocating Gravetide** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "keywords": ["Summon", "Spell"],
+          "linkedWarscroll": "Suffocating Gravetide"
         },
         {
           "id": "284af0df-aea8-5cc8-88b0-197dced5690d",
@@ -1317,19 +1328,6 @@
           "effect": "Set up a **Purple Sun of Shyish** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
           "keywords": ["Summon", "Spell"],
           "linkedWarscroll": "Purple Sun of Shyish"
-        },
-        {
-          "id": "f244362c-36ea-5d78-bade-06f544bdef8a",
-          "name": "Summon Suffocating Gravetide",
-          "castingValue": 8,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "special",
-          "declare": "If there is not a friendly **Suffocating Gravetide** on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Suffocating Gravetide** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
-          "keywords": ["Summon", "Spell"],
-          "linkedWarscroll": "Suffocating Gravetide"
         }
       ]
     },
@@ -1355,19 +1353,6 @@
           "linkedWarscroll": "Horrorghast"
         },
         {
-          "id": "0543c495-8fe5-5314-b28e-258ee462de41",
-          "name": "Summon Shards of Valagharr",
-          "castingValue": 6,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "special",
-          "declare": "If there is not a friendly **Shards of Valagharr** endless spell on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Shards of Valagharr** endless spell wholly within 18\" of the caster and visible to them. A **Shards of Valagharr** endless spell has 2 parts that must be set up within 9\" of each other.",
-          "keywords": ["Summon", "Spell"],
-          "linkedWarscroll": "Shards of Valagharr"
-        },
-        {
           "id": "1af8d0bb-9334-5d87-bc4a-fb396246e109",
           "name": "Summon Soulscream Bridge",
           "castingValue": 6,
@@ -1375,10 +1360,23 @@
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "special",
-          "declare": "If there is not a friendly **Soulscream Bridge** on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Soulscream Bridge** wholly within 18\" of the caster and visible to them. A **Soulscream Bridge** has 2 parts that must be set up within 9\" of each other.",
+          "declare": "Pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "If there is a friendly **Soulscream Bridge** on the battlefield, remove 1 part of that **Soulscream Bridge** and set it up again on the battlefield, wholly within 18\" of the caster and visible to them and more than 9\" from the other part of that friendly **Soulscream Bridge**.\n\nIf there is not a friendly **Soulscream Bridge** on the battlefield, set up a **Soulscream Bridge** wholly within 18\" of the caster and visible to them.",
           "keywords": ["Summon", "Spell"],
           "linkedWarscroll": "Soulscream Bridge"
+        },
+        {
+          "id": "0543c495-8fe5-5314-b28e-258ee462de41",
+          "name": "Summon Shards of Valagharr",
+          "castingValue": 6,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "special",
+          "declare": "Pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "If there is a visible friendly **Shards of Valagharr** part wholly within 18\" of this unit that is not within the combat range of an enemy unit, you can remove that part and set it up again on the battlefield more than 9\" from the other part but wholly within 18\" of it.\n\nIf there is not a friendly **Shards of Valagharr** on the battlefield, set up a **Shards of Valagharr** wholly within 18\" of the caster and visible to them.",
+          "keywords": ["Summon", "Spell"],
+          "linkedWarscroll": "Shards of Valagharr"
         },
         {
           "id": "44f99f3d-9cf3-54c7-bf60-5db9c0553339",
@@ -1455,7 +1453,7 @@
         {
           "id": "5c1e1beb-f0e3-5ec0-bde2-69730e60e560",
           "name": "Summon Krondspine Incarnate of Ghur",
-          "castingValue": 8,
+          "castingValue": 7,
           "chantValue": null,
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
@@ -1476,6 +1474,19 @@
       "restrictionText": null,
       "spells": [
         {
+          "id": "2dd8a62e-1f98-5a3f-9065-6b3303a69f40",
+          "name": "Summon Quicksilver Swords",
+          "castingValue": 6,
+          "chantValue": null,
+          "phase": "heroPhase",
+          "phaseDetails": "Your Hero Phase",
+          "icon": "special",
+          "declare": "If there is not a friendly **Quicksilver Swords** on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "Set up a **Quicksilver Swords** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "keywords": ["Summon", "Spell"],
+          "linkedWarscroll": "Quicksilver Swords"
+        },
+        {
           "id": "fe9a1795-c5a9-5dfe-a864-adca3f6d2fe1",
           "name": "Summon Aethervoid Pendulum",
           "castingValue": 6,
@@ -1483,8 +1494,8 @@
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "special",
-          "declare": "If there is not a friendly **Aethervoid Pendulum** on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up an **Aethervoid Pendulum** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "declare": "Pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "If there is a visible friendly **Aethervoid Pendulum** wholly within 12\" of this unit that is not in combat with an enemy unit, you can rotate that friendly **Aethervoid Pendulum** around its centre point so that it faces a new direction. It cannot end that rotation in combat with an enemy unit.\n\nIf there is not a friendly **Aethervoid Pendulum** on the battlefield, set up an **Aethervoid Pendulum** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
           "keywords": ["Summon", "Spell"],
           "linkedWarscroll": "Aethervoid Pendulum"
         },
@@ -1496,23 +1507,10 @@
           "phase": "heroPhase",
           "phaseDetails": "Your Hero Phase",
           "icon": "special",
-          "declare": "If there is not a friendly **Chronomantic Cogs** endless spell on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Chronomantic Cogs** endless spell wholly within 12\" of the caster and visible to them.",
+          "declare": "Pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
+          "effect": "If there is not a friendly **Chronomantic Cogs** on the battlefield, set up a **Chronomantic Cogs** wholly within 12\" of the caster and visible to them.\n\nIf there is a visible friendly **Chronomantic Cogs** wholly within 12\" of this unit, it can use its ‘Mechanisms of Time’ ability but must pick this unit as the **fulcrum** even if this unit is not within 6\" of it.",
           "keywords": ["Summon", "Spell"],
           "linkedWarscroll": "Chronomantic Cogs"
-        },
-        {
-          "id": "2dd8a62e-1f98-5a3f-9065-6b3303a69f40",
-          "name": "Summon Quicksilver Swords",
-          "castingValue": 6,
-          "chantValue": null,
-          "phase": "heroPhase",
-          "phaseDetails": "Your Hero Phase",
-          "icon": "special",
-          "declare": "If there is not a friendly **Quicksilver Swords** endless spell on the battlefield, pick a friendly **WIZARD** to cast this spell, then make a casting roll of 2D6.",
-          "effect": "Set up a **Quicksilver Swords** endless spell wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
-          "keywords": ["Summon", "Spell"],
-          "linkedWarscroll": "Quicksilver Swords"
         }
       ]
     }
@@ -1523,7 +1521,7 @@
       "name": "Big Drogg Fort-Kicka",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 440,
+      "points": 370,
       "lore": "Drogg has dined well on the spoils of war, having devoured many fortified towns, yet he has never picked his teeth clean - his breath is so foul that it can stun an ox. He likes to belch through the windows of a fortress or watchtower, reducing those inside to vomiting wrecks before pulling their shelter down around them.",
       "organisation": "***This regiment of renown can be included in the following factions:***\n• Flesh-eater Courts\n• Gloomspite Gitz\n• Ironjawz\n• Kruleboyz\n• Nighthaunt\n• Ogor Mawtribes\n• Ossiarch Bonereapers\n• Soulblight Gravelords\n\n**Organisation**\n*• 1 Gatebreaker Mega-Gargant*",
       "image": "https://dhss9aar8ocw.cloudfront.net/9e6be4bd-edab-4a09-8d1e-1066d525a15c",
@@ -1672,7 +1670,7 @@
       "name": "Brand's Oathbound",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 190,
+      "points": 200,
       "lore": "Gunnar Brand is a legend amongst the Darkoath tribes of the Great Parch in Aqshy. He is a champion of the gods, however unwillingly, and though often found leading his tribe to war, there are times when he must roam far from his homeland. With him come his keen-eyed daughter Singri, the muscular huscarl Dendrel, the twisted shaman Nadja, and Tanari of the Takblood, both a rival and a staunch ally.",
       "organisation": "**Inclusion**\n\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Blades of Khorne\n• Disciples of Tzeentch\n• Maggotkin of Nurgle\n• Hedonites of Slaanesh\n• Helsmiths of Hashut\n• Skaven\n\n**Organisation**\n\n• Gunnar Brand\n• Singri Brand\n• The Oathsworn Kin",
       "image": "https://dhss9aar8ocw.cloudfront.net/a15cc217-c547-4650-9bd3-41f9d4cfa09b",
@@ -1708,7 +1706,7 @@
       "name": "Bundo Whalebiter",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 360,
+      "points": 350,
       "lore": "The aelven artefact hanging from Bundo's ear has increased his intellect, giving him brains as well as brawn. He can be uncannily patient, knowing just where and when to strike to cause maximum havoc. Some say his hoard even contains strange papery things called 'books'...",
       "organisation": "**This regiment of renown can be included in the following factions:**\n• Cities of Sigmar\n• Daughters of Khaine\n• Khazalite Holds\n• Gloomspite Gitz\n• Idoneth Deepkin\n• Ironjawz\n• Kharadron Overlords\n• Kruleboyz\n• Lumineth Realm-lords\n• Ogor Mawtribes\n• Seraphon\n• Stormcast Eternals\n• Sylvaneth\n\n**Organisation**\n• 1 Kraken-eater Mega-Gargant",
       "image": "https://dhss9aar8ocw.cloudfront.net/ab6cfa5d-e8b9-4953-b7f1-105a7ad133b2",
@@ -1741,7 +1739,7 @@
       "name": "Casket of Resurrections",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 180,
+      "points": 170,
       "lore": "The dark pacts sworn to ascertain the immortal power of a Black Coach are only spoken of in whispers, for these maligned conveyances are potent in the essence of Shyish. Deathly lords vanquished by their enemies know that banishment to the underworlds is but an ephemeral inconvenience should their minions manage to align themselves with one of these revivifying carriages of the night.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Flesh-eater Courts\n• Ossiarch Bonereapers\n• Soulblight Gravelords\n\n**Organisation**\n\n• 1 Black Coach",
       "image": "https://dhss9aar8ocw.cloudfront.net/4b2d8949-9efc-4d6f-a44d-542c6d985f0b",
@@ -1764,7 +1762,7 @@
       "name": "Cogfort Raiders",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 410,
+      "points": 390,
       "lore": "The Conqueror Cogfort’s fire-spewing power and ability to transport a hold full of soldiers into battle makes it well suited for parties of raiders and pillagers. Rumours spread of these titans roaming the realms, their crews searching for plunder. Many of them are said to have fallen into the clutches of humanity’s foes.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n• Blades of Khorne\n• Daughters of Khaine\n• Disciples of Tzeentch\n• Flesh-eater Courts\n• Khazalite Holds\n• Gloomspite Gitz\n• Hedonites of Slaanesh\n• Helsmiths of Hashut\n• Idoneth Deepkin\n• Ironjawz\n• Kharadron Overlords\n• Kruleboyz\n• Lumineth Realm-lords\n• Maggotkin of Nurgle\n• Nighthaunt\n• Ogor Mawtribes\n• Ossiarch Bonereapers\n• Seraphon\n• Skaven\n• Slaves to Darkness\n• Sons of Behemat\n• Soulblight Gravelords\n• Stormcast Eternals\n• Sylvaneth\n\n**Organisation**\n• 1 Outlaw Conqueror Cogfort",
       "image": "https://dhss9aar8ocw.cloudfront.net/011618a6-caaa-4d7b-add6-cb835ff873e6",
@@ -1896,7 +1894,7 @@
       "name": "Dawnrider Lance",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 260,
+      "points": 240,
       "lore": "When the need is great, a Vanari Lord Regent may lead a squadron of Dawnriders to aid the efforts of the Lumineth’s allies. Since the Reinvention, the aelves of Hysh have come to understand that no matter their people’s great power, the realms would have been entirely consumed by Chaos if not for the efforts of other civilisations. Therefore, when the hour is dire, they will ride out to tip the scales in Order’s favour.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n• Cities of Sigmar\n• Daughters of Khaine\n• Khazalite Holds\n• Idoneth Deepkin\n• Kharadron Overlords\n• Seraphon\n• Stormcast Eternals\n• Sylvaneth\n\n**Organisation**\n• 1 Vanari Lord Regent on Lightcourser\n• 5 Vanari Dawnriders",
       "image": "https://dhss9aar8ocw.cloudfront.net/41e60b1c-a6a1-40ab-a1e1-0fc7b655f822",
@@ -1929,7 +1927,7 @@
       "name": "Diseased Revellers",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 270,
+      "points": 250,
       "lore": "Bounding along to the joyously discordant tunes of Fetorlux the Bilepiper, these Beasts of Nurgle frolic through the enemy’s lines in unbridled happiness, leaving devastation in their wake. These rampant and rambunctious children of the Plague God are filled with unfettered abandon. Spreading filth and contamination with their antics, they are the Grandfather’s grotesque hunting hounds.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n• Blades of Khorne\n• Disciples of Tzeentch\n• Hedonites of Slaanesh\n• Helsmiths of Hashut\n• Skaven\n• Slaves to Darkness\n\n**Organisation**\n• 1 Sloppity Bilepiper, Herald of Nurgle\n• 2 Beasts of Nurgle",
       "image": "https://dhss9aar8ocw.cloudfront.net/d1766112-2a10-48e9-88aa-bb4c74e695e2",
@@ -2064,7 +2062,7 @@
       "name": "Enforcers of the Tithe",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 470,
+      "points": 450,
       "lore": "Unlike most undead, the Ossiarchs are willing to compromise – provided their tithe is not waylaid. Though they bear little trust for the forces of Chaos, a desperate or cunning general may be able to direct them towards a mutual foe. After all, the Bonereapers will happily harvest the corpses of both sides...",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Cities of Sigmar\n• Daughters of Khaine\n• Flesh-eater Courts\n• Khazalite Holds\n• Gloomspite Gitz\n• Helsmiths of Hashut\n• Kharadron Overlords\n• Kruleboyz\n• Ogor Mawtribes\n• Skaven\n• Sons of Behemat\n• Soulblight Gravelords\n\n**Organisation**\n• 1 Mortisan Ossifector\n• 10 Mortek Guard\n• 10 Mortek Guard\n• 1 Gothizzar Harvester",
       "image": "https://dhss9aar8ocw.cloudfront.net/c6ba7f9e-3cfe-4e9e-8da0-6ddd30b1b7c0",
@@ -2106,7 +2104,7 @@
       "name": "Exile Scavengers",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 390,
+      "points": 380,
       "lore": "His Endrineering commission revoked after repeated accusations of ‘unsanctioned resource sharing’, Gronn Ymorsson took matters into his own hands by bribing some Skywardens and stealing a Gunhauler, then fleeing the sky-port authorities before they noticed. He follows armies who can open the way to worthy treasure, swooping down to claim the loot when the coast is clear.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Beasts of Chaos\n• Bonesplitterz\n• Cities of Sigmar\n• Daughters of Khaine\n• Khazalite Holds\n• Gloomspite Gitz\n• Ironjawz\n• Kruleboyz\n• Lumineth Realm-lords\n• Ogor Mawtribes\n• Ossiarch Bonereapers\n• Seraphon\n• Slaves to Darkness\n• Sons of Behemat\n• Soulblight Gravelords\n\n**Organisation**\n• 1 Endrinmaster with Dirigible Suit\n• 3 Skywardens\n• 1 Grundstok Gunhauler",
       "image": "https://dhss9aar8ocw.cloudfront.net/3b2e30ce-3d5a-4815-bcb5-c0b74964f17c",
@@ -2445,7 +2443,7 @@
       "name": "Jerrion's Delegation",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 480,
+      "points": 460,
       "lore": "The noble Sir Jerrion and his followers believe themselves to be following commandments from the Summerking, travelling the realms and rallying the peasantry against evil. In truth, the Marrowscroll Herald spreads the curse of his liege’s madness, and does so with fanatical abandon.",
       "organisation": "**Inclusion**\n\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Nighthaunt\n• Ossiarch Bonereapers\n• Soulblight Gravelords\n\n**Organisation**\n\n• 1 Marrowscroll Herald\n• 1 Crypt Ghouls unit with 20 models\n• 1 Crypt Horrors unit with 3 models\n• 1 Crypt Flayers unit with 3 models",
       "image": "https://dhss9aar8ocw.cloudfront.net/698bd002-ff3e-4f9f-9a04-96bf91b3148d",
@@ -2705,7 +2703,7 @@
       "name": "Mist-Clad Revellers",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 260,
+      "points": 240,
       "lore": "The Shardspeaker Hycantha is a restless soul. She is followed by Hedonites who share her far-travelling impulses – impulses facilitated by the mist-daemons that Hycantha has made pacts with, transporting her to battlefields where the servants of rival gods battle. It would simply be rude not to lend them aid…",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n• Disciples of Tzeentch\n• Helsmiths of Hashut\n• Maggotkin of Nurgle\n• Skaven\n• Slaves to Darkness\n\n**Organisation**\n• 1 Shardspeaker of Slaanesh\n• 1 Blissbard Archers unit with 10 models",
       "image": "https://dhss9aar8ocw.cloudfront.net/a1c8bf00-95a0-4a9b-a278-803a925c141c",
@@ -2736,7 +2734,7 @@
       "name": "Namarti Shore Raid",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 270,
+      "points": 260,
       "lore": "Led by a veteran Akhelian Thrallmaster, a Namarti Shore Raid is trained to harry the enemy relentlessly. Such contingents are often dispatched to aid the Idoneth’s allies as scouts and ambush troops. Their swiftness allows them to outflank and surprise enemy hosts, turning the tide of battle.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Cities of Sigmar\n• Daughters of Khaine\n• Khazalite Holds\n• Kharadron Overlords\n• Lumineth Realm-lords\n• Seraphon\n• Stormcast Eternals\n• Sylvaneth\n\n**Organisation**\n• 1 Akhelian Thrallmaster\n• 1 Namarti Reavers unit with 10 models\n• 1 Namarti Thralls unit with 10 models",
       "image": "https://dhss9aar8ocw.cloudfront.net/cec093cf-e856-4f06-9de9-c170f426ef3d",
@@ -2774,7 +2772,7 @@
       "name": "Neferata's Royal Echelon",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 710,
+      "points": 690,
       "lore": "As the Queen of Nulahmia and first of the vampires, Neferata can call on many servants to do her sinister work. Yet there are times when the Mortarch must personally attend to a battle in order to ensure some delicate manipulation reaches its desired outcome. She is accompanied by skeletal warriors bearing the livery of her city, a manifest display of Nulahmian might",
       "organisation": "**Inclusion**\n\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Flesh-eater Courts\n• Nighthaunt\n• Ossiarch Bonereapers\n\n**Organisation**\n\n• Neferata, Mortarch of Blood\n• 1 Barrow Knights unit with 5 models\n• 1 Deathrattle Skeletons unit with 10 models\n• 1 Deathrattle Skeletons unit with 10 models",
       "image": "https://dhss9aar8ocw.cloudfront.net/1463a400-4773-4425-ae7a-f72994585929",
@@ -2936,7 +2934,7 @@
       "name": "One-eyed Grunnock",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 410,
+      "points": 360,
       "lore": "A grizzled old devil with a mean streak a mile wide, Grunnock has learnt that the best way to break an enemy army is to shatter its cohesion in a single, mighty blow. His signature move - leaping high before stomping down to cause a small earthquake - is feared for good reason.",
       "organisation": "**This regiment of renown can be included in the following factions:**\n• Blades of Khorne\n• Disciples of Tzeentch\n• Gloomspite Gitz\n• Hedonites of Slaanesh\n• Helsmiths of Hashut\n• Ironjawz\n• Kruleboyz\n• Maggotkin of Nurgle\n• Ogor Mawtribes\n• Slaves to Darkness\n• Skaven\n\n**Organisation**\n• 1 Warstomper Mega-Gargant",
       "image": "https://dhss9aar8ocw.cloudfront.net/94336c51-4c90-4fce-9314-b7267fb263ed",
@@ -3122,7 +3120,7 @@
       "name": "Scions of the Necropolis",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 770,
+      "points": 720,
       "lore": "Though Katakros is a master of orchestrating numerous campaigns at once, sometimes the Mortarch of the Necropolis deems he must oversee a battle in person. He is accompanied by echelons of the Scions Praetoris, his elite bodyguard and the embodiment of his relentless will.",
       "organisation": "**Inclusion**\n\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Flesh-eater Courts\n• Nighthaunt\n• Soulblight Gravelords\n\n**Organisation**\n\n• Katakros, Mortarch of the Necropolis\n• 1 Immortis Guard unit with 3 models\n• 1 Immortis Guard unit with 3 models",
       "image": "https://dhss9aar8ocw.cloudfront.net/a34c16a2-0610-4368-a56e-ae44b5cee285",
@@ -3150,7 +3148,7 @@
       "name": "Seeker of the Dread Dirge",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 260,
+      "points": 250,
       "lore": "None are more dedicated to recovering Hashut’s relics than Thorzbuul the Seeker. This fanatical priest has travelled far, hunting scraps of a Zharralid dirge said to be able to break the realms in twain. Accompanied by a hulking daemon-engine guardian – a gift from Sharnok of Ur-Zorn, following some mysterious service – Thorzbuul pursues his prize by ripping open ley lines and listening for fractious notes of dissonance in their echo. More than once has his quest seen him fight alongside other marauding hosts of Chaos.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Blades of Khorne\n• Disciples of Tzeentch\n• Maggotkin of Nurgle\n• Hedonites of Slaanesh\n• Slaves to Darkness\n• Skaven\n\n**Organisation**\n• 1 Ashen Elder\n• 1 Dominator Engine with Bane Maces",
       "image": "https://dhss9aar8ocw.cloudfront.net/ec3e4ddc-3b9b-4269-a539-251161da7972",
@@ -3182,7 +3180,7 @@
       "name": "Seekers of Silver",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 380,
+      "points": 370,
       "lore": "Upon the shattering of a Silver Tower, eldritch power and esoteric knowledge are forcibly discharged into the realms. The Seekers of Silver are airborne specialists sent by the Change God to recover what is rightfully his – and to dole out terrible punishments to those who would lay their hands upon his treasures.",
       "organisation": "**Inlcusion**\nThis Regiment of Renown can be included in armies from the following factions:\n• Hedonites of Slaanesh\n• Helsmiths of Hashut\n• Maggotkin of Nurgle\n• Skaven\n• Slaves to Darkness\n\n**Organisation**\n• 1 Gaunt Summoner on Disc of Tzeentch\n• 1 Magister on Disc of Tzeentch\n• 3 Screamers of Tzeentch",
       "image": "https://dhss9aar8ocw.cloudfront.net/f96c1d28-a889-42cb-8993-2dffd9206f96",
@@ -3331,7 +3329,7 @@
       "name": "Snerk's Trogg-Fer-Hire",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 200,
+      "points": 190,
       "lore": "Having learned the Great Secret of mercenary work from a local Mega-Gargant, Snerk Mooneata decided to give it a go. Finding little success, the bossgrot took the next best option: periodically waking a surly troggoth and acting as the go-between for the beast. Snerk, of course, holds onto the troggoth’s half of the pay. For safekeeping.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Beasts of Chaos\n• Blades of Khorne\n• Bonesplitterz\n• Cities of Sigmar\n• Daughters of Khaine\n• Disciples of Tzeentch\n• Hedonites of Slaanesh\n• Idoneth Deepkin\n• Ironjawz\n• Kruleboyz\n• Lumineth Realm-lords\n• Maggotkin of Nurgle\n• Ogor Mawtribes\n• Ossiarch Bonereapers\n• Seraphon\n• Skaven\n• Slaves to Darkness\n• Soulblight Gravelords\n• Stormcast Eternals\n\n**Organisation**\n• 1 Loonboss\n• 1 Dankhold Troggoth",
       "image": "https://dhss9aar8ocw.cloudfront.net/0932dfdc-c801-4d47-9c57-fff0748bbe08",
@@ -3761,7 +3759,7 @@
       "name": "The Horror of Hallow's Watch",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 230,
+      "points": 220,
       "lore": "The monstrous spawn of Morbheg lurk wherever light cannot reach. One such place is the ruin of Hallow’s Watch, deep in the Nightlands of Shyish. Here, a most ravenous Terrorgheist lurks, devouring any who try to bind it. The tunnels under Hallow’s Watch are strange and, under the right moon, lead to many places across the realms. On those fell nights, the beast crawls out from the darkness, screaming its hunger…",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Nighthaunt\n• Ossiarch Bonereapers\n• Soulblight Gravelords\n\n**Organisation**\n• 1 Royal Terrorgheist",
       "image": "https://dhss9aar8ocw.cloudfront.net/c3a1b969-ffde-4268-8cb1-513cfb34f14d",
@@ -3921,7 +3919,7 @@
       "name": "The Scarlet Jury",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 300,
+      "points": 290,
       "lore": "None may escape Ushoran’s justice; to ensure this, one must occasionally ally with uncouth outsiders. Such is the belief of Grand Justice Gormayne, who can be found travelling the realms with his pack of ‘jurors’. Those who understand the nature of the ghouls’ affliction may play along, taking advantage of the chance to direct their frenzy in battle. Plus, Gormayne can be surprisingly reasonable – at least some of the time…",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Cities of Sigmar\n• Kharadron Overlords\n• Slaves to Darkness\n• Nighthaunt\n• Ossiarch Bonereapers\n• Soulblight Gravelords\n• Ironjawz\n• Kruleboyz\n• Ogor Mawtribes\n• Sons of Behemat\n\n**Organisation**\n• Grand Justice Gormayne\n• 1 Royal Decapitator\n• 10 Cryptguard",
       "image": "https://dhss9aar8ocw.cloudfront.net/a4f81e7c-86cc-4bd5-87d9-e52251c8cf18",
@@ -4213,7 +4211,7 @@
       "name": "Valnir's Stormwing",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 350,
+      "points": 320,
       "lore": "One of the brightest stars of the Hammers of Sigmar, Knight-Draconis Aldus Valnir is an expert drake-rider known for his death-defying bravery. Lending his lance to Sigmar's allies in the fight against darkness, he is accompanied in battle by his loyal bodyguard Ortana. The two have developed a formidable synergy, timing their aerial charges to deliver a devastating one-two punch to the enemy.",
       "organisation": "**Inclusion**\n\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Cities of Sigmar\n• Idoneth Deepkin\n• Seraphon\n• Sylvaneth\n• Lumineth Realm-lords\n• Kharadron Overlords\n• Daughters of Khaine\n• Khazalite Holds\n\n**Organisation**\n\n• 1 Knight-Draconis\n• 1 Stormdrake Guard unit with 1 model",
       "image": "https://dhss9aar8ocw.cloudfront.net/d86091ce-07cb-4386-b29b-5f069b390d04",
@@ -4246,7 +4244,7 @@
       "name": "Ven Denst's Hounds",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 230,
+      "points": 210,
       "lore": "The Ven Densts travel far and wide in their pursuit of rogue manifestations, banishing these blights wherever they are uncovered. A formidable band of grizzled Wildercorps killers aids them in this duty.",
       "organisation": "**Inclusion**\nThis Regiment of Renown can be included in armies from the following factions:\n• Daughters of Khaine\n• Khazalite Holds\n• Idoneth Deepkin\n• Kharadron Overlords\n• Lumineth Realm-lords\n• Seraphon\n• Stormcast Eternals\n• Sylvaneth\n\n**Organisation**\n• Galen and Doralia ven Denst\n• 11 Wildercorps Hunters",
       "image": "https://dhss9aar8ocw.cloudfront.net/09d491ff-56bd-4b27-bbb6-f91195af84d9",
@@ -4307,7 +4305,7 @@
       "name": "Volt-Klaw's Enginecoven",
       "cardType": "RegimentOfRenown",
       "source": "aos-4e",
-      "points": 380,
+      "points": 360,
       "lore": "Not all Warlocks stay with their clan. Some chafe under authority; others flee after some contraption goes awry. It is not clear which category Grisk Volt-Klaw falls under, but the Galvaneer avoids wider Skavendom, hiring out his arsenal in exchange for exorbitant warpstone tithes - in part because of greed and in part because he has modified his creations to such extremes that they consume arcane fuel at an astonishing rate. With warpstone deposits forming across the realms in the Hour of Ruin, business is booming.",
       "organisation": "**Inclusion**\n\nThis Regiment of Renown can be included in armies from the following factions:\n\n• Beasts of Chaos\n• Blades of Khorne\n• Disciples of Tzeentch\n• Maggotkin of Nurgle\n• Hedonites of Slaanesh\n• Slaves to Darkness\n\n**Organisation**\n\n• 1 Warlock Galvaneer\n• 1 Warpvolt Scourgers unit with 3 models\n• 1 Ratling Warpblaster\n\nEach unit in this Regiment of Renown has the **VOLT-KLAW'S ENGINECOVEN** keyword.",
       "image": "https://dhss9aar8ocw.cloudfront.net/3390987a-c938-4e6b-bf1c-68d4a293d710",
@@ -15810,6 +15808,28 @@
       "battleTacticCard": "Legend of the Parch"
     },
     {
+      "id": "2fd69e98-db9e-5cb8-918f-b832192884fe",
+      "name": "Ignite",
+      "cardType": "BattleTactic",
+      "source": "aos-4e",
+      "tacticType": "strike",
+      "lore": "The fuel is the enemy; the spark is our wrath!",
+      "rulesText": "You complete this battle tactic at the end of your turn if you control every Place of Power on the battlefield and you have used the ‘Activate Place of Power’ ability this turn.",
+      "victoryPoints": 5,
+      "battleTacticCard": "Scorched Earth"
+    },
+    {
+      "id": "037c43c0-bf18-53e7-8ba9-b1a3cfd4790c",
+      "name": "Incinerate",
+      "cardType": "BattleTactic",
+      "source": "aos-4e",
+      "tacticType": "domination",
+      "lore": "Rejoice as the enemy’s works are consumed in the flames!",
+      "rulesText": "You complete this battle tactic at the end of your turn if every non‑**FACTION TERRAIN** terrain features and objectives that are not within friendly territory have been set **ablaze** by you.",
+      "victoryPoints": 5,
+      "battleTacticCard": "Scorched Earth"
+    },
+    {
       "id": "109eb79a-0372-509e-834e-d2b8875b1dd7",
       "name": "Invasive Species",
       "cardType": "BattleTactic",
@@ -15962,6 +15982,17 @@
       "rulesText": "You complete this battle tactic at the end of your turn if there are more friendly units in neutral territory than enemy units.\n\nIf there is no neutral territory in the battleplan you are playing, you complete this tactic at the end of your turn if there are no enemy units within friendly territory.",
       "victoryPoints": 5,
       "battleTacticCard": "Master The Paths"
+    },
+    {
+      "id": "f2536b24-74a1-54aa-952b-ba552b8678d1",
+      "name": "Smoulder",
+      "cardType": "BattleTactic",
+      "source": "aos-4e",
+      "tacticType": "affray",
+      "lore": "Let the embers of your discontent be stoked by your rising fury.",
+      "rulesText": "You complete this battle tactic at the end of your turn if there are 3 different terrain features or objectives that you have set **ablaze** and at least 2 are not within friendly territory.",
+      "victoryPoints": 5,
+      "battleTacticCard": "Scorched Earth"
     },
     {
       "id": "d8fcef35-3d48-5002-b853-ccaf2ea0ade5",
